@@ -1,0 +1,1044 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazil]{babel}
+\usepackage{lmodern,microtype}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx,booktabs,tabularx,array,placeins}
+\usepackage[round]{natbib}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue]{hyperref}
+\graphicspath{{resultados/}}
+
+\newcommand{\pendente}[1]{\textit{[Pendente: #1]}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\E}{\mathbb{E}}
+
+\title{Incerteza da repartição diária da chuva de satélite na estabilidade de encostas: o CHIRPS~v3 e o evento de janeiro de 2011 em Nova Friburgo}
+\author{\pendente{autores e afiliações}}
+\date{Versão de trabalho, \today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent O valor diário do CHIRPS não é uma medida: é o total de cinco dias repartido entre os
+dias na proporção de outro produto, e a versão~3 publica duas repartições do mesmo total, pelo ERA5
+e pelo IMERG. Medimos o efeito dessa repartição, que o produto não observa, no estado do Rio de
+Janeiro, com o desastre de janeiro de 2011 na Região Serrana como caso de detalhe. Nas estatísticas da
+chuva, as duas versões têm correlação diária de 0{,}76 no estado e o dia do máximo anual coincide
+em um terço dos anos; em janeiro de 2011 uma delas desloca o pico em dois a três dias. Em
+1\,266 registros de desastre do estado desde 1998, a versão pelo IMERG põe o dia mais chuvoso a
+até um dia da data do registro em 58{,}5\% dos casos, a pelo ERA5 em 55{,}1\% e os pluviômetros em
+62{,}1\%. Em um
+modelo de infiltração e estabilidade de encosta calibrado por inferência bayesiana contra 35 anos
+de registros de desastre de Nova Friburgo, com os totais de cinco dias fixos, a repartição
+responde por metade da queda do fator de segurança e muda a probabilidade de desastre de
+0{,}07 a 0{,}39; as séries publicadas dão metade da probabilidade obtida com a chuva medida em
+pluviômetro. Contra as cicatrizes do evento, mapeadas por um detector em imagens Landsat abertas e
+conferidas com um inventário publicado, o contraste entre as duas versões é grande em um município
+(área sob a curva ROC de 0{,}74 contra 0{,}47) e não resiste a três controles: a latitude sozinha
+ordena as cicatrizes tão bem quanto a chuva, a diferença cai para 0{,}07 dentro de faixas de
+latitude e desaparece na escala da região com o inventário independente. A repartição diária é uma
+incerteza real na resposta modelada da encosta; a posição das cicatrizes dentro de um evento não
+serve para escolher entre produtos de chuva de 5 a 10~km.
+\end{abstract}
+
+\section{Introdução}
+
+Entre 11 e 13 de janeiro de 2011 a chuva na Região Serrana do Rio de Janeiro deflagrou milhares de
+deslizamentos e o desastre com mais mortes do registro oficial brasileiro
+\citep{coelhonetto2013,avelar2013,dourado2012,worldbank2012}. Em Nova Friburgo, um pluviômetro a
+2{,}7~km do centro registrou 184~mm em um dia. Para a maior parte das encostas do país não há
+pluviômetro por perto, e os estudos de deflagração recorrem a produtos de chuva por satélite, cuja
+capacidade de sustentar limiares e alertas de deslizamento é objeto de avaliação há anos
+\citep{brunetti2018,kirschbaum2018lhasa}.
+
+O CHIRPS \citep{funk2015chirps} é um dos produtos mais usados nos trópicos. O seu valor diário,
+porém, não é uma medida independente: é o total de cinco dias (pêntada) repartido entre os dias
+na proporção de outro produto. A versão~3 \citep{funk2026chirps3} publica duas repartições do
+mesmo total, uma pelo ERA5 \citep[\texttt{rnl};][]{hersbach2020} e outra pelo IMERG
+\citep[\texttt{sat};][]{huffman2020imerg}, e a documentação do produto trata a data diária como um
+rótulo atribuído na repartição. A deflagração de deslizamentos rasos depende de quanta chuva cai em
+um ou dois dias. A repartição, que o produto não observa, entra então na resposta da encosta como
+uma incerteza que o usuário em geral não sabe que carrega.
+
+A incerteza da chuva de satélite já foi propagada a limiares e a sistemas de alerta de
+deslizamento, em geral como erro de magnitude, de viés ou de detecção
+\citep{zhao2022imerg,hartke2020}; \citet{hartke2020} ajustam o modelo de erro ao acumulado
+ponderado de sete dias, justamente para não ter de gerar sequências diárias com a autocorrelação
+correta. Um modelo de infiltração e estabilidade já foi calibrado por método bayesiano contra
+ocorrências e depois avaliado com mais de um produto de chuva \citep{yatheendradas2019}. Para o
+evento de 2011, \citet{marc2022satellite} compararam três produtos de satélite com inventários de
+vinte eventos e encontraram a anomalia de chuva deslocada em relação à área deslizada. Dois
+problemas vizinhos também já foram tratados: a incerteza do instante do deslizamento
+\citep{peres2018} e o efeito da resolução temporal da chuva sobre os limiares
+\citep{gariano2020}. Não encontramos trabalho que trate o caso imposto pela construção do CHIRPS: o total de
+vários dias é conhecido e a sua repartição entre os dias não é.
+
+Este artigo faz três perguntas, com Nova Friburgo e janeiro de 2011 como caso. (i) Quanto as duas
+repartições do CHIRPS diferem entre si e dos pluviômetros, com o total fixo? (ii) Em um modelo de
+encosta calibrado contra o registro de desastres do município, quanto do fator de segurança e da
+probabilidade de desastre depende do dia em que a chuva caiu? (iii) Contra observações independentes, as datas dos desastres registrados no
+estado e as cicatrizes de 2011 mapeadas com dados abertos, qual das repartições fica mais perto do
+que ocorreu?
+
+A contribuição é tratar a repartição diária como variável incerta, condicionada ao total da
+pêntada, e medir o seu efeito em três níveis: nas estatísticas da chuva, na resposta de um modelo
+físico calibrado e contra observações independentes, no tempo e no espaço. Os resultados são relatados com
+os seus controles, inclusive onde eles enfraquecem a conclusão. Todo o código, os dados e a
+procedência de cada arquivo estão em repositório aberto \pendente{endereço}.
+
+\section{Área de estudo e dados}\label{sec:dados}
+
+O estado do Rio de Janeiro tem 92 municípios e 16{,}06 milhões de habitantes no censo de 2022.
+Nova Friburgo tinha 189{,}9 mil habitantes em 2022 (16º do estado) e PIB de R\$~7{,}4 bilhões
+correntes em 2023. A Tabela~\ref{tab:dados} resume as fontes. Todas são abertas; as marcadas como
+oficiais são lidas diretamente do órgão produtor, e o arquivo baixado é conferido por SHA-256
+quando a fonte publica versão fixa.
+
+\begin{table}[ht]
+\centering\small
+\caption{Fontes de dados. A resolução é a nominal; a Seção~\ref{sec:chuva} discute a efetiva.}
+\label{tab:dados}
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}X l l@{}}
+\toprule
+Dado & Fonte e conteúdo & Resolução & Período \\
+\midrule
+Chuva por satélite & CHIRPS v3 diário \citep{funk2026chirps3}, versões \texttt{rnl} e \texttt{sat} & 0{,}05° e 1 dia & 1981-- / 1998-- \\
+Chuva por satélite e estações & MERGE \citep{rozante2010} & 0{,}1° e 1 dia & janeiro de 2011 \\
+Chuva em grade & BR-DWGD v3.2.4 \citep{xavier2022}, interpolada de estações & 0{,}1° e 1 dia & 1961--2025 \\
+Pluviômetros & Observações reunidas no BR-DWGD v3.2.4, 680 postos na área do estado & ponto e 1 dia & 1961--2025 \\
+Pluviômetros & CEMADEN, acumulado de 24 h (cópia de terceiro) & ponto e 1 dia & jan--ago 2026 \\
+Desastres & Atlas Digital de Desastres, base consolidada v1.1 \citep{atlas2026} & registro & 1991--2025 \\
+Imagens & Landsat~5 TM, Coleção~2, Nível~2 (refletância de superfície), órbitas 216/075 e 217/075 & 30 m & 2008--2011 \\
+Relevo & Copernicus GLO-30 \citep{copernicusdem} & 30 m & -- \\
+Solo & Valores publicados para Nova Friburgo (resistência, condutividade, espessura) & ponto ou adotado & -- \\
+Malha & Malha municipal do IBGE & polígono & 2022 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Chuva}\label{sec:chuva}
+
+O CHIRPS combina estimativa por satélite no infravermelho com estações e é, na origem, um produto
+de cinco dias (pêntada) e mensal. O valor diário não é uma medida independente: é o total da
+pêntada repartido entre os seus dias na proporção da chuva diária de outro produto, o ERA5
+(\texttt{rnl}, grade de origem de 0{,}25°) ou o IMERG (\texttt{sat}, 0{,}1°), reamostrado para
+0{,}05°. Os dois produtos somam o mesmo total em cada pêntada e diferem em que dia, e em que
+célula, a chuva cai. Três consequências orientam o uso neste trabalho: o extremo de um dia sai
+atenuado em relação ao pluviômetro; as métricas de cinco dias são as robustas; e toda análise
+diária é repetida com os dois produtos. O dia do arquivo é o dia UTC.
+
+Cada arquivo diário global é um GeoTIFF otimizado para nuvem, em blocos de $512\times512$ células
+comprimidos por LZW. O estado cabe em um único bloco, de modo que se pede ao servidor, por
+intervalo de bytes, o cabeçalho e esse bloco (cerca de 0{,}2~MB em vez de 18~MB por dia). A janela
+tem $56\times82$ células.
+
+A chuva municipal é a média das células cujo centro cai dentro do polígono do município, com os
+furos descontados; guarda-se também o máximo entre as células. Município sem nenhum centro de
+célula recebe a célula mais próxima do seu centro geométrico. Os municípios têm de 1 a 141 células
+(mediana 13); Nova Friburgo tem 31. O ano hidrológico vai de julho a junho e leva o rótulo do ano
+de janeiro, o que mantém a estação chuvosa em um único ano. Para cada município e ano com pelo
+menos 300 dias calculam-se o maior total de um dia (Rx1day) e de cinco dias corridos (Rx5day).
+
+\section{Métodos}\label{sec:metodos}
+
+\subsection{Infiltração no solo e estabilidade da encosta}\label{sec:richards}
+
+A água no perfil de solo segue a equação de Richards \citep{richards1931} em uma dimensão, na
+carga de pressão $\psi(z,t)$, com $z$ para cima, $z=0$ na base e $z=L$ na superfície:
+\begin{equation}\label{eq:richards}
+C(\psi)\,\frac{\partial\psi}{\partial t}=\frac{\partial}{\partial z}\Big[K(\psi)\Big(\frac{\partial\psi}{\partial z}+1\Big)\Big],
+\end{equation}
+com as relações de van Genuchten--Mualem \citep{vangenuchten1980,mualem1976}, $m=1-1/n$:
+\begin{equation}
+S_e(\psi)=\big[1+(\alpha|\psi|)^n\big]^{-m},\qquad
+K(\psi)=K_s\,S_e^{1/2}\big[1-(1-S_e^{1/m})^m\big]^2,\qquad
+C(\psi)=\frac{\dd\theta}{\dd\psi},
+\end{equation}
+e $\theta=\theta_r+(\theta_s-\theta_r)S_e$. Como $S_e^{1/m}=1/(1+x)$ com $x=(\alpha|\psi|)^n$,
+o termo $1-S_e^{1/m}$ é calculado como $x/(1+x)$, sem cancelamento perto da saturação; é o que
+permite treinar em precisão simples. No topo impõe-se o fluxo da chuva,
+$K(\psi)(\partial_z\psi+1)=R(t)$, sem empoçamento; na base, drenagem livre, $\partial_z\psi=0$; e
+a condição inicial é $\psi=\psi_0$ uniforme. A chuva observada, em totais diários $r_i$, entra
+como soma de pulsos de bordas suaves,
+$R(t)=q_0+\sum_i\max(r_i-q_0,0)\,s\big(\tfrac{t-t_i}{\delta}\big)s\big(\tfrac{t_{i+1}-t}{\delta}\big)$,
+com $s$ a função logística, $\delta=0{,}03$~dia e $q_0=K(\psi_0)$ o fluxo de equilíbrio.
+
+A solução de referência usa volumes finitos centrados na célula (200 células) e integração
+implícita BDF de ordem variável, com tolerâncias relativa $10^{-7}$ e absoluta $10^{-9}$ e
+jacobiano tridiagonal informado ao integrador.
+
+A estabilidade é a do talude infinito com tensão de sucção \citep{lugodt2008}. Na profundidade
+vertical $h$, com inclinação $\beta$, ângulo de atrito $\phi'$, coesão $c'$ e peso específico
+$\gamma$,
+\begin{equation}\label{eq:fs}
+FS=\frac{\tan\phi'}{\tan\beta}+\frac{2c'}{\gamma h\sin2\beta}-\frac{\sigma^s}{\gamma h}\,(\tan\beta+\cot\beta)\tan\phi',
+\qquad \sigma^s=\gamma_w S_e\,\psi\ \ (\psi<0),
+\end{equation}
+e $\sigma^s=\gamma_w\psi$ para $\psi\ge0$. A sucção ($\sigma^s<0$) aumenta $FS$; a infiltração a
+reduz. Acompanha-se o mínimo de $FS$ no perfil abaixo de 0{,}3~m.
+
+\subsection{Calibração bayesiana do modelo de encosta contra o registro de desastres}\label{sec:calibracao}
+
+Os elos físico e estatístico se encontram na calibração de um modelo de encosta representativa do
+município contra os desastres registrados. Para cada evento de chuva $e$, com chuva diária observada
+$r_e(t)$ no pluviômetro, o modelo tem quatro partes.
+
+\paragraph{(i) Infiltração.} A equação~\eqref{eq:richards} é resolvida no evento com
+\begin{equation}\label{eq:evento}
+\psi(z,0)=\psi_0,\qquad
+K(\psi)\Big(\frac{\partial\psi}{\partial z}+1\Big)\Big|_{z=L}=\min\{r_e(t),\,0{,}95\,K_s\},\qquad
+\frac{\partial\psi}{\partial z}\Big|_{z=0}=0,
+\end{equation}
+isto é, a chuva que excede a capacidade de infiltração escoa.
+
+\paragraph{(ii) Tensão de sucção.} Na profundidade $H$ da superfície potencial de ruptura,
+\begin{equation}\label{eq:succao}
+\sigma^s(\psi)=\gamma_w\,S_e(\psi)\,\psi\quad(\psi<0),\qquad
+S^{\max}_e(K_s,\psi_0)=\max_{0\le t\le T}\ \sigma^s\big(\psi(L-H,t)\big),
+\end{equation}
+o valor menos favorável da tensão de sucção no evento (o mais próximo de zero).
+
+\paragraph{(iii) Estabilidade.} O fator de segurança do evento segue de~\eqref{eq:fs}, escrito como
+\begin{equation}\label{eq:fse}
+FS_e=F_0-k\,S^{\max}_e,\qquad
+F_0=\frac{\tan\phi'}{\tan\beta}+\frac{2c'}{\gamma H\sin2\beta},\qquad
+k=\frac{(\tan\beta+\cot\beta)\tan\phi'}{\gamma H}.
+\end{equation}
+$F_0$ é o fator de segurança da encosta saturada ($S^{\max}_e=0$). Ele reúne o que o registro de
+desastres não separa: atrito, coesão, declividade e espessura só entram na verossimilhança por
+essa soma.
+
+\paragraph{(iv) Observação.} Seja $y_e=1$ se há desastre ligado a chuva registrado no evento. Então
+\begin{equation}\label{eq:obs}
+y_e\sim\mathrm{Bernoulli}(p_e),\qquad p_e=\Phi\Big(\frac{1-FS_e}{s}\Big),
+\end{equation}
+com $\Phi$ a distribuição normal padrão acumulada. A escala $s$ reúne o que o modelo de um perfil
+não descreve: a variedade de encostas do município, o erro da chuva e o registro incompleto.
+
+\paragraph{Parâmetros e prioris.} Estimam-se $\vartheta=(K_s,\psi_0,F_0,s)$, com
+\begin{equation}\label{eq:prioris}
+\begin{gathered}
+\log K_s\sim\mathcal N(\log0{,}27,\ 1{,}72^2),\qquad
+\log(-\psi_0)\sim\mathcal N(\log0{,}8,\ 0{,}6^2),\\
+\log F_0\sim\mathcal N(0{,}334,\ 0{,}264^2),\qquad
+s\sim\mathcal N^{+}(0,\ 0{,}2^2),
+\end{gathered}
+\end{equation}
+em m/dia e m. São fixos os parâmetros de retenção do solo, $L=1{,}5$~m, $H=1{,}25$~m,
+$\gamma=19{,}6$~kN/m$^3$ e o coeficiente $k$, calculado com $\beta=38$° e $\phi'=37$°.
+
+Nenhuma priori tem borda rígida na região em que a posteriori tem massa. Numa primeira formulação
+elas tinham: $K_s$ e $\psi_0$ eram uniformes em faixas fixas e estimava-se a coesão, truncada em
+zero, com atrito, declividade e espessura fixos. A posteriori encostava em três dessas bordas (em
+$\psi_0=-0{,}4$~m, em $c'=0$ e nas duas pontas de $K_s$), sinal de que os dados pediam valores que a
+priori proibia. A coesão nula era a mais restritiva: com os outros três termos fixos, ela impunha
+$F_0\ge0{,}96$, e 30\% da posteriori atual fica abaixo disso.
+
+Os valores vêm de medidas e de valores adotados em estudos de Nova Friburgo, reunidos em uma tabela
+com a fonte de cada um \citep{avelar_vinagre,marques2017egu,cardozo2019,dantas2023}. A priori de
+$K_s$ põe a dois desvios do centro as duas fontes publicadas, que discordam em ordens de grandeza:
+0{,}009 a 0{,}09~m/dia em ensaio \emph{in situ} por camada e 0{,}5 a 8{,}4~m/dia implícitos nas
+transmissividades usadas em um estudo regional, para 1{,}25~m de solo. Para $\psi_0$ não há medida;
+a priori é fraca, com 95\% da massa entre $-0{,}25$ e $-2{,}6$~m. A priori de $F_0$ é a distribuição
+que as faixas publicadas implicam: ângulo de atrito de 32 a 42°, declividade de 30 a 45° (onde
+ficam 73\% das cicatrizes mapeadas na bacia do Córrego D'Antas), coesão de 0 a 9~kPa (até 6~kPa nos
+colúvios mais cerca de 3~kPa de raízes) e profundidade de ruptura de 0{,}5 a 2{,}0~m, sorteados de
+modo uniforme, dão $F_0$ com mediana de 1{,}40 e 90\% entre 0{,}91 e 2{,}19, a que se ajustou uma
+log-normal. A densidade úmida adotada é de 2\,000~kg/m$^3$. A curva de retenção continua a de um
+solo franco de manual: não encontramos medida local. Por comodidade relata-se também a coesão
+equivalente, a que daria o mesmo $F_0$ na encosta de referência ($\phi'=37$°, $\beta=38$°,
+$H=1{,}25$~m); ela pode ser negativa. A posteriori é
+\begin{equation}
+p(\vartheta\mid y)\ \propto\ p(\vartheta)\prod_{e=1}^{E}p_e(\vartheta)^{y_e}\,[1-p_e(\vartheta)]^{1-y_e}.
+\end{equation}
+
+\paragraph{Amostragem.} Só $S^{\max}_e(K_s,\psi_0)$ exige resolver a equação; $F_0$ e $s$ entram
+em forma fechada. A equação é resolvida por volumes finitos em 200 pontos de um hipercubo latino
+no plano $(\log K_s,\log(-\psi_0))$, numa caixa que vai a 2{,}5 desvios do centro das prioris ($K_s$ de
+0{,}004 a 20~m/dia; $\psi_0$ de $-3{,}6$ a $-0{,}18$~m), e treina-se uma rede neural de duas camadas
+ocultas de 64 neurônios, que leva $(\log K_s,\log(-\psi_0))$ ao vetor
+$(S^{\max}_1,\ldots,S^{\max}_E)$ e substitui o solucionador na posteriori. As duas prioris são truncadas nessa caixa, que deixa
+de fora 1{,}2\% da sua massa. A amostragem é por NUTS, com quatro cadeias e aceitação-alvo de
+0{,}99: quando $s$ é pequeno a verossimilhança se aproxima de um degrau e a posteriori afunila em
+$(F_0,\log s)$, e com o alvo usual de 0{,}9 cerca de 1\% das transições divergia nesse gargalo. A
+comparação desse procedimento com uma cadeia de Metropolis que resolve a equação a cada passo
+está no artigo de métodos da série \pendente{referência cruzada}. Com as prioris atuais, as médias
+a posteriori dos dois procedimentos diferem em no máximo 0{,}05 desvio-padrão e os desvios-padrão em
+no máximo 6\%, menos que o erro de Monte Carlo da própria cadeia de Metropolis (0{,}09
+desvio-padrão, com 122 amostras efetivas); a rede usa 12\,000 soluções da equação e a cadeia,
+346\,440.
+
+\subsection{Incerteza da repartição diária da chuva}\label{sec:reparticao}
+
+No CHIRPS o total $P_k$ de cada pêntada é a informação observada, e a repartição
+$f_k=(f_{k1},\ldots,f_{k5})$, $\sum_j f_{kj}=1$, é emprestada. Em vez de tratar a série diária
+publicada como dado, tratamos $f_k$ como variável incerta. A sua distribuição é empírica: uma
+biblioteca reúne repartições observadas em pêntadas de cinco dias, de novembro a março, com pelo
+menos 20~mm, no estado. Há três versões dela, tiradas do CHIRPS \texttt{rnl}, do CHIRPS \texttt{sat}
+e dos pluviômetros do BR-DWGD, para medir o quanto o resultado depende da fonte das repartições.
+Para um evento com totais $P_1,\ldots,P_K$ sorteia-se uma repartição da biblioteca para cada
+pêntada, de modo independente, e forma-se a chuva diária $r_{kj}=P_kf_{kj}$.
+
+Cada chuva sorteada entra no modelo calibrado da Seção~\ref{sec:calibracao}. Para uma repartição
+$f$ e um sorteio $\vartheta=(K_s,\psi_0,F_0,s)$ da posteriori, resolve-se~\eqref{eq:richards} e
+obtêm-se a tensão de sucção máxima, o fator de segurança~\eqref{eq:fse} e a probabilidade de
+desastre~\eqref{eq:obs}. Dois conjuntos respondem a perguntas diferentes. No primeiro, o solo fica
+na mediana da posteriori e sorteiam-se 1\,000 repartições de cada biblioteca: é a distribuição do
+fator de segurança condicionada só aos totais. No segundo, uma grade cruzada de 150 repartições de
+cada biblioteca por 48 sorteios conjuntos da posteriori, toda resolvida pelo solucionador, dá a
+probabilidade de desastre de cada repartição, $\bar p(f)=\E_\vartheta[p(f,\vartheta)]$, e a
+decomposição da variância: a parcela da repartição é $\mathrm{Var}_f(\E_\vartheta[g])/\mathrm{Var}(g)$,
+a do solo é $\mathrm{Var}_\vartheta(\E_f[g])/\mathrm{Var}(g)$, e o resto é interação, para $g$
+igual ao fator de segurança ou à probabilidade. Seis casos servem de referência: as duas séries
+publicadas, o total repartido por igual, o total concentrado em um dia, a repartição medida no
+pluviômetro aplicada ao total do CHIRPS e a chuva medida no pluviômetro.
+
+\subsection{Inventário de cicatrizes por satélite e validação espacial}\label{sec:met-espacial}
+
+A calibração anterior diz quando houve desastre no município, não onde a encosta rompeu. Para o
+evento de janeiro de 2011 construímos um inventário com dados abertos e o usamos para testar o
+modelo no espaço.
+
+\paragraph{Detecção.} Usamos a refletância de superfície do Landsat~5 (Coleção~2, Nível~2, 30~m)
+nas duas órbitas que cobrem o município (216/075 e 217/075) e o modelo de elevação Copernicus
+GLO-30, reamostrados para uma grade comum de 30~m. Com o índice de vegetação
+$\mathrm{NDVI}=(\rho_{\mathrm{IVP}}-\rho_{\mathrm V})/(\rho_{\mathrm{IVP}}+\rho_{\mathrm V})$, uma
+célula é candidata se
+\begin{equation}
+\mathrm{NDVI}_{2010}\ge0{,}60,\qquad
+\mathrm{NDVI}_{2011}-\mathrm{NDVI}_{2010}\le-\ell,\qquad
+\mathrm{NDVI}_{2011}\le0{,}60,
+\end{equation}
+com $\ell=0{,}20$ e as duas cenas na mesma estação do ano (agosto e setembro). A candidata é
+confirmada se, onde a cena logo após o evento (fevereiro ou maio de 2011) está sem nuvem, a queda
+já é de pelo menos $\ell/2$; isso descarta a perda de vegetação posterior ao evento. No trecho
+visto pelas duas órbitas exige-se que as duas concordem. Chamamos cicatriz a célula confirmada com
+declividade de 15° ou mais, em manchas de pelo menos duas células.
+
+\paragraph{Controle.} O mesmo detector, sem a confirmação, roda no par de cenas de 2008 e 2010,
+em que o evento não ocorreu. A área que ele acusa mede o ruído de fundo (mudança de uso do solo,
+queimadas, iluminação). Como esse par cobre dois anos e o do evento um, o ruído fica, se tanto,
+superestimado.
+
+\paragraph{Modelo por célula.} Para cada célula $i$, a equação~\eqref{eq:richards} é resolvida com
+a chuva diária de 6 a 15 de janeiro de 2011 da célula do produto de chuva que contém $i$, e o
+fator de segurança~\eqref{eq:fs} usa a declividade $\beta_i$ do relevo de 30~m. Para levar $F_0$ a
+outras declividades é preciso separá-lo em atrito e coesão: onde $F_0$ é maior do que o valor da
+encosta de referência sem coesão (0{,}96), mantém-se $\phi'=37$° e a diferença vira coesão; onde é
+menor, a coesão é nula e o ângulo de atrito é o que dá $F_0$ na encosta de referência,
+$\tan\phi'=F_0\tan38^\circ$. Uma coesão negativa não serviria aqui, porque em terreno suave o termo
+de coesão cresce sem limite. A probabilidade
+de ruptura é a média de $\Phi((1-FS_i)/s)$ em 32 sorteios da posteriori da
+Seção~\ref{sec:calibracao}. A infiltração é vertical e não há fluxo lateral: o que varia no espaço
+é a declividade e a chuva. Os produtos de chuva são o BR-DWGD (grade de pluviômetros, 0{,}1°), o
+MERGE (0{,}1°) e os dois CHIRPS~v3 (0{,}05°), mais uma chuva uniforme, a do pluviômetro da
+calibração, caso em que a probabilidade só depende da declividade.
+
+\paragraph{Espessura variável.} Numa variante, a espessura do solo diminui com a declividade,
+\begin{equation}\label{eq:espessura}
+h_i=2{,}0-1{,}5\ \mathrm{clip}\Big(\frac{\tan\beta_i-\tan15^\circ}{\tan45^\circ-\tan15^\circ},\,0,\,1\Big)\ \text{m},
+\end{equation}
+e a tensão de sucção e o fator de segurança são avaliados na profundidade $h_i$. Os extremos de
+0{,}5 e 2{,}0~m são a faixa de profundidade das rupturas publicada para o município; a forma da
+relação com a declividade é a de \citet{saulnier1997}, não medida no local.
+
+\paragraph{Medida.} As células positivas são as de cicatriz. O domínio são as células do município
+vistas pelo satélite e com vegetação em 2010, em dois recortes: declividade de 30° ou mais e de
+15° ou mais. A medida é a área sob a curva ROC (AUC). O intervalo vem de 200 reamostragens de
+blocos de 0{,}1°, porque células vizinhas não são independentes e cada produto de chuva tem poucas
+células distintas no município; as diferenças entre preditores são calculadas na mesma reamostra.
+
+\paragraph{Controles geográficos.} Com poucas células de chuva, qualquer campo que varie de modo
+suave no município pode ordenar as cicatrizes por coincidência com outro gradiente (uso do solo,
+geologia, cobertura das imagens). Três conferências separam a chuva da geografia. (a) A latitude
+sozinha entra como preditor, e o total de dez dias de cada produto entra ao lado da maior chuva de
+três dias; nos dois CHIRPS o total é o mesmo, de modo que a diferença entre eles vem só da
+repartição. (b) Um placebo no tempo: os mesmos preditores são avaliados contra a perda de vegetação
+do par de controle de 2008 a 2010, anterior ao evento; AUC acima de 0{,}5 nesse alvo mede gradiente
+de fundo, não efeito da chuva de 2011. (c) A AUC é recalculada só entre pares de células da mesma
+faixa de latitude (quatro faixas de igual largura), o que retira o gradiente norte--sul.
+
+\paragraph{Extensão a outros municípios e eventos.} O detector e a conferência da chuva, sem o
+modelo de encosta, foram repetidos em três domínios: a Região Serrana em janeiro de 2011 (Nova
+Friburgo, Teresópolis e Petrópolis, com as mesmas cenas), Niterói e Rio de Janeiro em abril de
+2010 (Landsat~5, órbita 217/076) e Paraty e Angra dos Reis em abril de 2022 (Landsat~8 e 9, órbita
+218/076). A janela de chuva de cada evento é feita de pêntadas inteiras, para que as duas versões
+do CHIRPS somem o mesmo total. Em cada domínio há um par de controle sem o evento e com a mesma
+diferença de estação do par do evento, e os controles geográficos incluem a longitude e a AUC
+dentro de faixas de longitude.
+
+\paragraph{Inventário independente.} Para janeiro de 2011 há um inventário publicado e aberto: 7\,268
+polígonos mapeados em imagens de alta resolução, com classificação automática e correção manual,
+de Teresópolis a Nova Friburgo \citep{marc2018serrana}, distribuídos no suplemento de
+\citet{emberson2022}. Ele serve a duas conferências. A primeira é a do nosso detector: a fração
+da área que detectamos a até 60~m de um polígono publicado, comparada com a mesma fração para o
+terreno e para as detecções do par de controle. A segunda é a da chuva: os mesmos preditores são
+avaliados contra as células tocadas pelos polígonos, na área que os autores mapearam, sem depender
+do que o Landsat viu.
+
+\subsection{Validação no tempo contra os registros de desastre}\label{sec:met-temporal}
+
+Se a repartição importa, a versão que reparte melhor deve pôr mais chuva perto da data dos
+desastres registrados. O teste usa todos os registros ligados a chuva do Atlas no estado desde
+1998, quando começa a versão \texttt{sat}. Para cada registro, com município $m$ e data $d$, e cada
+fonte de chuva (CHIRPS \texttt{rnl}, CHIRPS \texttt{sat} e a grade de pluviômetros BR-DWGD), na
+janela de 11 dias $[d-5,\,d+5]$ calculam-se: o deslocamento do dia mais chuvoso em relação a $d$;
+o acerto, definido como deslocamento de até um dia em módulo, porque a data do registro e o dia do
+arquivo têm folga de um dia; a fração do total da janela que cai de $d-1$ a $d+1$; e se a chuva
+desses três dias excede o percentil 95 ou 99 das somas de três dias da própria fonte no município.
+A chuva do CHIRPS é a média das células do município e a do BR-DWGD, a da célula mais próxima do
+centro do município. As diferenças entre as versões são pareadas por registro, e o intervalo vem de
+2\,000 reamostragens por data, porque registros de municípios diferentes na mesma data pertencem
+ao mesmo sistema de chuva.
+
+\subsection{Inferência}
+
+Os modelos com posteriori não fechada são ajustados por NUTS \citep{hoffman2014nuts} no NumPyro
+\citep{phan2019numpyro}, com duas cadeias em paralelo. Todo ajuste relata o maior $\hat R$, o menor
+tamanho efetivo de amostra e o número de divergências.
+
+\subsection{Experimentos e reprodutibilidade}
+
+Cada análise é um bloco de etapas pequenas com cache; refazer uma etapa invalida as posteriores.
+Os resultados com dado real e os de experimento numérico ficam em pastas separadas, e toda figura
+de experimento numérico leva um carimbo. A Tabela~\ref{tab:experimentos} lista os experimentos.
+
+\begin{table}[ht]
+\centering\small
+\caption{Experimentos. \emph{Real}: dado observado. \emph{Numérico}: verdade conhecida por construção.}
+\label{tab:experimentos}
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}X l l@{}}
+\toprule
+ & Pergunta & Tipo & Situação \\
+\midrule
+E1 & A repartição diária (\texttt{rnl} ou \texttt{sat}) muda os extremos e a estrutura espacial da chuva? & real & feito \\
+E2 & O CHIRPS concorda com os pluviômetros em 1 dia, 5 dias e 1 mês? & real & feito \\
+E3 & Que solo o registro de desastres de Nova Friburgo sustenta em um modelo de encosta? & real & feito \\
+E4 & Com os totais de pêntada fixos, quanto da resposta do modelo calibrado depende da repartição diária? & numérico, chuva e modelo reais & feito \\
+E5 & Dá para mapear as cicatrizes de janeiro de 2011 só com imagens e relevo abertos, e com que ruído? & real & feito \\
+E6 & Em Nova Friburgo, a chuva de cada produto e o modelo calibrado ordenam as células que romperam? & real & feito \\
+E7 & O resultado se repete na região, com um inventário independente e em outros eventos? & real & feito \\
+E8 & Em todos os desastres registrados no estado, que versão põe a chuva mais perto da data do registro? & real & feito \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\FloatBarrier
+\section{Resultados}\label{sec:resultados}
+
+\FloatBarrier
+\subsection{Chuva do estado: produtos, resolução efetiva e pluviômetros (E1 e E2)}
+
+O registro completo do CHIRPS v3 foi obtido para o estado nas duas versões (\texttt{rnl}, 1981 a
+outubro de 2026, 16\,739 dias; \texttt{sat}, 1998 a outubro de 2026, 10\,531 dias). O servidor de
+origem ficou indisponível durante o trabalho, e os dados vieram de um espelho público mantido pelo
+Programa Mundial de Alimentos; nos dias obtidos pelas duas vias os valores são idênticos.
+
+\paragraph{As duas versões diárias.} No período comum, a correlação entre as duas versões por
+município é de 1{,}000 nos totais de pêntada e a razão dos totais é 1{,}000, como a construção
+garante, e de 0{,}76 na chuva diária (Tabela~\ref{tab:rnlsat}). A repartição pelo IMERG concentra
+mais a chuva: o maior dia do ano é 14\% maior na mediana dos municípios (de 5 a 27\%), há menos
+dias chuvosos e mais dias acima de 50~mm. O dia do máximo anual coincide nas duas versões em só um
+terço dos anos. Toda estatística de um dia depende, portanto, de uma escolha de produto que o
+usuário em geral não sabe que fez; as de cinco dias dependem pouco (4\% no maior total de cinco
+dias).
+
+\begin{table}[ht]
+\centering\small
+\caption{CHIRPS v3 diário nas duas versões, por município do RJ, 1998--2026. Mediana entre os 92
+municípios e, entre parênteses, percentis 10 e 90.}
+\label{tab:rnlsat}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+ & \texttt{rnl} (ERA5) & \texttt{sat} (IMERG) \\
+\midrule
+Fração de dias com pelo menos 1~mm & 0{,}45 (0{,}39--0{,}55) & 0{,}36 (0{,}32--0{,}45) \\
+Dias por ano com pelo menos 50~mm & 1{,}1 (0{,}6--2{,}2) & 1{,}8 (1{,}0--3{,}8) \\
+Correlação diária entre as versões & \multicolumn{2}{c}{0{,}76 (0{,}74--0{,}79)} \\
+Correlação dos totais de pêntada & \multicolumn{2}{c}{1{,}000} \\
+Maior dia do ano, \texttt{sat} em relação a \texttt{rnl} & \multicolumn{2}{c}{$+14$\% ($+5$ a $+27$\%)} \\
+Maior total de cinco dias, \texttt{sat} em relação a \texttt{rnl} & \multicolumn{2}{c}{$+4$\% (0 a $+10$\%)} \\
+Anos em que o maior dia cai na mesma data & \multicolumn{2}{c}{33\% (23--43\%)} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Controle dos pluviômetros.} Na cópia dos dados do CEMADEN, a falha de um posto aparece
+como chuva zero, sem marca de ausência. Um controle de consistência espacial descarta o posto cujo
+total no período fica abaixo de 0{,}4 vez a mediana dos postos a até 30~km (com pelo menos três
+vizinhos). Ele retira 45 de 187 postos; neles, 83\% dos dias são de chuva zero, contra 60\% nos
+mantidos. Sem o controle, o CHIRPS aparece 41\% acima dos postos no total do período; com ele,
+20\%, dentro da faixa de 0{,}87 a 1{,}21 que a razão entre o CHIRPS e os postos do BR-DWGD
+percorreu entre 2015 e 2024. As comparações a seguir usam só os postos mantidos.
+
+\paragraph{Resolução efetiva.} A grade tem 0{,}05° (cerca de 5~km), mas a chuva diária de duas
+células a menos de 10~km tem correlação de 0{,}99 no \texttt{rnl} e 0{,}98 no \texttt{sat}; entre
+dois pluviômetros à mesma distância ela é de 0{,}67 (Figura~\ref{fig:resolucao}, nos mesmos 243
+dias de 2026). Entre 40 e 50~km as correlações são 0{,}87, 0{,}81 e 0{,}41. A grade varia no espaço
+muito mais devagar do que a chuva medida: a informação diária está na escala das grades de origem
+(0{,}25° e 0{,}1°), e a resolução nominal não deve ser lida como capacidade de distinguir encostas
+vizinhas. Parte da diferença é esperada, porque o posto mede um ponto e a célula uma média.
+
+\paragraph{Contra os pluviômetros.} Em 56 municípios com postos do CEMADEN, de janeiro a agosto de
+2026, a correlação entre a chuva municipal do CHIRPS e a média dos postos é de 0{,}58
+(\texttt{rnl}) e 0{,}63 (\texttt{sat}) em um dia, 0{,}75 em cinco dias e 0{,}80 no mês. Nos dias
+mais chuvosos dos postos (1\% superior, média de 67~mm) o CHIRPS dá 29~mm no \texttt{rnl} e 34~mm
+no \texttt{sat}, isto é, 44\% e 51\% do medido. No total do período o CHIRPS fica 20\% acima dos
+postos (128 contra 107~mm por mês).
+
+\paragraph{Janeiro de 2011 em Nova Friburgo.} As observações de pluviômetros reunidas no BR-DWGD
+(680 postos na área do estado, 1961--2025) permitem conferir o evento. O posto a 2{,}7~km do centro
+do município registrou 183{,}5~mm em 12 de janeiro e 275~mm na pêntada de 11 a 15; outros postos a
+menos de 17~km registraram de 201 a 272~mm naquele dia. O CHIRPS dá 232~mm na pêntada, valor
+compatível com os postos, mas reparte mal: o \texttt{rnl} põe 23~mm no dia 12 e o máximo (86~mm) no
+dia 15; o \texttt{sat} acerta os dias (73 e 93~mm em 11 e 12) e fica com metade do pico. A grade
+do BR-DWGD, interpolada dos postos, dá 152~mm no dia 12. O total de cinco dias do CHIRPS é
+utilizável; a sua série diária, neste evento, descreve uma chuva que não ocorreu.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{real/chuva_rj_comparacao/resolucao_efetiva.png}
+\caption{Esquerda: correlação da chuva diária entre dois pontos em função da distância, na grade
+das duas versões do CHIRPS e entre pluviômetros do CEMADEN, nos mesmos dias. Direita: correlação
+entre a chuva municipal do CHIRPS e a média dos postos, por escala de tempo.}
+\label{fig:resolucao}
+\end{figure}
+
+\FloatBarrier
+\subsection{Calibração do modelo de encosta (E3)}\label{sec:res-calibracao}
+
+O modelo da Seção~\ref{sec:calibracao} foi ajustado aos 60 maiores episódios de chuva de três dias
+medidos pelo pluviômetro a 2{,}7~km do centro de Nova Friburgo entre 1991 e 2025 (103 a 396~mm;
+98{,}6\% dos dias com medida, falhas preenchidas pela grade do BR-DWGD). Seis desses episódios têm
+desastre ligado à chuva no Atlas. Treze dos 19 registros do Atlas no município ficam fora dos 60
+episódios e não entram na verossimilhança. A rede substituta erra a tensão de sucção máxima em
+0{,}13~kPa em 40 pontos de teste (0{,}008 no fator de segurança), e a amostragem, com quatro
+cadeias de 2\,000 amostras, tem $\hat R\le1{,}004$, pelo menos 1\,634 amostras efetivas e nenhuma
+divergência.
+
+A posteriori dá $K_s$ de 0{,}75~m/dia (intervalo de 90\%: 0{,}15 a 2{,}4), $\psi_0$ de $-0{,}79$~m
+($-1{,}63$ a $-0{,}31$), $F_0$ de 1{,}06 (0{,}84 a 1{,}36) e dispersão $s$ de 0{,}16 (0{,}04 a
+0{,}39). Nenhuma fica junto às bordas da caixa: menos de 0{,}5\% das amostras está nos 5\% externos
+de cada lado, onde a priori truncada tem 0{,}6\% (Figura~\ref{fig:posteriori}). Os dados puxam
+$F_0$ da mediana de 1{,}40 da priori para perto de um: a encosta representativa fica à beira da
+ruptura quando saturada, e em 30\% das amostras a coesão equivalente é negativa. Os dados também
+descartam as condutividades mais baixas da priori, onde estão os valores dos ensaios \emph{in situ}
+por camada, e informam pouco sobre $\psi_0$.
+
+O modelo calibrado dá probabilidade média de desastre de 0{,}18 nos eventos com registro e de
+0{,}09 nos demais (AUC de 0{,}85 e Brier de 0{,}076 contra 0{,}090 da frequência-base, na própria
+amostra de calibração: mede ajuste, não previsão). O episódio de janeiro de 2011 recebe 0{,}30,
+com fator de segurança médio de 1{,}15 (0{,}97 a 1{,}46). Com as prioris de bordas rígidas o ajuste
+era pior (AUC de 0{,}81 e probabilidade de 0{,}17 para 2011). Com seis desastres em 60 eventos o
+solo fica largamente indeterminado, e é essa incerteza, e não faixas arbitradas, que as seções
+seguintes carregam.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{real/inferencia_acelerada/posteriori_rede.png}
+\caption{Posteriori dos quatro parâmetros do modelo de encosta (linha cheia) e priori (tracejada), nos 60 eventos.
+Estimativa de densidade por núcleo gaussiano.}
+\label{fig:posteriori}
+\end{figure}
+
+\FloatBarrier
+\subsection{O dia da chuva como incerteza (E4)}\label{sec:res-reparticao}
+
+Nas três pêntadas de 6 a 20 de janeiro de 2011 o CHIRPS dá a Nova Friburgo 8, 232 e 54~mm. As
+três bibliotecas, cada uma com 20 mil pêntadas chuvosas, diferem no que importa: a fração do total
+da pêntada que cai no dia mais chuvoso tem mediana de 0{,}47 no \texttt{rnl}, 0{,}56 no
+\texttt{sat} e 0{,}60 nos pluviômetros (percentil 90: 0{,}73, 0{,}87 e 0{,}96). Os produtos em
+grade espalham no tempo uma chuva que os postos mostram concentrada.
+
+\paragraph{Com o solo fixo.} Com o solo na mediana da posteriori, o fator de segurança parte de
+1{,}32 e cai para uma faixa que depende da repartição (Tabela~\ref{tab:reparticao}). A faixa entre
+os percentis 5 e 95 equivale a 51--56\% da queda mediana nas três bibliotecas: uma informação que o
+produto não tem muda metade do efeito do evento sobre a encosta. O fator de segurança tem
+correlação de $-0{,}93$ a $-0{,}95$ com o maior total de um dia. As duas séries publicadas dão
+1{,}15 e 1{,}14, nos percentis 81 e 78 da distribuição obtida com as repartições dos pluviômetros:
+são leituras otimistas do evento. A chuva de fato medida no posto a 2{,}7~km do centro leva o mesmo
+perfil a 1{,}08. Nesse solo a encosta representativa, saturada, tem fator de segurança de 1{,}03.
+
+\begin{table}[ht]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Resposta do modelo calibrado aos totais de pêntada do CHIRPS com a repartição diária
+sorteada de cada biblioteca. Fator de segurança: solo na mediana da posteriori, 1\,000 repartições,
+valor inicial de 1{,}32. Probabilidade de desastre: média na posteriori, 150 repartições por 48
+sorteios, resolvidos pelo solucionador.}
+\label{tab:reparticao}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Fator de segurança} & \multicolumn{3}{c}{Probabilidade de desastre} & Maior dia \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Repartições & p5 & med. & p95 & p5 & med. & p95 & (mm), med. \\
+\midrule
+CHIRPS \texttt{rnl} & 1{,}08 & 1{,}14 & 1{,}18 & 0{,}09 & 0{,}16 & 0{,}30 & 107 \\
+CHIRPS \texttt{sat} & 1{,}07 & 1{,}12 & 1{,}17 & 0{,}10 & 0{,}20 & 0{,}37 & 127 \\
+Pluviômetros & 1{,}06 & 1{,}11 & 1{,}17 & 0{,}12 & 0{,}26 & 0{,}38 & 139 \\
+\midrule
+\multicolumn{8}{@{}l}{\emph{Casos de referência}} \\
+Série publicada, \texttt{rnl} & \multicolumn{3}{c}{1{,}15} & \multicolumn{3}{c}{0{,}16} & 86 \\
+Série publicada, \texttt{sat} & \multicolumn{3}{c}{1{,}14} & \multicolumn{3}{c}{0{,}14} & 93 \\
+Total repartido por igual & \multicolumn{3}{c}{1{,}20} & \multicolumn{3}{c}{0{,}07} & 46 \\
+Total em um só dia & \multicolumn{3}{c}{1{,}06} & \multicolumn{3}{c}{0{,}39} & 232 \\
+Repartição do pluviômetro, total do CHIRPS & \multicolumn{3}{c}{1{,}11} & \multicolumn{3}{c}{0{,}23} & 155 \\
+Chuva medida no pluviômetro (318~mm) & \multicolumn{3}{c}{1{,}08} & \multicolumn{3}{c}{0{,}32} & 184 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Na probabilidade de desastre.} Integrando sobre a posteriori do solo, a probabilidade
+de desastre para os mesmos totais vai de 0{,}07 (total repartido por igual) a 0{,}39 (total em um
+dia), e entre os percentis 5 e 95 das repartições observadas varia por um fator de três a três e
+meio em qualquer das bibliotecas (Figura~\ref{fig:reparticao}). A mediana sobe de 0{,}16 com as
+repartições do \texttt{rnl} para 0{,}20 com as do \texttt{sat} e 0{,}26 com as dos pluviômetros.
+As duas séries publicadas dão 0{,}16 e 0{,}14, nos percentis 17 e 12 da distribuição obtida com as
+repartições dos pluviômetros, e a chuva medida no posto dá 0{,}32. Usar a série diária publicada
+reduz a probabilidade à metade em relação à chuva medida; parte dessa diferença vem do total (318
+contra 293~mm) e parte, da repartição (0{,}23 com a repartição do posto e o total do CHIRPS).
+
+\paragraph{Contra a incerteza do solo.} A repartição responde por 2\% da variância do fator de
+segurança e o solo, por 96\% a 97\%. Na probabilidade de desastre, que é o que o modelo calibrado
+entrega, a repartição responde por 21\% a 30\%, o solo por 40\% a 54\% e a interação por 25\% a
+30\%. O desvio-padrão da probabilidade devido à repartição, com o solo fixo, é de 0{,}09 a 0{,}13;
+o devido ao solo, com a repartição fixa, de 0{,}10 a 0{,}17. As duas fontes de incerteza são da
+mesma ordem na quantidade que decide. O solo continua a maior, porque seis desastres o deixam
+largamente indeterminado; a repartição é a única das duas que pode ser reduzida com dado que já
+existe.
+
+O tamanho do efeito depende de quão perto da ruptura está a encosta calibrada. Com as prioris de
+bordas rígidas da primeira formulação (Seção~\ref{sec:calibracao}), a encosta saturada ficava com
+fator de segurança de 1{,}13, a probabilidade variava de 0{,}08 a 0{,}21 entre a repartição
+uniforme e a concentrada, e a repartição respondia por cerca de um quinto da variância da
+probabilidade. Com as prioris atuais a encosta saturada fica em 1{,}03 e o mesmo contraste vai de
+0{,}07 a 0{,}39. Quanto mais próxima do limiar, mais a encosta responde ao dia em que a chuva
+caiu.
+
+\paragraph{Substituto.} Um \emph{gradient boosting} treinado em 2\,400 simulações erra 0{,}015 no
+fator de segurança em 600 simulações de teste ($R^2=0{,}96$), e uma rede neural, 0{,}019. Esse erro
+é da ordem do efeito da repartição com o solo fixo (desvio-padrão de 0{,}03), razão pela qual a
+grade desta seção foi resolvida pelo solucionador (21\,888 soluções, 32 minutos em dez processos)
+e não pelo substituto.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{simulacao/reparticao_chuva/reparticao_fs.png}
+\caption{Esquerda: o evento em Nova Friburgo nas duas versões do CHIRPS e no pluviômetro mais
+próximo, com 40 repartições sorteadas. Centro: probabilidade de desastre do modelo calibrado para
+150 repartições de cada biblioteca, com os casos de referência. Direita: parcela da variância do
+fator de segurança e da probabilidade de desastre devida ao dia da chuva, ao solo e à interação
+(repartições dos pluviômetros). O carimbo indica experimento numérico: os
+totais de chuva e o modelo calibrado são reais, as repartições são sorteadas.}
+\label{fig:reparticao}
+\end{figure}
+
+\FloatBarrier
+\subsection{Inventário de cicatrizes de janeiro de 2011 por satélite (E5)}\label{sec:res-inventario}
+
+O detector da Seção~\ref{sec:met-espacial} encontra 775 manchas de cicatriz em Nova Friburgo, com
+5{,}0~km$^2$ no total (0{,}5\% da área vista; mediana de 0{,}36~ha por mancha, maior de 14{,}6~ha),
+concentradas no noroeste do município (Figura~\ref{fig:cicatrizes}). Outros 1{,}7~km$^2$ de perda
+de vegetação ficam abaixo de 15° e são tratados à parte, como depósito, inundação ou mudança de
+uso.
+
+\paragraph{Ruído de fundo.} No par de controle o detector acusa 1{,}7~km$^2$ em encosta. Tomado
+como estimativa de falsos positivos, isso dá até um terço da área do inventário. O ruído depende
+da declividade (Tabela~\ref{tab:cicatrizes}): entre 30 e 45° o evento afeta 12{,}4‰ do terreno e
+o controle, 1{,}0‰; abaixo de 20° os dois têm a mesma ordem. O inventário é confiável em encosta
+íngreme e fraco em terreno suave. Antes do filtro de mancha mínima, a razão entre a área do evento e a do
+controle em encosta fica entre 3{,}7 e 4{,}2 para limiares $\ell$ de 0{,}15 a 0{,}30; depois dele,
+no limiar adotado, é de 3{,}0.
+
+\paragraph{Concordância entre órbitas.} No trecho visto pelas duas órbitas, 3\,963 células de
+encosta são detectadas pelas duas, 1\,091 só pela oeste e 2\,980 só pela leste (índice de Jaccard
+de 0{,}49). A órbita leste cobre só 39\% a 58\% do município em cada cena.
+
+\paragraph{Comparação com o publicado.} Na bacia do Córrego D'Antas, um inventário feito com
+relevo de 10~m atribui 55\% da área deslizada à classe de 30 a 45°, que ocupa 28\% da bacia. No
+nosso inventário municipal essa classe tem 28\% da área detectada e 18\% do terreno: a mesma
+classe é a mais sobrerrepresentada entre as encostas, com razão de frequência de 1{,}5 contra 2{,}0
+do estudo publicado. A contagem de manchas não se compara: inventários em imagem submétrica
+registram 2\,272 e 3\,622 cicatrizes, e a 30~m as estreitas somem ou se fundem.
+
+\begin{table}[ht]
+\centering\small
+\caption{Área com perda de vegetação por classe de declividade, em partes por mil do terreno da
+classe, no evento (2010 a 2011) e no controle (2008 a 2010). As classes abaixo de 15° não entram
+no inventário de cicatrizes.}
+\label{tab:cicatrizes}
+\begin{tabular}{l r r r}
+\toprule
+Declividade & Terreno (\%) & Evento (‰) & Controle (‰) \\
+\midrule
+0 a 10°  & 12{,}0 & 11{,}9 & 8{,}0 \\
+10 a 20° & 29{,}9 & 5{,}9  & 4{,}4 \\
+20 a 30° & 39{,}1 & 6{,}6  & 3{,}2 \\
+30 a 45° & 17{,}9 & 12{,}4 & 1{,}0 \\
+acima de 45° & 1{,}2 & 5{,}0 & 0{,}1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{real/cicatrizes_2011/mapa_cicatrizes.png}
+\caption{Cicatrizes de janeiro de 2011 em Nova Friburgo detectadas por queda de NDVI no Landsat~5,
+sobre o relevo Copernicus de 30~m.}
+\label{fig:cicatrizes}
+\end{figure}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{real/cicatrizes_2011/declividade_e_controle.png}
+\caption{Perda de vegetação por classe de declividade no evento e no par de controle.}
+\label{fig:controle}
+\end{figure}
+
+\FloatBarrier
+\subsection{Validação espacial contra as cicatrizes (E6)}\label{sec:res-espacial}
+
+No recorte de 30° ou mais há 171\,732 células (155~km$^2$), das quais 2\,347 são de cicatriz
+(1{,}4\%). A Tabela~\ref{tab:espacial} dá a AUC de cada preditor e a
+Figura~\ref{fig:chuvaprodutos}, a chuva de cada produto.
+
+\begin{table}[ht]
+\centering\small
+\caption{Área sob a curva ROC contra as cicatrizes de 2011, nas células com declividade de 30° ou
+mais; entre colchetes, o intervalo de 90\% por reamostragem de blocos. A declividade sozinha dá
+0{,}49 [0{,}47; 0{,}58], e o modelo com chuva uniforme, o mesmo valor; a latitude sozinha dá
+0{,}87 [0{,}75; 0{,}90].}
+\label{tab:espacial}
+\begin{tabularx}{\textwidth}{@{}X r r r r@{}}
+\toprule
+Preditor & BR-DWGD & CHIRPS \texttt{sat} & CHIRPS \texttt{rnl} & MERGE \\
+\midrule
+Total de 10 dias & 0{,}86 [0{,}68; 0{,}90] & 0{,}64 [0{,}52; 0{,}80] & 0{,}64 [0{,}52; 0{,}80] & 0{,}70 [0{,}51; 0{,}86] \\
+Chuva de 3 dias & 0{,}85 [0{,}65; 0{,}90] & 0{,}74 [0{,}62; 0{,}84] & 0{,}47 [0{,}36; 0{,}66] & 0{,}44 [0{,}28; 0{,}67] \\
+Chuva de 3 dias, dentro de faixas de latitude & 0{,}63 [0{,}50; 0{,}73] & 0{,}58 [0{,}51; 0{,}71] & 0{,}50 [0{,}46; 0{,}61] & 0{,}40 [0{,}30; 0{,}58] \\
+Infiltração (tensão de sucção) & 0{,}83 [0{,}66; 0{,}88] & 0{,}68 [0{,}57; 0{,}79] & 0{,}42 [0{,}33; 0{,}63] & 0{,}46 [0{,}29; 0{,}71] \\
+Modelo, espessura constante & 0{,}55 [0{,}53; 0{,}62] & 0{,}52 [0{,}50; 0{,}60] & 0{,}49 [0{,}47; 0{,}59] & 0{,}49 [0{,}47; 0{,}60] \\
+Modelo, espessura variável & 0{,}56 [0{,}54; 0{,}63] & 0{,}53 [0{,}51; 0{,}61] & 0{,}49 [0{,}47; 0{,}59] & 0{,}49 [0{,}46; 0{,}61] \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{A repartição muda a ordenação, com o total fixo.} Os dois CHIRPS têm o mesmo total de
+dez dias em cada célula (185 a 302~mm), e esse total ordena as cicatrizes com AUC de 0{,}64. A
+repartição do \texttt{sat}, que põe o dia mais chuvoso em 12 de janeiro, como os pluviômetros,
+eleva a AUC da chuva de três dias para 0{,}74 (ganho de 0{,}08 sobre o total; intervalo de 90\%:
+0{,}01 a 0{,}15). A do \texttt{rnl}, que o põe em 14, derruba para 0{,}47 (perda de 0{,}15;
+0{,}01 a 0{,}26). A diferença pareada entre as duas versões é de 0{,}22 (0{,}06 a 0{,}35), positiva
+em 99{,}5\% das reamostras. No MERGE o efeito tem o mesmo sentido do \texttt{rnl}: 0{,}70 no total
+e 0{,}44 em três dias. Na grade de pluviômetros o total e a chuva de três dias dão o mesmo
+(0{,}86 e 0{,}85), porque ali quase toda a chuva caiu em três dias.
+
+\paragraph{O sinal da chuva não está separado da geografia.} A latitude sozinha ordena as
+cicatrizes tão bem quanto a chuva dos pluviômetros (0{,}87 contra 0{,}85; diferença de $-0{,}03$,
+de $-0{,}10$ a $0{,}02$). A chuva de três dias do BR-DWGD tem correlação de 0{,}82 com a latitude,
+a do \texttt{sat}, de 0{,}66, e as do \texttt{rnl} e do MERGE, de 0{,}26: os produtos que ordenam
+bem são os que crescem para o norte. O placebo confirma que há um gradiente de fundo
+(Figura~\ref{fig:controles}): a mesma chuva de 2011 ``prevê'' a perda de vegetação de 2008 a 2010
+com AUC de 0{,}64 (BR-DWGD; 0{,}51 a 0{,}71) e 0{,}62 (\texttt{sat}), e a latitude, com 0{,}69.
+Contra as cicatrizes de 2011, no mesmo domínio, os valores são 0{,}83, 0{,}70 e 0{,}84: a chuva
+explica o evento mais do que explica o placebo, mas parte da sua AUC é geografia.
+
+Dentro de faixas de latitude, a chuva de três dias do BR-DWGD cai para 0{,}63 e a do \texttt{sat}
+para 0{,}58, ainda acima de 0{,}5 por margem estreita; a do \texttt{rnl} fica em 0{,}50. A
+diferença pareada entre \texttt{sat} e \texttt{rnl} cai para 0{,}07 ($-0{,}002$ a $0{,}18$), positiva
+em 94{,}5\% das reamostras. O contraste entre as duas repartições sobrevive ao controle em sinal e
+perde a significância convencional. A Seção~\ref{sec:res-extensao} repete a conferência na região e
+com um inventário independente.
+
+\paragraph{A infiltração preserva o sinal; a estabilidade o perde.} A tensão de sucção calculada
+pela equação de Richards mantém a ordenação da chuva (0{,}83 com o BR-DWGD) e não acrescenta a
+ela. Com o termo de estabilidade, a AUC cai para 0{,}55: acima da declividade sozinha (ganho de
+0{,}05; 0{,}02 a 0{,}08) e 0{,}3 abaixo da chuva. No modelo, a probabilidade é dominada pela
+declividade do relevo de 30~m, que não distingue, entre as encostas de 30° ou mais, as que
+romperam (0{,}49). No recorte de 15° ou mais o quadro é o mesmo: 0{,}82 para a chuva de três dias
+do BR-DWGD, 0{,}58 para a declividade e 0{,}60 para o modelo. Fazer a espessura do solo diminuir
+com a declividade~\eqref{eq:espessura} melhora o modelo em 0{,}013 (0{,}006 a 0{,}022) com o
+BR-DWGD e em 0{,}010 (0{,}004 a 0{,}016) com o \texttt{sat}, e o deixa 0{,}25 (0{,}08 a 0{,}34)
+abaixo da chuva sozinha (Figura~\ref{fig:aucespessura}). Um estudo com SINMAP e relevo de 10~m
+relata AUC de 0{,}65 a 0{,}80 para o mesmo evento \citep{cardozo2019}; a resolução do relevo e o
+inventário, que aqui inclui o percurso do material e até um terço de falsos positivos, são as
+explicações candidatas, e este experimento não as separa.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{real/validacao_espacial_2011/chuva_por_produto.png}
+\caption{Maior chuva de três dias entre 6 e 15 de janeiro de 2011 em Nova Friburgo, por produto,
+com as cicatrizes em preto.}
+\label{fig:chuvaprodutos}
+\end{figure}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{real/validacao_espacial_2011/controles_geograficos.png}
+\caption{Controles geográficos, nas células com declividade de 30° ou mais. Esquerda: AUC da
+latitude e da chuva de três dias contra as cicatrizes de 2011 e contra o placebo (perda de
+vegetação de 2008 a 2010), no domínio visto nos dois pares de cenas. Direita: AUC da chuva de três
+dias e do total de dez dias no município inteiro e só entre células da mesma faixa de latitude.
+Barras de erro: intervalo de 90\% por reamostragem de blocos.}
+\label{fig:controles}
+\end{figure}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{real/validacao_espacial_2011/auc_espessura_variavel.png}
+\caption{Área sob a curva ROC contra as cicatrizes de 2011, com espessura de solo constante e
+variável, nos dois recortes de declividade. Barras de erro: intervalo de 90\% por reamostragem de
+blocos.}
+\label{fig:aucespessura}
+\end{figure}
+
+\FloatBarrier
+\subsection{Região Serrana, inventário independente e outros eventos (E7)}\label{sec:res-extensao}
+
+\paragraph{O detector contra o inventário publicado.} Na Região Serrana o detector encontra
+8{,}9~km$^2$ de cicatriz em encosta de 15° ou mais (4{,}8 em Nova Friburgo, 2{,}6 em Teresópolis e
+1{,}4 em Petrópolis), contra 3{,}0~km$^2$ no par de controle; em 30° ou mais, 3{,}4 contra
+0{,}3~km$^2$. Na área comum com o inventário publicado, 78\% da área que detectamos fica a até
+60~m de um polígono publicado. A mesma fração é de 10\% para o terreno e de 11\% para as detecções
+do par de controle: o que o detector acusa no evento são cicatrizes, e o que acusa no controle é
+ruído sem relação com elas. A cobertura é parcial: 34\% da área publicada fica a até 60~m de uma
+detecção nossa. O inventário por Landsat é um subconjunto confiável do publicado, enviesado para as
+cicatrizes maiores.
+
+\paragraph{A chuva na escala da região.} Com os três municípios juntos, nenhum produto ordena as
+cicatrizes de modo robusto (Tabela~\ref{tab:regiao}). Contra o nosso inventário, a chuva de três
+dias do BR-DWGD dá 0{,}62 (intervalo de 90\%: 0{,}40 a 0{,}83), a do \texttt{sat}, 0{,}55, e a do
+\texttt{rnl}, 0{,}49; a latitude sozinha dá 0{,}73. Contra o inventário publicado, 0{,}58, 0{,}46 e
+0{,}48. Todos os intervalos incluem 0{,}5. A diferença pareada entre \texttt{sat} e \texttt{rnl} é
+de $+0{,}06$ ($+0{,}005$ a $+0{,}14$) com o nosso inventário e de $-0{,}02$ ($-0{,}06$ a $+0{,}02$)
+com o publicado: o contraste visto em Nova Friburgo não se repete na região.
+
+\begin{table}[ht]
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\caption{Área sob a curva ROC da maior chuva de três dias contra as cicatrizes de janeiro de 2011,
+em células com declividade de 30° ou mais, por município e por inventário. Região: os três
+municípios para o inventário por Landsat (3\,792 células de cicatriz) e a área mapeada pelos
+autores para o publicado (18\,705). Entre colchetes, intervalo de 90\% por reamostragem de blocos;
+por município, só a estimativa pontual.}
+\label{tab:regiao}
+\begin{tabularx}{\textwidth}{@{}l X r r r r r@{}}
+\toprule
+Domínio & Inventário & BR-DWGD & CHIRPS \texttt{sat} & CHIRPS \texttt{rnl} & MERGE & Latitude \\
+\midrule
+Região & Landsat & 0{,}62 [0{,}40; 0{,}83] & 0{,}55 [0{,}37; 0{,}74] & 0{,}49 [0{,}33; 0{,}65] & 0{,}41 [0{,}30; 0{,}59] & 0{,}73 [0{,}60; 0{,}85] \\
+Região & publicado & 0{,}58 [0{,}38; 0{,}77] & 0{,}46 [0{,}32; 0{,}63] & 0{,}48 [0{,}34; 0{,}64] & 0{,}35 [0{,}27; 0{,}53] & 0{,}63 [0{,}49; 0{,}77] \\
+\midrule
+Nova Friburgo & Landsat & 0{,}87 & 0{,}74 & 0{,}46 & 0{,}43 & 0{,}88 \\
+Nova Friburgo & publicado & 0{,}74 & 0{,}51 & 0{,}40 & 0{,}40 & 0{,}77 \\
+Teresópolis & Landsat & 0{,}25 & 0{,}14 & 0{,}14 & 0{,}22 & 0{,}53 \\
+Teresópolis & publicado & 0{,}33 & 0{,}20 & 0{,}20 & 0{,}32 & 0{,}51 \\
+Petrópolis & Landsat & 0{,}78 & 0{,}74 & 0{,}76 & 0{,}55 & 0{,}59 \\
+Petrópolis & publicado & 0{,}46 & 0{,}48 & 0{,}52 & 0{,}26 & 0{,}44 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Por município.} A decomposição mostra por quê. Em Nova Friburgo o resultado da seção
+anterior se mantém com o inventário publicado, atenuado: 0{,}74 para o BR-DWGD, 0{,}51 para o
+\texttt{sat} e 0{,}40 para o \texttt{rnl}, com a latitude em 0{,}77. Em Teresópolis a relação se
+inverte em todos os produtos e nos dois inventários (0{,}14 a 0{,}33): as cicatrizes estão onde os
+produtos põem menos chuva. Ali os deslizamentos se concentram na borda oeste do município
+(Figura~\ref{fig:regiao}), e os produtos de 5 a 10~km põem o máximo mais a leste; o deslocamento
+entre a anomalia de chuva dos produtos de satélite e a área deslizada neste evento já foi relatado
+\citep{marc2022satellite}. Em Petrópolis, que o inventário publicado cobre só em parte, os dois
+inventários discordam. A chuva em grade, de pluviômetro ou de satélite, não localiza as cicatrizes
+dentro da área atingida; o que em Nova Friburgo parecia localização era a coincidência de dois
+gradientes para o norte.
+
+\paragraph{O que resta da repartição.} Em um ponto as duas versões do CHIRPS diferem de modo
+consistente: a chuva de três dias do \texttt{sat} ordena melhor do que o total da janela, que é o
+mesmo nas duas versões, nos dois inventários (ganho de 0{,}05, de 0{,}02 a 0{,}09, com o nosso; de
+0{,}04, de 0{,}01 a 0{,}09, com o publicado). Com o \texttt{rnl} o ganho aparece só com o
+publicado (0{,}06). O efeito é pequeno e não distingue as versões entre si.
+
+\paragraph{Outros eventos.} Em Niterói e no Rio de Janeiro, em abril de 2010, e em Paraty e Angra
+dos Reis, em abril de 2022, o detector não encontra sinal acima do ruído de fundo. No primeiro, a
+área detectada em encosta de 15° ou mais é de 9{,}7~km$^2$ no evento e de 13{,}7~km$^2$ no
+controle; no segundo, de 0{,}65 e 0{,}74~km$^2$. A AUC da chuva fica em torno de 0{,}5 e igual à
+do placebo nos dois. Em 2010 não há cena limpa do Landsat~5 nos cinco meses seguintes ao evento, e
+as encostas com vegetação estão na borda da área urbana, onde a mudança de uso domina a perda de
+vegetação. Em 2022 os deslizamentos foram poucos e pequenos para células de 30~m. O detector por
+queda de NDVI a 30~m serve a eventos com milhares de cicatrizes em área florestada, como o de
+2011, e não a eventos menores. Para esses dois não encontramos inventário aberto.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{real/evento_serrana_2011/chuva_por_produto.png}
+\caption{Maior chuva de três dias entre 6 e 15 de janeiro de 2011 em Petrópolis, Teresópolis e
+Nova Friburgo (de oeste para leste), por produto, com as cicatrizes detectadas em preto.}
+\label{fig:regiao}
+\end{figure}
+
+\FloatBarrier
+\subsection{Validação no tempo: a data dos desastres registrados (E8)}\label{sec:res-temporal}
+
+Entre fevereiro de 1998 e novembro de 2025 o Atlas tem 1\,266 registros ligados a chuva no estado
+com série completa nas duas versões do CHIRPS, em 91 municípios e 689 datas distintas (994
+hidrológicos e 272 de movimento de massa); 1\,189 têm também a grade de pluviômetros.
+
+\begin{table}[ht]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Posição da chuva em relação à data do registro de desastre, por fonte, em 1\,266
+registros do estado do Rio de Janeiro (1998--2025). Diferença entre as versões pareada por
+registro; intervalo de 90\% por reamostragem de datas.}
+\label{tab:temporal}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & \texttt{rnl} & \texttt{sat} & Pluviômetros & \texttt{sat} menos \texttt{rnl} \\
+\midrule
+Dia mais chuvoso a até um dia da data & 55{,}1\% & 58{,}5\% & 62{,}1\% & $+3{,}3$ [$+0{,}3$; $+6{,}6$] p.p. \\
+Dia mais chuvoso na data & 25{,}8\% & 28{,}7\% & 24{,}9\% & $+2{,}9$ [$-0{,}7$; $+6{,}5$] p.p. \\
+Fração da chuva da janela de $d-1$ a $d+1$ & 0{,}418 & 0{,}448 & 0{,}459 & $+0{,}030$ [$+0{,}016$; $+0{,}043$] \\
+Três dias acima do percentil 95 próprio & 48{,}6\% & 49{,}6\% & 55{,}1\% & $+1{,}0$ [$-0{,}8$; $+3{,}0$] p.p. \\
+Três dias acima do percentil 99 próprio & 25{,}4\% & 27{,}2\% & 31{,}0\% & $+1{,}8$ [$-0{,}5$; $+4{,}3$] p.p. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+As três fontes se ordenam do mesmo modo em todas as medidas (Tabela~\ref{tab:temporal},
+Figura~\ref{fig:temporal}): a versão \texttt{rnl} é a que menos põe a chuva perto da data do
+desastre, a \texttt{sat} fica no meio e os pluviômetros, à frente. A \texttt{sat} acerta o dia em
+3{,}3 pontos percentuais mais registros do que a \texttt{rnl} (intervalo de 90\%: 0{,}3 a 6{,}6;
+positiva em 96\% das reamostras) e concentra mais chuva em torno da data (0{,}030; 0{,}016 a
+0{,}043; positiva em todas). Os pluviômetros superam a \texttt{sat} pela mesma margem no acerto
+(3{,}3 pontos; 0{,}4 a 6{,}3). Nas janelas com 100~mm ou mais (808 registros) a diferença entre as
+versões é de 3{,}8 pontos ($-0{,}4$ a $8{,}0$). Nos registros de movimento de massa, sozinhos, não
+há diferença mensurável (1{,}1 ponto; $-5{,}1$ a $7{,}4$, em 272 registros).
+
+O efeito é pequeno: as duas versões põem o dia mais chuvoso a mais de um dia da data em mais de
+40\% dos registros, e os próprios pluviômetros o fazem em 38\%, o que mede tanto o erro das datas
+registradas quanto o da chuva. Mas ele tem o sinal previsto, aparece em centenas de eventos
+independentes e não depende de inventário de cicatrizes nem da resolução espacial dos produtos. É
+evidência, com observação independente, de que a repartição pelo IMERG fica mais perto do que
+ocorreu do que a repartição pelo ERA5.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{real/validacao_temporal/validacao_temporal.png}
+\caption{Esquerda: dia mais chuvoso da janela de 11 dias em relação à data do registro de
+desastre, por fonte de chuva. Os pluviômetros têm um segundo pico no dia seguinte, efeito da
+convenção de horário da leitura. Direita: fração dos registros com o dia mais chuvoso a até um dia
+da data, por versão do CHIRPS.}
+\label{fig:temporal}
+\end{figure}
+
+\FloatBarrier
+\section{Discussão}\label{sec:discussao}
+
+\paragraph{O que se sustenta.} As duas versões diárias do CHIRPS~v3 somam o mesmo total e
+discordam nos dias: a correlação diária entre elas é de 0{,}76, o dia do máximo anual coincide em
+um terço dos anos, e em janeiro de 2011 a versão \texttt{rnl} põe o pico dois a três dias depois
+do observado nos três municípios da Região Serrana, enquanto a \texttt{sat} o põe no dia certo com
+metade da altura. As repartições observadas em pluviômetros são mais concentradas do que as de
+qualquer das versões. Em um modelo de encosta calibrado contra o registro de desastres, essa
+diferença tem consequência mensurável: com os totais fixos, a repartição muda metade da queda do
+fator de segurança e triplica a probabilidade de desastre entre os percentis 5 e 95, e as séries
+publicadas dão metade da probabilidade obtida com a chuva medida. E a diferença entre as
+versões aparece contra observação independente: em 1\,266 registros de desastre no estado, a
+versão pelo IMERG põe o dia mais chuvoso a até um dia da data em 58{,}5\% dos casos e a pelo ERA5,
+em 55{,}1\%, com os pluviômetros em 62{,}1\%.
+
+\paragraph{O que não se sustenta.} A conferência contra as cicatrizes não confirma que a
+repartição mude a capacidade da chuva de explicar onde a encosta rompeu. Em Nova Friburgo o
+contraste entre as versões é grande (0{,}74 contra 0{,}47) e seria fácil relatá-lo como
+confirmação. Ele encolhe para 0{,}07 quando se retira o gradiente norte--sul, não aparece com o
+inventário independente na escala da região e convive com uma relação invertida no município
+vizinho. A leitura mais simples é que produtos de 5 a 10~km não resolvem a posição da chuva dentro
+da área atingida por um sistema convectivo, de modo que a AUC dentro de um município mede sobretudo
+a coincidência entre gradientes suaves. O mesmo vale para o modelo de talude infinito por célula,
+que a 30~m não acrescenta à chuva.
+
+\paragraph{Implicação para o uso.} Estatísticas de um dia tiradas do CHIRPS diário dependem de uma
+escolha de versão que o usuário em geral não sabe que fez, e em estudos de deflagração essa escolha
+desloca o evento no tempo. A recomendação que os resultados sustentam é trabalhar com totais de
+pêntada quando possível, repetir toda análise diária com as duas versões e, em modelos de
+resposta da encosta, tratar a repartição como variável incerta em vez de dado, com repartições
+tiradas de pluviômetros. Entre as duas versões, a evidência no tempo favorece a repartição pelo IMERG
+por margem pequena. Os resultados não sustentam usar a posição das cicatrizes dentro de um evento
+para escolher entre produtos de chuva.
+
+\paragraph{Controles.} A latitude como preditor, o placebo no par de cenas anterior ao evento e a
+repetição com um inventário independente custaram pouco e mudaram a conclusão. Em validações
+espaciais com poucas células de chuva distintas, eles deveriam ser parte do protocolo.
+
+\FloatBarrier
+\section{Conclusões}\label{sec:conclusoes}
+
+\begin{enumerate}
+\item As duas versões diárias do CHIRPS~v3 têm o mesmo total de pêntada e correlação diária de
+0{,}76 no estado do Rio de Janeiro; a versão pelo IMERG concentra mais a chuva (maior dia do ano
+14\% maior), e as duas concentram menos do que os pluviômetros.
+\item Em janeiro de 2011 a versão pelo ERA5 desloca o pico em dois a três dias em Nova Friburgo,
+Teresópolis e Petrópolis; a versão pelo IMERG acerta o dia e registra cerca de metade do pico
+medido.
+\item Em um modelo de encosta calibrado, com os totais de pêntada fixos, a repartição diária
+responde por 51\% a 56\% da queda do fator de segurança com o solo fixo e por 21\% a 30\% da
+variância da probabilidade de desastre quando a incerteza do solo entra; a probabilidade varia de
+0{,}07 a 0{,}39 entre a repartição uniforme e a concentrada em um dia.
+\item Um detector de cicatrizes por queda de NDVI em Landsat de 30~m, com par de controle, recupera
+um subconjunto confiável de um inventário publicado do evento de 2011 (78\% da área detectada a até
+60~m de uma cicatriz publicada, contra 10\% ao acaso) e não encontra sinal em dois eventos menores.
+\item Em 1\,266 registros de desastre do estado entre 1998 e 2025, a versão pelo IMERG põe o dia
+mais chuvoso a até um dia da data do registro em 3{,}3 pontos percentuais mais casos do que a
+versão pelo ERA5 (intervalo de 90\%: 0{,}3 a 6{,}6), e os pluviômetros, em 3{,}3 pontos mais do que
+ela.
+\item A chuva em grade, de pluviômetro ou de satélite, não localiza as cicatrizes dentro da área
+atingida em 2011. O contraste entre as duas versões do CHIRPS visto em um município não resiste
+aos controles geográficos nem ao inventário independente.
+\end{enumerate}
+
+\FloatBarrier
+\section{Extensões metodológicas previstas}\label{sec:proximos}
+
+\paragraph{O dia da chuva como variável latente.} O passo seguinte é levar a repartição para
+dentro da inferência: condicionar a resposta da encosta ao total da pêntada e integrar sobre
+repartições compatíveis com ele, das quais as versões \texttt{rnl} e \texttt{sat} são duas
+amostras, na própria calibração contra o registro de desastres.
+
+\paragraph{Evento independente com inventário aberto.} Os deslizamentos de 18 e 19 de fevereiro de
+2023 no litoral norte de São Paulo têm três inventários abertos de cicatrizes: dois restritos a São
+Sebastião, um deles com parte de Ilhabela \citep{coelho2024landslides,coelho2024zenodo,bonini2025landslide},
+e um que cobre os cinco municípios de Bertioga a Ubatuba, ainda sem artigo revisado
+\citep{stabile2026inventory}. A chuva se concentrou em menos de um dia, com 683~mm em menos de 15~h
+\citep{marengo2024heavy}, fora do estado do Rio de Janeiro. É o teste
+independente mais direto do que se viu aqui, e pede chuva de radar ou de pluviômetros densos, dado
+que a chuva em grade de 5 a 10~km não localizou as cicatrizes em 2011.
+
+\FloatBarrier
+\section{Limitações}\label{sec:limites}
+
+\begin{itemize}
+\item O CHIRPS diário atenua e desloca o extremo de um dia: em Nova Friburgo, em 12 de janeiro de
+2011, dá 23~mm (\texttt{rnl}) ou 93~mm (\texttt{sat}) onde os pluviômetros registraram de 180 a
+270~mm. A deflagração de deslizamentos pede chuva de pluviômetro ou de radar.
+\item A conferência contra o CEMADEN usa oito meses de um ano e cópia de terceiro dos dados, em
+que um quarto dos postos precisou ser descartado por um controle de consistência; a base oficial
+não foi consultada.
+\item As datas dos registros de desastre têm folga de pelo menos um dia, e a chuva municipal do
+CHIRPS e a célula de pluviômetro mais próxima do centro do município não medem a mesma área.
+\item O inventário de cicatrizes vem de imagens de 30~m, sem conferência de campo: até um terço da
+área pode ser falso positivo, as manchas incluem o percurso do material e a contagem não se compara
+à de inventários em imagem submétrica.
+\item As prioris do solo usam valores publicados para Nova Friburgo, mas a curva de retenção é de
+manual, as fontes de condutividade discordam em ordens de grandeza e a relação entre espessura e
+declividade não é medida no local.
+\item A validação espacial cobre um evento com sinal; os outros dois eventos tentados não deram
+inventário utilizável. Com 19 a 41 células de chuva de pluviômetro por domínio, os intervalos por
+blocos são largos, e as estimativas por município não têm intervalo.
+\item O modelo de encosta é o de uma encosta representativa de Nova Friburgo, calibrado com seis
+desastres em 60 eventos; a probabilidade que ele dá separa pouco e a incerteza do solo domina.
+\item O inventário publicado usado como referência foi rasterizado a 30~m contando toda célula
+tocada por um polígono, o que superestima a sua área.
+\end{itemize}
+
+\bibliographystyle{plainnat}
+\bibliography{../referencias,novas_referencias}
+
+\end{document}

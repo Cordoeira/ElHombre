@@ -1,0 +1,7 @@
+fonte,resolucao_espacial,origem_da_informacao,resolucao_temporal,periodo,observacao
+"CHIRPS v3, pêntada","0,05° (~5,3 km)",satélite infravermelho + estações,5 dias,1981 em diante,é o dado: os dois produtos diários somam este total
+CHIRPS v3 diário rnl,"0,05° nominal","dia e célula repartidos pelo ERA5, de 0,25° (~27 km)",1 dia (UTC),1981-01-01 a 2026-10-31,série longa e homogênea
+CHIRPS v3 diário sat,"0,05° nominal","dia e célula repartidos pelo IMERG, de 0,1° (~11 km)",1 dia (UTC),1998-01-01 a 2026-10-31,mais detalhe na repartição; começa em 1998
+Pluviômetros do CEMADEN,ponto,193 postos em 62 municípios,acumulado de 24 h,2026-01-01 a 2026-08-31,medida direta; um único ano (derivado de terceiro)
+Agregação municipal,1 a 141 células por município (mediana 13),média e máximo das células com centro no município,1 dia,igual ao produto,entrada dos modelos de perdas
+Série da RMSP (scripts 12 e 14),uma série regional,CHIRPS v2 agregado em 39 municípios (derivado de terceiro),1 dia,1991 a 2025,o v2 sai de operação em dez/2026

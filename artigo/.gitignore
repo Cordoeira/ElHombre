@@ -1,0 +1,12 @@
+# Intermediários do LaTeX (o PDF compilado fica no repositório)
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.toc
+*.synctex.gz
+# os registros de execução dentro dos pacotes de resultados entram
+!*/resultados/**/*.log

@@ -1,0 +1,4 @@
+[inferencia_acelerada] rede ...
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+[inferencia_acelerada] rede: 5.9 s
+[inferencia_acelerada] concluído em 5.9 s nesta chamada; soma das etapas em cache: 520.0 s

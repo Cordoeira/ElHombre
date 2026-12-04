@@ -1,0 +1,128 @@
+{
+ "atlas": {
+  "repo": "Leoneldfernandes/desastres-no-brasil",
+  "commit": "1e9b8069255f4ae4dec6d68331cb32b6d74c1fa0",
+  "origem_oficial": "Atlas Digital de Desastres no Brasil (MIDR/Sedec), base consolidada v1.1 de 06/08/2026, 1991-2025",
+  "url_oficial": "https://atlasdigital.mdr.gov.br",
+  "licenca_repo": "sem arquivo de licença",
+  "ressalva": "Derivado de terceiro: um registro por protocolo, com prejuízos públicos (PEPL) e privados (PEPR), em valores JÁ CORRIGIDOS pelo Atlas (IGP-DI). Não traz danos materiais nem os valores originais; a planilha oficial traz.",
+  "arquivos": {
+   "data/manifest.json": {
+    "bytes": 6516,
+    "sha256": "08bdd79cb6724035b866f0adc71c9a5a3c282b016aae6b6e277ecdf18a63c94c"
+   },
+   "data/events/RJ.json.gz": {
+    "bytes": 34805,
+    "sha256": "0db69d04da0e0d99a0bf4b4cf1ff5de3bc5313b970b66919a6a2b03a5aee18da"
+   },
+   "data/events/SP.json.gz": {
+    "bytes": 53565,
+    "sha256": "b4b3250079965876bfbd3b2a6e963f53710c2ff299905dec33ec9c9a7b6c0004"
+   },
+   "data/events/MG.json.gz": {
+    "bytes": 209514,
+    "sha256": "3c2623f444ca91b7e761dea83c0cbad9349ea7cc960a9a549f6c90d9487d6e73"
+   },
+   "data/events/ES.json.gz": {
+    "bytes": 40994,
+    "sha256": "48056cea1321aaedbcaaa24eaf92f756f2907d120eb235b08ce4e51489887755"
+   }
+  }
+ },
+ "rmsp": {
+  "repo": "igorfmoraes/rainfall-and-flood-analisys-in-sao-paulo",
+  "commit": "7896682b2ffce2e695162e76d766388fdbb6dffe",
+  "origem_oficial": "CHIRPS v2.0 diário (UCSB/CHC) agregado nos 39 municípios da RMSP, 1991-2025, e registros do Atlas",
+  "url_oficial": "https://www.chc.ucsb.edu/data/chirps",
+  "licenca_repo": "AGPL-3.0",
+  "ressalva": "Série regional (média e máximo entre municípios por dia), não por município. O rótulo é desastre REGISTRADO (enxurrada, inundação ou alagamento), não alagamento físico.",
+  "arquivos": {
+   "data/processed/dataset_rmsp_extended.csv": {
+    "bytes": 3650441,
+    "sha256": "fb838303059776e9fc5725b9096a0287e4b583ac42850dae1acd3856371c674e"
+   }
+  }
+ },
+ "pam": {
+  "repo": "renecriz-lang/dashboard-agricola-brasil",
+  "commit": "d3fb5814b3da8fdfb2cc1e8518836d712d5a263b",
+  "origem_oficial": "Produção Agrícola Municipal (IBGE), municípios, 1974-2024: milho, feijão, soja, trigo, cevada",
+  "url_oficial": "https://sidra.ibge.gov.br/pesquisa/pam/tabelas",
+  "licenca_repo": "sem arquivo de licença",
+  "ressalva": "Consolidação de terceiro, sem café, cana ou laranja. Conferida aqui contra uma exportação do SIDRA.",
+  "arquivos": {
+   "dados_consolidados.csv": {
+    "bytes": 31660187,
+    "sha256": "afc1371ace5d07a16b422c672b02758f34a1fe6807def1da175e3735e0c6ab43"
+   }
+  }
+ },
+ "pam_sidra": {
+  "repo": "elisiara/agrodata",
+  "commit": "9669a7ec5e968a3e6433681a4ebb232832938f9a",
+  "origem_oficial": "Exportação da tabela 5457 do SIDRA/IBGE (rendimento médio, 2000-2025, 7 produtos)",
+  "url_oficial": "https://sidra.ibge.gov.br/tabela/5457",
+  "licenca_repo": "sem arquivo de licença",
+  "ressalva": "Usada só para conferir a consolidação da PAM.",
+  "arquivos": {
+   "raw/tabela5457_rendimento_medio_da_producao.csv": {
+    "bytes": 5505037,
+    "sha256": "f59894433355c98674fc2f6e3a85ba9b8b725d0503583df227cb6e5c134a04fa"
+   }
+  }
+ },
+ "cemaden_rj": {
+  "repo": "Pimentel-Andre/monitor-chuva-rj",
+  "commit": "26a6d6316af475add23d7760c1e840cb2562b811",
+  "origem_oficial": "Pluviômetros automáticos do CEMADEN no estado do RJ, acumulados diários, jan-ago 2026",
+  "url_oficial": "https://www.gov.br/cemaden",
+  "licenca_repo": "sem arquivo de licença",
+  "ressalva": "Oito meses de um único ano: serve para estrutura espacial e intensidade, não para variação interanual.",
+  "arquivos": {
+   "web/public/data/serie.json": {
+    "bytes": 679853,
+    "sha256": "7533e7edc3afc2837683910073f70c1592ec8f7b107f28ecb46d65ab75b2def2"
+   }
+  }
+ },
+ "municipios": {
+  "repo": "kelvins/municipios-brasileiros",
+  "commit": "503e2f70bbf1b4b7ec0b1f68b09086ccc38fe861",
+  "origem_oficial": "Código IBGE, nome e coordenadas da sede dos municípios",
+  "url_oficial": "https://www.ibge.gov.br",
+  "licenca_repo": "MIT",
+  "ressalva": "Coordenadas de fonte não oficial.",
+  "arquivos": {
+   "csv/municipios.csv": {
+    "bytes": 390201,
+    "sha256": "22bd03d004361329f69ddfa3f6c99cd53012aa53972a172e10b141288ad0b1fe"
+   }
+  }
+ },
+ "ersst": {
+  "url": "https://raw.githubusercontent.com/pydata/xarray-data/a35297e9da2cc99c811014f0c8a4297345a5c28d/ersstv5.nc",
+  "origem_oficial": "NOAA ERSSTv5, TSM mensal global em 2 graus, 1970-2021 (cópia de exemplo do projeto xarray)",
+  "arquivos": {
+   "ersstv5.nc": {
+    "bytes": 19018028,
+    "sha256": "2ae53611d00069440641ad8ec36b216c9f543462161ae86589723c9d19ff90c6"
+   }
+  }
+ },
+ "atlas_oficial": {
+  "url": "https://atlasdigital.mdr.gov.br/arquivos/2026/BD_Atlas_1991_2025_v1.1_2026.08.06_Consolidado.csv",
+  "origem_oficial": "Atlas Digital de Desastres no Brasil (MIDR/Sedec), base consolidada v1.1 de 06/08/2026, 1991-2025",
+  "arquivos": {
+   "BD_Atlas_1991_2025_v1.1_2026.08.06_Consolidado.csv": {
+    "bytes": 86134318,
+    "sha256": "78f7efd2d853021678ff4af891e938375b9fd0ce77026cbe052a53dae12bf425"
+   },
+   "BD_Atlas_1991_2025_v1.1_2026.08.06_Consolidado.xlsx": {
+    "bytes": 71471620,
+    "sha256": "b7871f503d57887f5a77e7064cbf278cb8a34edfc46c9daddb241c465341cf7e"
+   }
+  },
+  "url_da_planilha": "https://atlasdigital.mdr.gov.br/arquivos/2026/BD_Atlas_1991_2025_v1.1_2026.08.06_Consolidado.xlsx",
+  "moeda": "CSV: valores corrigidos pelo IGP-DI para dezembro de 2025. Planilha: abas de valores originais (a preços do ano do registro), de fatores de correção e de valores corrigidos. As tabelas padronizadas usam os originais."
+ }
+}

@@ -1,0 +1,525 @@
+{
+ "aviso": "DADOS REAIS: registros do Atlas de Desastres no RJ, CHIRPS v3 municipal (rnl e sat) e grade BR-DWGD.",
+ "registros": {
+  "periodo": [
+   "1998-02-01",
+   "2025-11-30"
+  ],
+  "registros_ligados_a_chuva": 1267,
+  "com_serie_completa_nas_duas_versoes": 1266,
+  "com_pluviometro": 1189,
+  "datas_distintas": 689,
+  "municipios": 91,
+  "por_grupo": {
+   "hidrológico": 994,
+   "movimento de massa": 272
+  },
+  "diferenca_media_do_total_da_janela_sat_menos_rnl_mm": -0.9792180094786724,
+  "nota": "A janela de 11 dias não coincide com pêntadas inteiras; os totais das duas versões diferem pouco, não zero."
+ },
+ "analise": {
+  "recortes": {
+   "todos": {
+    "registros": 1266,
+    "datas": 689,
+    "por_fonte": {
+     "rnl": {
+      "registros": 1266,
+      "pico_a_ate_1_dia": 0.5513428120063191,
+      "pico_no_dia": 0.2575039494470774,
+      "fracao_do_total_em_3_dias": 0.41804695455465896,
+      "acima_do_p95_proprio": 0.48578199052132703,
+      "acima_do_p99_proprio": 0.25355450236966826
+     },
+     "sat": {
+      "registros": 1266,
+      "pico_a_ate_1_dia": 0.584518167456556,
+      "pico_no_dia": 0.28672985781990523,
+      "fracao_do_total_em_3_dias": 0.4476048299999673,
+      "acima_do_p95_proprio": 0.4960505529225908,
+      "acima_do_p99_proprio": 0.2717219589257504
+     },
+     "postos": {
+      "registros": 1189,
+      "pico_a_ate_1_dia": 0.6206896551724138,
+      "pico_no_dia": 0.24894869638351555,
+      "fracao_do_total_em_3_dias": 0.4591762066804093,
+      "acima_do_p95_proprio": 0.5508830950378469,
+      "acima_do_p99_proprio": 0.3103448275862069
+     }
+    },
+    "sat_menos_rnl": {
+     "pico_a_ate_1_dia": {
+      "diferenca": 0.033175355450236976,
+      "ic90": [
+       0.0030289380289379385,
+       0.06553929127787139
+      ],
+      "fracao_positiva": 0.964
+     },
+     "pico_no_dia": {
+      "diferenca": 0.029225908372827847,
+      "ic90": [
+       -0.007005809174110791,
+       0.06488629965514121
+      ],
+      "fracao_positiva": 0.9045
+     },
+     "fracao_do_total_em_3_dias": {
+      "diferenca": 0.029557875445308357,
+      "ic90": [
+       0.016435007732573042,
+       0.04320198101840021
+      ],
+      "fracao_positiva": 1.0
+     },
+     "acima_do_p95_proprio": {
+      "diferenca": 0.010268562401263781,
+      "ic90": [
+       -0.007919862727002186,
+       0.02993563323747022
+      ],
+      "fracao_positiva": 0.8045
+     },
+     "acima_do_p99_proprio": {
+      "diferenca": 0.01816745655608215,
+      "ic90": [
+       -0.005365321114088844,
+       0.043301127488891936
+      ],
+      "fracao_positiva": 0.893
+     }
+    },
+    "postos_menos_sat": {
+     "pico_a_ate_1_dia": {
+      "diferenca": 0.03280067283431454,
+      "ic90": [
+       0.0037437024721934335,
+       0.06325639042576396
+      ],
+      "fracao_positiva": 0.967
+     },
+     "pico_no_dia": {
+      "diferenca": -0.03700588730025231,
+      "ic90": [
+       -0.07531400479294048,
+       -0.0007837677994631814
+      ],
+      "fracao_positiva": 0.0455
+     },
+     "fracao_do_total_em_3_dias": {
+      "diferenca": 0.010557656539952442,
+      "ic90": [
+       -0.0033309299966821247,
+       0.02537009187558056
+      ],
+      "fracao_positiva": 0.893
+     },
+     "acima_do_p95_proprio": {
+      "diferenca": 0.05046257359125317,
+      "ic90": [
+       0.02843052609649451,
+       0.07413551483726304
+      ],
+      "fracao_positiva": 1.0
+     },
+     "acima_do_p99_proprio": {
+      "diferenca": 0.031959629941127,
+      "ic90": [
+       0.007336217698654721,
+       0.058684978123480794
+      ],
+      "fracao_positiva": 0.981
+     }
+    }
+   },
+   "janela_com_100_mm_ou_mais": {
+    "registros": 808,
+    "datas": 401,
+    "por_fonte": {
+     "rnl": {
+      "registros": 808,
+      "pico_a_ate_1_dia": 0.6175742574257426,
+      "pico_no_dia": 0.3032178217821782,
+      "fracao_do_total_em_3_dias": 0.43833463395810246,
+      "acima_do_p95_proprio": 0.7042079207920792,
+      "acima_do_p99_proprio": 0.3873762376237624
+     },
+     "sat": {
+      "registros": 808,
+      "pico_a_ate_1_dia": 0.655940594059406,
+      "pico_no_dia": 0.32673267326732675,
+      "fracao_do_total_em_3_dias": 0.47114026383004126,
+      "acima_do_p95_proprio": 0.7029702970297029,
+      "acima_do_p99_proprio": 0.41955445544554454
+     },
+     "postos": {
+      "registros": 766,
+      "pico_a_ate_1_dia": 0.6736292428198434,
+      "pico_no_dia": 0.2898172323759791,
+      "fracao_do_total_em_3_dias": 0.4882629384543583,
+      "acima_do_p95_proprio": 0.7284595300261096,
+      "acima_do_p99_proprio": 0.4464751958224543
+     }
+    },
+    "sat_menos_rnl": {
+     "pico_a_ate_1_dia": {
+      "diferenca": 0.0383663366336634,
+      "ic90": [
+       -0.0035885167464114742,
+       0.08036073343546539
+      ],
+      "fracao_positiva": 0.928
+     },
+     "pico_no_dia": {
+      "diferenca": 0.023514851485148536,
+      "ic90": [
+       -0.027587448772612492,
+       0.07713331051456326
+      ],
+      "fracao_positiva": 0.77
+     },
+     "fracao_do_total_em_3_dias": {
+      "diferenca": 0.0328056298719388,
+      "ic90": [
+       0.01678106203151947,
+       0.04806317147843567
+      ],
+      "fracao_positiva": 1.0
+     },
+     "acima_do_p95_proprio": {
+      "diferenca": -0.0012376237623762387,
+      "ic90": [
+       -0.026196966206820087,
+       0.024266937606320566
+      ],
+      "fracao_positiva": 0.437
+     },
+     "acima_do_p99_proprio": {
+      "diferenca": 0.03217821782178215,
+      "ic90": [
+       -0.0047350347707546085,
+       0.06861107628659185
+      ],
+      "fracao_positiva": 0.9225
+     }
+    },
+    "postos_menos_sat": {
+     "pico_a_ate_1_dia": {
+      "diferenca": 0.015665796344647598,
+      "ic90": [
+       -0.024904934176308006,
+       0.05493874700687789
+      ],
+      "fracao_positiva": 0.732
+     },
+     "pico_no_dia": {
+      "diferenca": -0.03524804177545693,
+      "ic90": [
+       -0.0870707755220292,
+       0.01478164908291948
+      ],
+      "fracao_positiva": 0.117
+     },
+     "fracao_do_total_em_3_dias": {
+      "diferenca": 0.017162627585952606,
+      "ic90": [
+       -0.0003549423853466875,
+       0.03524553921035923
+      ],
+      "fracao_positiva": 0.9455
+     },
+     "acima_do_p95_proprio": {
+      "diferenca": 0.02741514360313313,
+      "ic90": [
+       -0.0014675657497041333,
+       0.05591563544541467
+      ],
+      "fracao_positiva": 0.9325
+     },
+     "acima_do_p99_proprio": {
+      "diferenca": 0.02088772845953002,
+      "ic90": [
+       -0.016212010623846876,
+       0.060574835504408696
+      ],
+      "fracao_positiva": 0.8135
+     }
+    }
+   },
+   "movimento_de_massa": {
+    "registros": 272,
+    "datas": 213,
+    "por_fonte": {
+     "rnl": {
+      "registros": 272,
+      "pico_a_ate_1_dia": 0.5183823529411765,
+      "pico_no_dia": 0.26838235294117646,
+      "fracao_do_total_em_3_dias": 0.39863357277098155,
+      "acima_do_p95_proprio": 0.4117647058823529,
+      "acima_do_p99_proprio": 0.22058823529411764
+     },
+     "sat": {
+      "registros": 272,
+      "pico_a_ate_1_dia": 0.5294117647058824,
+      "pico_no_dia": 0.2867647058823529,
+      "fracao_do_total_em_3_dias": 0.4030209629619181,
+      "acima_do_p95_proprio": 0.40441176470588236,
+      "acima_do_p99_proprio": 0.22426470588235295
+     },
+     "postos": {
+      "registros": 247,
+      "pico_a_ate_1_dia": 0.5668016194331984,
+      "pico_no_dia": 0.25101214574898784,
+      "fracao_do_total_em_3_dias": 0.4295394790967962,
+      "acima_do_p95_proprio": 0.46153846153846156,
+      "acima_do_p99_proprio": 0.23481781376518218
+     }
+    },
+    "sat_menos_rnl": {
+     "pico_a_ate_1_dia": {
+      "diferenca": 0.011029411764705843,
+      "ic90": [
+       -0.05080629006410257,
+       0.07447017104714225
+      ],
+      "fracao_positiva": 0.61
+     },
+     "pico_no_dia": {
+      "diferenca": 0.01838235294117646,
+      "ic90": [
+       -0.03943361439880357,
+       0.07936794453039943
+      ],
+      "fracao_positiva": 0.6875
+     },
+     "fracao_do_total_em_3_dias": {
+      "diferenca": 0.004387390190936535,
+      "ic90": [
+       -0.02031150052830062,
+       0.02840624783037985
+      ],
+      "fracao_positiva": 0.645
+     },
+     "acima_do_p95_proprio": {
+      "diferenca": -0.007352941176470562,
+      "ic90": [
+       -0.03760432007854688,
+       0.023819047619047636
+      ],
+      "fracao_positiva": 0.317
+     },
+     "acima_do_p99_proprio": {
+      "diferenca": 0.003676470588235309,
+      "ic90": [
+       -0.03546730269301635,
+       0.04577599182883563
+      ],
+      "fracao_positiva": 0.5245
+     }
+    },
+    "postos_menos_sat": {
+     "pico_a_ate_1_dia": {
+      "diferenca": 0.03238866396761131,
+      "ic90": [
+       -0.03615553121577218,
+       0.09523809523809523
+      ],
+      "fracao_positiva": 0.7645
+     },
+     "pico_no_dia": {
+      "diferenca": -0.036437246963562764,
+      "ic90": [
+       -0.10641362402591721,
+       0.033065475282851996
+      ],
+      "fracao_positiva": 0.173
+     },
+     "fracao_do_total_em_3_dias": {
+      "diferenca": 0.022289930102162514,
+      "ic90": [
+       -0.009555428099846875,
+       0.0535072341739523
+      ],
+      "fracao_positiva": 0.877
+     },
+     "acima_do_p95_proprio": {
+      "diferenca": 0.04858299595141702,
+      "ic90": [
+       0.007574328187535781,
+       0.09205020920502088
+      ],
+      "fracao_positiva": 0.9685
+     },
+     "acima_do_p99_proprio": {
+      "diferenca": 0.0,
+      "ic90": [
+       -0.039370078740157494,
+       0.03949203187250996
+      ],
+      "fracao_positiva": 0.4575
+     }
+    }
+   },
+   "enxurrada_inundacao_alagamento": {
+    "registros": 994,
+    "datas": 552,
+    "por_fonte": {
+     "rnl": {
+      "registros": 994,
+      "pico_a_ate_1_dia": 0.5603621730382293,
+      "pico_no_dia": 0.2545271629778672,
+      "fracao_do_total_em_3_dias": 0.4233592682821843,
+      "acima_do_p95_proprio": 0.506036217303823,
+      "acima_do_p99_proprio": 0.2625754527162978
+     },
+     "sat": {
+      "registros": 994,
+      "pico_a_ate_1_dia": 0.5995975855130785,
+      "pico_no_dia": 0.28672032193158953,
+      "fracao_do_total_em_3_dias": 0.4598048419057513,
+      "acima_do_p95_proprio": 0.5211267605633803,
+      "acima_do_p99_proprio": 0.28470824949698187
+     },
+     "postos": {
+      "registros": 942,
+      "pico_a_ate_1_dia": 0.6348195329087049,
+      "pico_no_dia": 0.2484076433121019,
+      "fracao_do_total_em_3_dias": 0.46694719576018917,
+      "acima_do_p95_proprio": 0.5743099787685775,
+      "acima_do_p99_proprio": 0.33014861995753714
+     }
+    },
+    "sat_menos_rnl": {
+     "pico_a_ate_1_dia": {
+      "diferenca": 0.039235412474849185,
+      "ic90": [
+       0.006243622448979681,
+       0.0736629667003027
+      ],
+      "fracao_positiva": 0.9705
+     },
+     "pico_no_dia": {
+      "diferenca": 0.03219315895372232,
+      "ic90": [
+       -0.005626492342407243,
+       0.06781732552118581
+      ],
+      "fracao_positiva": 0.919
+     },
+     "fracao_do_total_em_3_dias": {
+      "diferenca": 0.03644557362356704,
+      "ic90": [
+       0.022371870148692623,
+       0.05152493589803687
+      ],
+      "fracao_positiva": 1.0
+     },
+     "acima_do_p95_proprio": {
+      "diferenca": 0.015090543259557276,
+      "ic90": [
+       -0.007874792278184151,
+       0.037831476284364965
+      ],
+      "fracao_positiva": 0.8535
+     },
+     "acima_do_p99_proprio": {
+      "diferenca": 0.022132796780684083,
+      "ic90": [
+       -0.004044489383215335,
+       0.04832115631552427
+      ],
+      "fracao_positiva": 0.918
+     }
+    },
+    "postos_menos_sat": {
+     "pico_a_ate_1_dia": {
+      "diferenca": 0.03290870488322717,
+      "ic90": [
+       0.0010843644439030354,
+       0.06468716861081647
+      ],
+      "fracao_positiva": 0.953
+     },
+     "pico_no_dia": {
+      "diferenca": -0.03715498938428874,
+      "ic90": [
+       -0.07464411839210058,
+       0.0011289884519695033
+      ],
+      "fracao_positiva": 0.054
+     },
+     "fracao_do_total_em_3_dias": {
+      "diferenca": 0.007481359756655537,
+      "ic90": [
+       -0.005676418868919453,
+       0.02067387158228378
+      ],
+      "fracao_positiva": 0.827
+     },
+     "acima_do_p95_proprio": {
+      "diferenca": 0.05095541401273884,
+      "ic90": [
+       0.02516289133650356,
+       0.07628089219978929
+      ],
+      "fracao_positiva": 0.999
+     },
+     "acima_do_p99_proprio": {
+      "diferenca": 0.04033970276008492,
+      "ic90": [
+       0.011009911009911036,
+       0.06886372572400945
+      ],
+      "fracao_positiva": 0.989
+     }
+    }
+   }
+  },
+  "deslocamento_do_pico_em_dias": {
+   "rnl": {
+    "-5": 0.0631911532385466,
+    "-4": 0.061611374407582936,
+    "-3": 0.07109004739336493,
+    "-2": 0.06635071090047394,
+    "-1": 0.14928909952606634,
+    "0": 0.2575039494470774,
+    "1": 0.14454976303317535,
+    "2": 0.08214849921011058,
+    "3": 0.044233807266982623,
+    "4": 0.02764612954186414,
+    "5": 0.03238546603475513
+   },
+   "sat": {
+    "-5": 0.054502369668246446,
+    "-4": 0.053712480252764615,
+    "-3": 0.0703001579778831,
+    "-2": 0.07345971563981042,
+    "-1": 0.17614533965244866,
+    "0": 0.28672985781990523,
+    "1": 0.12164296998420221,
+    "2": 0.052132701421800945,
+    "3": 0.04818325434439179,
+    "4": 0.02764612954186414,
+    "5": 0.035545023696682464
+   },
+   "postos": {
+    "-5": 0.063919259882254,
+    "-4": 0.0496215306980656,
+    "-3": 0.05803195962994113,
+    "-2": 0.05382674516400336,
+    "-1": 0.12195121951219512,
+    "0": 0.24894869638351555,
+    "1": 0.24978973927670312,
+    "2": 0.0496215306980656,
+    "3": 0.044575273338940284,
+    "4": 0.02943650126156434,
+    "5": 0.030277544154751892
+   }
+  },
+  "grupos_presentes": [
+   "hidrológico",
+   "movimento de massa"
+  ]
+ }
+}

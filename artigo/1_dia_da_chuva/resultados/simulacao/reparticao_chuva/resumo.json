@@ -1,0 +1,451 @@
+{
+ "aviso": "EXPERIMENTO NUMERICO: totais de pentada reais (CHIRPS v3, Nova Friburgo, janeiro de 2011), reparticao diaria sorteada de pentadas observadas no RJ, solo e encosta da calibracao bayesiana (script 19).",
+ "fixos": {
+  "H_m": 1.25,
+  "beta_graus": 38.0,
+  "phi_graus": 37.0,
+  "gama_kN_m3": 19.6
+ },
+ "biblioteca": {
+  "municipio": "Nova Friburgo",
+  "pentadas": [
+   "2011-01-06 a 2011-01-10",
+   "2011-01-11 a 2011-01-15",
+   "2011-01-16 a 2011-01-20"
+  ],
+  "totais_chirps_mm": [
+   7.6,
+   231.9,
+   53.6
+  ],
+  "bibliotecas": {
+   "rnl": {
+    "reparticoes": 20000,
+    "maior_fracao_em_um_dia": {
+     "mediana": 0.4652136721416047,
+     "p10": 0.32016475462858157,
+     "p90": 0.7264199027199383
+    }
+   },
+   "sat": {
+    "reparticoes": 20000,
+    "maior_fracao_em_um_dia": {
+     "mediana": 0.5605797698035961,
+     "p10": 0.37268259928199104,
+     "p90": 0.8722574982411252
+    }
+   },
+   "postos": {
+    "reparticoes": 20000,
+    "maior_fracao_em_um_dia": {
+     "mediana": 0.6004419922828674,
+     "p10": 0.38694897294044495,
+     "p90": 0.9599881768226624
+    }
+   }
+  },
+  "anos": {
+   "rnl": [
+    1981,
+    2026
+   ],
+   "sat": [
+    1998,
+    2026
+   ],
+   "postos": [
+    1961,
+    2025
+   ]
+  },
+  "evento_mm_por_dia": {
+   "rnl": [
+    4.2,
+    0.4,
+    0.2,
+    1.0,
+    1.8,
+    34.7,
+    23.4,
+    16.9,
+    70.8,
+    86.2,
+    17.4,
+    18.3,
+    17.5,
+    0.2,
+    0.1
+   ],
+   "sat": [
+    2.6,
+    0.0,
+    0.0,
+    0.0,
+    4.9,
+    73.3,
+    92.8,
+    8.6,
+    27.6,
+    29.6,
+    20.6,
+    21.6,
+    9.6,
+    0.9,
+    0.8
+   ],
+   "posto": [
+    0.0,
+    2.0999999046325684,
+    0.0,
+    0.0,
+    4.599999904632568,
+    13.699999809265137,
+    183.5,
+    11.699999809265137,
+    11.300000190734863,
+    55.099998474121094,
+    10.0,
+    6.900000095367432,
+    18.700000762939453,
+    0.0,
+    0.0
+   ]
+  },
+  "posto": {
+   "distancia_km": 2.7,
+   "lat": -22.276100158691406,
+   "lon": -42.50389862060547,
+   "alt_m": 680.0,
+   "totais_por_pentada_mm": [
+    6.7,
+    275.3,
+    35.6
+   ],
+   "maior_dia_mm": 183.5
+  },
+  "maior_fracao_em_um_dia_no_evento": {
+   "rnl": [
+    0.55,
+    0.37,
+    0.34
+   ],
+   "sat": [
+    0.64,
+    0.4,
+    0.4
+   ],
+   "posto": [
+    0.69,
+    0.67,
+    0.53
+   ]
+  }
+ },
+ "conjunto_a": {
+  "simulacoes": 3006,
+  "tempo_s": 245.5,
+  "s_por_simulacao_por_processo": 0.82,
+  "solo_mediana_da_posteriori": {
+   "Ks_m_dia": 0.4286772608757019,
+   "psi0_m": -0.6840466856956482,
+   "c_kPa": 0.7381246089935303
+  },
+  "fs_inicial": 1.321753978729248,
+  "fs_saturado": 1.0266048908233643
+ },
+ "conjunto_b": {
+  "simulacoes": 3000,
+  "tempo_s": 258.2,
+  "s_por_simulacao_por_processo": 0.86,
+  "solo": "Ks e psi0 sorteados da posteriori da calibração (script 19, motor de rede neural)",
+  "Ks_m_dia_p05_p95": [
+   0.14629049599170685,
+   2.4720518827438354
+  ],
+  "psi0_m_p05_p95": [
+   -1.5946648120880127,
+   -0.3087687298655511
+  ]
+ },
+ "grade": {
+  "simulacoes": 21888,
+  "tempo_s": 1934.2,
+  "reparticoes_por_biblioteca": 150,
+  "sorteios_da_posteriori": 48
+ },
+ "analise": {
+  "fs_inicial": 1.321753978729248,
+  "por_biblioteca": {
+   "rnl": {
+    "fs_min": {
+     "p05": 1.0812074799115803,
+     "mediana": 1.1391979372666023,
+     "p95": 1.1830390356926228,
+     "min": 1.0607863752539617,
+     "max": 1.2049214154390526,
+     "dp": 0.030992819049304045
+    },
+    "amplitude_p05_p95_em_fracao_da_queda_mediana": 0.5578098372705957,
+    "maior_dia_mm": {
+     "p05": 66.9639925934028,
+     "mediana": 107.05041887412088,
+     "p95": 184.56316904104855
+    },
+    "correlacao_do_fs_min_com_o_maior_dia": -0.9262050813485896
+   },
+   "sat": {
+    "fs_min": {
+     "p05": 1.0679325338388805,
+     "mediana": 1.1226184143550673,
+     "p95": 1.1738898556303325,
+     "min": 1.0605015422389534,
+     "max": 1.197010499927018,
+     "dp": 0.03265399265897439
+    },
+    "amplitude_p05_p95_em_fracao_da_queda_mediana": 0.5320863810763381,
+    "maior_dia_mm": {
+     "p05": 77.28571986600214,
+     "mediana": 126.99619938359413,
+     "p95": 214.62730602643555
+    },
+    "correlacao_do_fs_min_com_o_maior_dia": -0.939655711411465
+   },
+   "postos": {
+    "fs_min": {
+     "p05": 1.061191154359625,
+     "mediana": 1.111990222233052,
+     "p95": 1.1683643642044117,
+     "min": 1.0604338126431232,
+     "max": 1.2005378141821832,
+     "dp": 0.034237341555910364
+    },
+    "amplitude_p05_p95_em_fracao_da_queda_mediana": 0.5109233913187007,
+    "maior_dia_mm": {
+     "p05": 81.84698181048036,
+     "mediana": 139.1564290881157,
+     "p95": 231.95
+    },
+    "correlacao_do_fs_min_com_o_maior_dia": -0.9528053752137944
+   }
+  },
+  "casos": {
+   "rnl": {
+    "descricao": "CHIRPS rnl (publicada)",
+    "fs_min": 1.1469394696378774,
+    "maior_dia_mm": 86.19,
+    "total_mm": 293.14,
+    "percentil_entre_as_reparticoes_dos_postos": 0.815
+   },
+   "sat": {
+    "descricao": "CHIRPS sat (publicada)",
+    "fs_min": 1.1424455579922639,
+    "maior_dia_mm": 92.81,
+    "total_mm": 293.15000000000003,
+    "percentil_entre_as_reparticoes_dos_postos": 0.776
+   },
+   "uniforme": {
+    "descricao": "Total repartido por igual",
+    "fs_min": 1.1978921406291223,
+    "maior_dia_mm": 46.39,
+    "total_mm": 293.14,
+    "percentil_entre_as_reparticoes_dos_postos": 0.999
+   },
+   "concentrada": {
+    "descricao": "Total em um só dia",
+    "fs_min": 1.06121073665502,
+    "maior_dia_mm": 231.95,
+    "total_mm": 293.14,
+    "percentil_entre_as_reparticoes_dos_postos": 0.061
+   },
+   "posto_fracoes": {
+    "descricao": "Repartição do pluviômetro, total do CHIRPS",
+    "fs_min": 1.1077864559117385,
+    "maior_dia_mm": 154.60525567479544,
+    "total_mm": 293.14001242621265,
+    "percentil_entre_as_reparticoes_dos_postos": 0.461
+   },
+   "posto_medido": {
+    "descricao": "Chuva medida no pluviômetro",
+    "fs_min": 1.0823435161337933,
+    "maior_dia_mm": 183.5,
+    "total_mm": 317.59999895095825,
+    "percentil_entre_as_reparticoes_dos_postos": 0.245
+   }
+  }
+ },
+ "substituto": {
+  "treino": 2400,
+  "teste": 600,
+  "dp_do_fs_no_teste": 0.07374795940298143,
+  "modelos": {
+   "Rede neural (MLP 2x128)": {
+    "rmse_S_kPa": 0.29282034977708987,
+    "rmse_fs": 0.018564166556446004,
+    "erro_abs_max_fs": 0.13944637330047893,
+    "r2": 0.9366347873656442,
+    "tempo_de_treino_s": 13.1,
+    "s_por_avaliacao": 2.0837422573205197e-06,
+    "aceleracao_contra_o_solucionador": 412718.99006639735
+   },
+   "Gradient boosting": {
+    "rmse_S_kPa": 0.23128761138214698,
+    "rmse_fs": 0.014663126191227121,
+    "erro_abs_max_fs": 0.10858435870837702,
+    "r2": 0.9604676047914164,
+    "tempo_de_treino_s": 0.4,
+    "s_por_avaliacao": 4.915552909928139e-06,
+    "aceleracao_contra_o_solucionador": 174954.8862068036
+   }
+  },
+  "curva_de_aprendizado_da_rede": [
+   {
+    "simulacoes_de_treino": 100,
+    "rmse_fs": 0.08251322653704457
+   },
+   {
+    "simulacoes_de_treino": 200,
+    "rmse_fs": 0.048286864547279595
+   },
+   {
+    "simulacoes_de_treino": 400,
+    "rmse_fs": 0.030020535264931134
+   },
+   {
+    "simulacoes_de_treino": 800,
+    "rmse_fs": 0.023035514907077895
+   },
+   {
+    "simulacoes_de_treino": 1600,
+    "rmse_fs": 0.020071274773243098
+   },
+   {
+    "simulacoes_de_treino": 2400,
+    "rmse_fs": 0.018564166556446004
+   }
+  ],
+  "melhor_substituto": "Gradient boosting",
+  "grade": "solucionador",
+  "sorteios_da_posteriori": 48,
+  "probabilidade_de_desastre_por_reparticao": {
+   "rnl": {
+    "p05": 0.08728585404933263,
+    "mediana": 0.15944032195857002,
+    "p95": 0.3020499414636628,
+    "min": 0.07166778358661258,
+    "max": 0.3373754390892012,
+    "media": 0.17487801552277568,
+    "razao_p95_sobre_p05": 3.460468420151435,
+    "fracao_de_fs_abaixo_de_1_na_grade": 0.02666666666666667
+   },
+   "sat": {
+    "p05": 0.10284622973140402,
+    "mediana": 0.19520324641934603,
+    "p95": 0.37072429878951874,
+    "min": 0.08423666502511389,
+    "max": 0.3797077939055142,
+    "media": 0.21842957861018453,
+    "razao_p95_sobre_p05": 3.604646468399593,
+    "fracao_de_fs_abaixo_de_1_na_grade": 0.07013888888888889
+   },
+   "postos": {
+    "p05": 0.1232272190997197,
+    "mediana": 0.26138492618349374,
+    "p95": 0.3801932034242151,
+    "min": 0.0934772441059376,
+    "max": 0.38747311979323795,
+    "media": 0.256664659144726,
+    "razao_p95_sobre_p05": 3.085302145109269,
+    "fracao_de_fs_abaixo_de_1_na_grade": 0.11722222222222223
+   }
+  },
+  "casos": {
+   "rnl": {
+    "descricao": "CHIRPS rnl (publicada)",
+    "prob_de_desastre": 0.15666645706441917,
+    "fs_medio_na_posteriori": 1.1645253793907344,
+    "percentil_entre_as_reparticoes_dos_postos": 0.17333333333333334
+   },
+   "sat": {
+    "descricao": "CHIRPS sat (publicada)",
+    "prob_de_desastre": 0.14273509167349993,
+    "fs_medio_na_posteriori": 1.1706510261454943,
+    "percentil_entre_as_reparticoes_dos_postos": 0.12
+   },
+   "uniforme": {
+    "descricao": "Total repartido por igual",
+    "prob_de_desastre": 0.07273000149599075,
+    "fs_medio_na_posteriori": 1.2099281798901955,
+    "percentil_entre_as_reparticoes_dos_postos": 0.0
+   },
+   "concentrada": {
+    "descricao": "Total em um só dia",
+    "prob_de_desastre": 0.38620964271626645,
+    "fs_medio_na_posteriori": 1.1166133934035225,
+    "percentil_entre_as_reparticoes_dos_postos": 0.9933333333333333
+   },
+   "posto_fracoes": {
+    "descricao": "Repartição do pluviômetro, total do CHIRPS",
+    "prob_de_desastre": 0.22580489087614444,
+    "fs_medio_na_posteriori": 1.1515909910618751,
+    "percentil_entre_as_reparticoes_dos_postos": 0.3933333333333333
+   },
+   "posto_medido": {
+    "descricao": "Chuva medida no pluviômetro",
+    "prob_de_desastre": 0.3159210058838802,
+    "fs_medio_na_posteriori": 1.128439981984337,
+    "percentil_entre_as_reparticoes_dos_postos": 0.6866666666666666
+   }
+  },
+  "decomposicao_da_variancia": {
+   "rnl": {
+    "fator_de_seguranca": {
+     "reparticao_diaria": 0.020694745070313637,
+     "solo": 0.9691833425751875,
+     "interacao": 0.010121912354498885,
+     "dp_por_reparticao_com_solo_fixo": 0.026886502277906555,
+     "dp_por_solo_com_reparticao_fixa": 0.15156557966237305
+    },
+    "probabilidade": {
+     "reparticao_diaria": 0.2991570454406634,
+     "solo": 0.40425512129647595,
+     "interacao": 0.29658783326286065,
+     "dp_por_reparticao_com_solo_fixo": 0.09454852869509979,
+     "dp_por_solo_com_reparticao_fixa": 0.10254983645658029
+    }
+   },
+   "sat": {
+    "fator_de_seguranca": {
+     "reparticao_diaria": 0.018067258164186573,
+     "solo": 0.9646710786084159,
+     "interacao": 0.017261663227397417,
+     "dp_por_reparticao_com_solo_fixo": 0.02996758062423666,
+     "dp_por_solo_com_reparticao_fixa": 0.1579891868935101
+    },
+    "probabilidade": {
+     "reparticao_diaria": 0.2512185019361903,
+     "solo": 0.4514951859410768,
+     "interacao": 0.2972863121227328,
+     "dp_por_reparticao_com_solo_fixo": 0.11978867162625066,
+     "dp_por_solo_com_reparticao_fixa": 0.13995972467220974
+    }
+   },
+   "postos": {
+    "fator_de_seguranca": {
+     "reparticao_diaria": 0.016527646204264536,
+     "solo": 0.9621188034437169,
+     "interacao": 0.02135355035201858,
+     "dp_por_reparticao_com_solo_fixo": 0.03216116596800239,
+     "dp_por_solo_com_reparticao_fixa": 0.16387059060158185
+    },
+    "probabilidade": {
+     "reparticao_diaria": 0.2058430188028668,
+     "solo": 0.5431266658475785,
+     "interacao": 0.25103031534955467,
+     "dp_por_reparticao_com_solo_fixo": 0.12858957245340155,
+     "dp_por_solo_com_reparticao_fixa": 0.16953564619503092
+    }
+   }
+  },
+  "nota": "O solo vem da posteriori da calibração; a parcela do solo reflete o que o registro de desastres deixa em aberto."
+ }
+}

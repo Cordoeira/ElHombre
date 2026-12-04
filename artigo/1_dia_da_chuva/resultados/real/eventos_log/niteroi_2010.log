@@ -1,0 +1,18 @@
+[evento_niteroi_2010] baixar ...
+[evento_niteroi_2010] baixar: 103.5 s
+[evento_niteroi_2010] grade ...
+[evento_niteroi_2010] grade: 4.2 s
+[evento_niteroi_2010] deteccao ...
+[evento_niteroi_2010] deteccao: 0.4 s
+[evento_niteroi_2010] chuva ...
+Traceback (most recent call last):
+  File "/home/cordoeira/Documentos/Doutorado/Artigos/Simulação Climática/ElHombre/climarisco-se/scripts/22_eventos_cicatrizes.py", line 343, in <module>
+    b.executar()
+    ~~~~~~~~~~^^
+  File "/home/cordoeira/Documentos/Doutorado/Artigos/Simulação Climática/ElHombre/climarisco-se/climarisco/etapas.py", line 120, in executar
+    f(self)
+    ~^^^^^^
+  File "/home/cordoeira/Documentos/Doutorado/Artigos/Simulação Climática/ElHombre/climarisco-se/scripts/22_eventos_cicatrizes.py", line 176, in chuva
+    "dia_mais_chuvoso": {str(dt_)[:10]: int(c) for dt_, c in zip(*np.unique(np.asarray(datas)[np.argmax(serie[boas], axis=1)], return_counts=True))},
+                             ^^^^^^^^
+AttributeError: 'numpy.datetime64' object has no attribute 'date'. Did you mean: 'data'?
