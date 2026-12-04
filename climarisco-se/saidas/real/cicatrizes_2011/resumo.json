@@ -1,0 +1,203 @@
+{
+ "grade": {
+  "epsg": 32623,
+  "passo_m": 30.0,
+  "celulas": [
+   1250,
+   1910
+  ],
+  "area_do_municipio_km2": 935.1,
+  "datas": {
+   "oeste_controle": "2008-09-05",
+   "oeste_antes": "2010-08-26",
+   "oeste_depois": "2011-05-09",
+   "oeste_depois_mesma_estacao": "2011-08-13",
+   "leste_controle": "2008-08-29",
+   "leste_antes": "2010-09-04",
+   "leste_depois": "2011-02-11",
+   "leste_depois_mesma_estacao": "2011-09-07"
+  },
+  "cobertura_valida_no_municipio": {
+   "oeste_controle": 0.904,
+   "oeste_antes": 0.95,
+   "oeste_depois": 0.82,
+   "oeste_depois_mesma_estacao": 0.966,
+   "leste_controle": 0.543,
+   "leste_antes": 0.577,
+   "leste_depois": 0.39,
+   "leste_depois_mesma_estacao": 0.559
+  }
+ },
+ "relevo": {
+  "fonte": "Copernicus_DSM_COG_10_S23_00_W043_00_DEM",
+  "altitude_m": {
+   "min": 182.47581481933594,
+   "max": 2268.781494140625
+  },
+  "declividade_graus": {
+   "mediana": 22.06079864501953,
+   "p90": 33.69914245605469
+  },
+  "area_por_classe_pct": [
+   11.94,
+   29.86,
+   39.08,
+   17.97,
+   1.16
+  ]
+ },
+ "deteccao": {
+  "limiar": 0.2,
+  "declividade_minima_graus": 15.0,
+  "area_vista_no_municipio_km2": {
+   "evento": 929.0,
+   "controle": 881.5,
+   "pelas_duas_orbitas": 474.8
+  },
+  "concordancia_entre_orbitas": {
+   "celulas_de_encosta_vistas_pelas_duas": 391825,
+   "detectadas_pelas_duas": 3963,
+   "so_pela_oeste": 1091,
+   "so_pela_leste": 2980,
+   "jaccard": 0.493
+  },
+  "por_limiar": [
+   {
+    "limiar": 0.15,
+    "evento_candidatas_encosta_km2": 9.868,
+    "evento_confirmadas_encosta_km2": 6.719,
+    "controle_encosta_km2": 2.652,
+    "evento_confirmadas_fundo_de_vale_km2": 2.82,
+    "controle_fundo_de_vale_km2": 2.086,
+    "razao_evento_sobre_controle_na_encosta": 3.72
+   },
+   {
+    "limiar": 0.2,
+    "evento_candidatas_encosta_km2": 7.342,
+    "evento_confirmadas_encosta_km2": 5.431,
+    "controle_encosta_km2": 1.88,
+    "evento_confirmadas_fundo_de_vale_km2": 2.049,
+    "controle_fundo_de_vale_km2": 1.408,
+    "razao_evento_sobre_controle_na_encosta": 3.91
+   },
+   {
+    "limiar": 0.25,
+    "evento_candidatas_encosta_km2": 5.085,
+    "evento_confirmadas_encosta_km2": 3.955,
+    "controle_encosta_km2": 1.253,
+    "evento_confirmadas_fundo_de_vale_km2": 1.435,
+    "controle_fundo_de_vale_km2": 0.939,
+    "razao_evento_sobre_controle_na_encosta": 4.06
+   },
+   {
+    "limiar": 0.3,
+    "evento_candidatas_encosta_km2": 3.355,
+    "evento_confirmadas_encosta_km2": 2.686,
+    "controle_encosta_km2": 0.803,
+    "evento_confirmadas_fundo_de_vale_km2": 0.904,
+    "controle_fundo_de_vale_km2": 0.585,
+    "razao_evento_sobre_controle_na_encosta": 4.18
+   }
+  ]
+ },
+ "inventario": {
+  "menor_mancha_celulas": 2,
+  "cicatrizes": {
+   "manchas": 775,
+   "area_km2": 4.997,
+   "area_mediana_ha": 0.36,
+   "area_p90_ha": 1.26,
+   "maior_ha": 14.58,
+   "fracao_da_area_vista": 0.00538
+  },
+  "controle_na_encosta": {
+   "manchas": 271,
+   "area_km2": 1.682
+  },
+  "fundo_de_vale": {
+   "manchas": 390,
+   "area_km2": 1.713
+  },
+  "arquivos": [
+   "inventario_cicatrizes.csv",
+   "cicatrizes_2011.geojson"
+  ]
+ },
+ "validacao": {
+  "por_classe_de_declividade": [
+   {
+    "classe_graus": "0-10",
+    "terreno_pct": 11.96,
+    "evento_pct_da_area_detectada": 17.71,
+    "controle_pct_da_area_detectada": 26.11,
+    "evento_por_mil_do_terreno": 11.93,
+    "controle_por_mil_do_terreno": 8.0,
+    "dantas_area_deslizada_pct": 0.08,
+    "dantas_area_da_bacia_pct": 11.0,
+    "razao_de_frequencia_evento": 1.48,
+    "razao_de_frequencia_dantas": 0.01
+   },
+   {
+    "classe_graus": "10-20",
+    "terreno_pct": 29.88,
+    "evento_pct_da_area_detectada": 21.92,
+    "controle_pct_da_area_detectada": 35.85,
+    "evento_por_mil_do_terreno": 5.91,
+    "controle_por_mil_do_terreno": 4.44,
+    "dantas_area_deslizada_pct": 7.81,
+    "dantas_area_da_bacia_pct": 24.06,
+    "razao_de_frequencia_evento": 0.73,
+    "razao_de_frequencia_dantas": 0.32
+   },
+   {
+    "classe_graus": "20-30",
+    "terreno_pct": 39.1,
+    "evento_pct_da_area_detectada": 32.13,
+    "controle_pct_da_area_detectada": 33.31,
+    "evento_por_mil_do_terreno": 6.62,
+    "controle_por_mil_do_terreno": 3.19,
+    "dantas_area_deslizada_pct": 33.77,
+    "dantas_area_da_bacia_pct": 33.34,
+    "razao_de_frequencia_evento": 0.82,
+    "razao_de_frequencia_dantas": 1.01
+   },
+   {
+    "classe_graus": "30-45",
+    "terreno_pct": 17.91,
+    "evento_pct_da_area_detectada": 27.53,
+    "controle_pct_da_area_detectada": 4.71,
+    "evento_por_mil_do_terreno": 12.38,
+    "controle_por_mil_do_terreno": 1.0,
+    "dantas_area_deslizada_pct": 55.33,
+    "dantas_area_da_bacia_pct": 27.74,
+    "razao_de_frequencia_evento": 1.54,
+    "razao_de_frequencia_dantas": 1.99
+   },
+   {
+    "classe_graus": "45-90",
+    "terreno_pct": 1.15,
+    "evento_pct_da_area_detectada": 0.71,
+    "controle_pct_da_area_detectada": 0.03,
+    "evento_por_mil_do_terreno": 4.96,
+    "controle_por_mil_do_terreno": 0.09,
+    "dantas_area_deslizada_pct": 3.01,
+    "dantas_area_da_bacia_pct": 3.85,
+    "razao_de_frequencia_evento": 0.62,
+    "razao_de_frequencia_dantas": 0.78
+   }
+  ],
+  "referencia_publicada": "Soils and Rocks, doi 10.28927/SR.2023.005623, tabela 3",
+  "sinal_sobre_ruido": {
+   "evento_km2": 4.997,
+   "controle_km2": 1.682,
+   "razao": 2.97,
+   "fracao_estimada_de_falsos": 0.337,
+   "nota": "O controle cobre dois anos e o evento um; a fração de falsos tende a estar superestimada."
+  },
+  "contagens_publicadas": {
+   "Cardozo et al. (2019), GeoEye-1": 2272,
+   "Marques et al. (2017), 421 km2": 3622
+  },
+  "nota_sobre_contagem": "A 30 m as cicatrizes estreitas somem ou se fundem; a contagem de manchas não se compara à de inventários em imagem submétrica."
+ }
+}

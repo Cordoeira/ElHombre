@@ -1,0 +1,543 @@
+{
+ "aviso": "DADOS REAIS (Atlas oficial e IBGE). Perda total = danos materiais + prejuízos informados. A simulação anual usa valores deflacionados sob a hipótese de que o Atlas informa valores correntes; a moeda não está confirmada.",
+ "dados": {
+  "registros_com_valor": 545,
+  "ano_base": 2025,
+  "maiores_registros": [
+   {
+    "municipio": "Nova Friburgo",
+    "ano": 2011,
+    "tipo": "Enxurradas",
+    "deflacionado_bi": 5.27,
+    "como_informado_bi": 2.4
+   },
+   {
+    "municipio": "Teresópolis",
+    "ano": 2011,
+    "tipo": "Enxurradas",
+    "deflacionado_bi": 2.37,
+    "como_informado_bi": 1.08
+   },
+   {
+    "municipio": "Petrópolis",
+    "ano": 2022,
+    "tipo": "Chuvas Intensas",
+    "deflacionado_bi": 1.94,
+    "como_informado_bi": 1.69
+   },
+   {
+    "municipio": "Seropédica",
+    "ano": 2020,
+    "tipo": "Chuvas Intensas",
+    "deflacionado_bi": 1.09,
+    "como_informado_bi": 0.8
+   },
+   {
+    "municipio": "Petrópolis",
+    "ano": 2011,
+    "tipo": "Enxurradas",
+    "deflacionado_bi": 0.78,
+    "como_informado_bi": 0.35
+   },
+   {
+    "municipio": "Nova Iguaçu",
+    "ano": 2022,
+    "tipo": "Chuvas Intensas",
+    "deflacionado_bi": 0.61,
+    "como_informado_bi": 0.53
+   },
+   {
+    "municipio": "Rio Claro",
+    "ano": 2010,
+    "tipo": "Enxurradas",
+    "deflacionado_bi": 0.59,
+    "como_informado_bi": 0.25
+   },
+   {
+    "municipio": "Rio de Janeiro",
+    "ano": 2019,
+    "tipo": "Chuvas Intensas",
+    "deflacionado_bi": 0.49,
+    "como_informado_bi": 0.35
+   }
+  ],
+  "concentracao": {
+   "fracao_da_perda_nos_1_maiores": 0.2191041420311387,
+   "fracao_da_perda_nos_5_maiores": 0.47600486522442664,
+   "fracao_da_perda_nos_10_maiores": 0.5743472701178569
+  }
+ },
+ "limiar": {
+  "quantil_adotado": 0.9,
+  "estabilidade": [
+   {
+    "leitura": "deflacionado",
+    "quantil": 0.7,
+    "limiar_milhoes": 17.044,
+    "excedentes": 164,
+    "xi": 0.932,
+    "xi_ep": 0.151,
+    "escala_relativa": 1.295,
+    "excesso_medio_relativo": 7.024
+   },
+   {
+    "leitura": "deflacionado",
+    "quantil": 0.8,
+    "limiar_milhoes": 28.35,
+    "excedentes": 109,
+    "xi": 0.933,
+    "xi_ep": 0.185,
+    "escala_relativa": 1.128,
+    "excesso_medio_relativo": 5.87
+   },
+   {
+    "leitura": "deflacionado",
+    "quantil": 0.85,
+    "limiar_milhoes": 39.986,
+    "excedentes": 82,
+    "xi": 0.952,
+    "xi_ep": 0.216,
+    "escala_relativa": 0.999,
+    "excesso_medio_relativo": 5.205
+   },
+   {
+    "leitura": "deflacionado",
+    "quantil": 0.9,
+    "limiar_milhoes": 61.314,
+    "excedentes": 55,
+    "xi": 1.224,
+    "xi_ep": 0.3,
+    "escala_relativa": 0.665,
+    "excesso_medio_relativo": 4.629
+   },
+   {
+    "leitura": "deflacionado",
+    "quantil": 0.95,
+    "limiar_milhoes": 99.243,
+    "excedentes": 28,
+    "xi": 1.044,
+    "xi_ep": 0.386,
+    "escala_relativa": 1.172,
+    "excesso_medio_relativo": 5.076
+   },
+   {
+    "leitura": "como_informado",
+    "quantil": 0.7,
+    "limiar_milhoes": 9.014,
+    "excedentes": 164,
+    "xi": 0.948,
+    "xi_ep": 0.152,
+    "escala_relativa": 1.255,
+    "excesso_medio_relativo": 7.355
+   },
+   {
+    "leitura": "como_informado",
+    "quantil": 0.8,
+    "limiar_milhoes": 15.124,
+    "excedentes": 109,
+    "xi": 1.08,
+    "xi_ep": 0.199,
+    "escala_relativa": 0.919,
+    "excesso_medio_relativo": 6.101
+   },
+   {
+    "leitura": "como_informado",
+    "quantil": 0.85,
+    "limiar_milhoes": 19.423,
+    "excedentes": 82,
+    "xi": 1.004,
+    "xi_ep": 0.221,
+    "escala_relativa": 1.077,
+    "excesso_medio_relativo": 6.062
+   },
+   {
+    "leitura": "como_informado",
+    "quantil": 0.9,
+    "limiar_milhoes": 30.951,
+    "excedentes": 55,
+    "xi": 1.252,
+    "xi_ep": 0.304,
+    "escala_relativa": 0.721,
+    "excesso_medio_relativo": 5.215
+   },
+   {
+    "leitura": "como_informado",
+    "quantil": 0.95,
+    "limiar_milhoes": 50.674,
+    "excedentes": 28,
+    "xi": 1.061,
+    "xi_ep": 0.389,
+    "escala_relativa": 1.335,
+    "excesso_medio_relativo": 5.702
+   }
+  ],
+  "hill_xi_por_k": {
+   "deflacionado": {
+    "25": 1.1185874749935822,
+    "50": 0.9741656850005417,
+    "75": 0.949053124892853,
+    "100": 1.0189395217144153
+   },
+   "como_informado": {
+    "25": 1.1434108670489629,
+    "50": 1.0204494372620452,
+    "75": 1.0329727562608944,
+    "100": 1.0308459797658456
+   }
+  }
+ },
+ "ajuste": {
+  "diagnostico": {
+   "deflacionado": {
+    "cadeias": 2,
+    "divergencias": 0,
+    "ess_min": 1860.0,
+    "rhat_max": 1.0002
+   },
+   "como_informado": {
+    "cadeias": 2,
+    "divergencias": 0,
+    "ess_min": 1356.0,
+    "rhat_max": 1.0011
+   }
+  },
+  "limiares": {
+   "deflacionado": {
+    "limiar_milhoes": 61.314374180663506,
+    "excedentes": 55
+   },
+   "como_informado": {
+    "limiar_milhoes": 30.950730000000014,
+    "excedentes": 55
+   }
+  },
+  "parametros": {
+   "deflacionado": {
+    "xi": {
+     "media": 1.139278531074524,
+     "ic90": [
+      0.738,
+      1.606
+     ]
+    },
+    "prob_xi_maior_que_0_5": 0.9993333333333333,
+    "prob_xi_maior_que_1": 0.6736666666666666,
+    "escala_relativa_na_populacao_de_referencia": {
+     "media": 0.5758193135261536,
+     "ic90": [
+      0.334,
+      0.883
+     ]
+    },
+    "efeito_da_populacao_na_escala": {
+     "media": 0.30876782536506653,
+     "ic90": [
+      0.089,
+      0.542
+     ]
+    }
+   },
+   "como_informado": {
+    "xi": {
+     "media": 1.2232218980789185,
+     "ic90": [
+      0.813,
+      1.685
+     ]
+    },
+    "prob_xi_maior_que_0_5": 1.0,
+    "prob_xi_maior_que_1": 0.787,
+    "escala_relativa_na_populacao_de_referencia": {
+     "media": 0.6976823806762695,
+     "ic90": [
+      0.392,
+      1.096
+     ]
+    },
+    "efeito_da_populacao_na_escala": {
+     "media": 0.1123618334531784,
+     "ic90": [
+      -0.143,
+      0.374
+     ]
+    }
+   }
+  },
+  "leitura": "xi > 0,5: variância infinita; xi > 1: média infinita (a perda esperada não existe e o risco só se descreve por quantis)."
+ },
+ "verificacao": {
+  "deflacionado": {
+   "maior_registro_observado_bi": 5.269963291512887,
+   "maior_previsto_bi": {
+    "mediana": 6.169580799771377,
+    "ic90": [
+     1.03,
+     257.58
+    ]
+   },
+   "prob_de_maximo_previsto_superar_o_observado": 0.544,
+   "quantis_dos_excedentes": {
+    "p50": {
+     "observado_milhoes": 99.3416915068594,
+     "previsto_ic90_milhoes": [
+      85.9,
+      147.5
+     ]
+    },
+    "p90": {
+     "observado_milhoes": 602.9485180725243,
+     "previsto_ic90_milhoes": [
+      268.3,
+      1627.4
+     ]
+    }
+   }
+  },
+  "como_informado": {
+   "maior_registro_observado_bi": 2.3973379120300002,
+   "maior_previsto_bi": {
+    "mediana": 3.9930053470171782,
+    "ic90": [
+     0.56,
+     196.63
+    ]
+   },
+   "prob_de_maximo_previsto_superar_o_observado": 0.631,
+   "quantis_dos_excedentes": {
+    "p50": {
+     "observado_milhoes": 50.955755780000004,
+     "previsto_ic90_milhoes": [
+      44.2,
+      79.2
+     ]
+    },
+    "p90": {
+     "observado_milhoes": 353.13388579,
+     "previsto_ic90_milhoes": [
+      145.2,
+      940.2
+     ]
+    }
+   }
+  }
+ },
+ "anual": {
+  "Nova Friburgo": {
+   "prob_anual_de_alguma_perda_acima_do_limiar": 0.04286,
+   "perda_anual_bi_por_periodo_de_retorno": {
+    "2 anos": 0.0,
+    "5 anos": 0.002,
+    "10 anos": 0.023,
+    "25 anos": 0.08,
+    "50 anos": 0.162,
+    "100 anos": 0.342,
+    "200 anos": 0.66,
+    "500 anos": 1.725,
+    "1000 anos": 4.156
+   },
+   "evento_de_2011": {
+    "perda_do_ano_bi": 5.269963291512887,
+    "prob_anual_de_igualar_ou_superar": 0.00083,
+    "periodo_de_retorno_anos": 1205,
+    "simulacoes": 200000,
+    "anos_em_que_ocorreu_na_simulacao": 166,
+    "prob_em_34_anos": 0.02783692677330485
+   }
+  },
+  "estado": {
+   "prob_anual_de_alguma_perda_acima_do_limiar": 0.7776,
+   "perda_anual_bi_por_periodo_de_retorno": {
+    "2 anos": 0.491,
+    "5 anos": 1.824,
+    "10 anos": 3.943,
+    "25 anos": 10.002,
+    "50 anos": 22.455,
+    "100 anos": 48.796,
+    "200 anos": 102.516,
+    "500 anos": 317.857,
+    "1000 anos": 813.089
+   }
+  },
+  "comparacao_com_o_modelo_sem_cauda": {
+   "script_17_p99_nova_friburgo_milhoes_como_informado": 415.1519827977826,
+   "nota": "O script 17 trabalha em valores como informados; a ordem de grandeza é o que se compara."
+  },
+  "hipoteses": {
+   "limiar_milhoes": 61.314374180663506,
+   "fracao_dos_registros_com_valor_acima_do_limiar": 0.10091743119266056,
+   "fracao_de_registros_com_valor": 0.4342629482071713,
+   "moeda": "deflacionada pelo IPCA (hipótese de valores correntes)",
+   "enso": "neutro (sem efeito detectado no script 17)"
+  }
+ },
+ "teto": {
+  "kappa_adotado": 3.0,
+  "definicao": "perda de um município em um ano <= kappa x PIB anual do município",
+  "perda_sobre_pib_nos_registros": {
+   "mediana": 0.002721126223951843,
+   "p99": 0.35838522550211027,
+   "max": 1.2190931113049954
+  },
+  "teto_do_estado_bi": 3856.51818084,
+  "kappa_3": {
+   "xi": {
+    "media": 1.3092137575149536,
+    "ic90": [
+     0.81,
+     1.906
+    ]
+   },
+   "prob_xi_maior_que_1": 0.829,
+   "diagnostico": {
+    "cadeias": 2,
+    "divergencias": 0,
+    "ess_min": 1665.0,
+    "rhat_max": 1.0019
+   },
+   "excedentes_usados": 55,
+   "registros_acima_do_teto_excluidos": [],
+   "Nova Friburgo": {
+    "perda_anual_bi_por_periodo_de_retorno": {
+     "2 anos": 0.0,
+     "5 anos": 0.002,
+     "10 anos": 0.023,
+     "25 anos": 0.081,
+     "50 anos": 0.173,
+     "100 anos": 0.375,
+     "200 anos": 0.799,
+     "500 anos": 2.168,
+     "1000 anos": 4.165
+    },
+    "perda_anual_media_bi": 0.02782471261019654,
+    "evento_de_2011": {
+     "prob_anual_de_igualar_ou_superar": 0.00077,
+     "periodo_de_retorno_anos": 1299,
+     "prob_em_34_anos": 0.0258500987659378,
+     "anos_em_que_ocorreu_na_simulacao": 154
+    },
+    "teto_bi": 24.22529448
+   },
+   "estado": {
+    "perda_anual_bi_por_periodo_de_retorno": {
+     "2 anos": 0.48,
+     "5 anos": 1.674,
+     "10 anos": 3.245,
+     "25 anos": 7.042,
+     "50 anos": 11.809,
+     "100 anos": 19.829,
+     "200 anos": 30.418,
+     "500 anos": 51.607,
+     "1000 anos": 79.527
+    },
+    "perda_anual_media_bi": 1.7439959149779773
+   }
+  },
+  "kappa_2": {
+   "xi": {
+    "media": 1.3410696983337402,
+    "ic90": [
+     0.848,
+     1.961
+    ]
+   },
+   "prob_xi_maior_que_1": 0.8496666666666667,
+   "diagnostico": {
+    "cadeias": 2,
+    "divergencias": 0,
+    "ess_min": 1694.0,
+    "rhat_max": 1.0023
+   },
+   "excedentes_usados": 55,
+   "registros_acima_do_teto_excluidos": [],
+   "Nova Friburgo": {
+    "perda_anual_bi_por_periodo_de_retorno": {
+     "2 anos": 0.0,
+     "5 anos": 0.002,
+     "10 anos": 0.023,
+     "25 anos": 0.08,
+     "50 anos": 0.173,
+     "100 anos": 0.377,
+     "200 anos": 0.835,
+     "500 anos": 2.331,
+     "1000 anos": 4.517
+    },
+    "perda_anual_media_bi": 0.027405372561179794,
+    "evento_de_2011": {
+     "prob_anual_de_igualar_ou_superar": 0.00084,
+     "periodo_de_retorno_anos": 1190,
+     "prob_em_34_anos": 0.028167682167351327,
+     "anos_em_que_ocorreu_na_simulacao": 168
+    },
+    "teto_bi": 16.15019632
+   },
+   "estado": {
+    "perda_anual_bi_por_periodo_de_retorno": {
+     "2 anos": 0.495,
+     "5 anos": 1.741,
+     "10 anos": 3.342,
+     "25 anos": 7.153,
+     "50 anos": 11.953,
+     "100 anos": 18.608,
+     "200 anos": 30.85,
+     "500 anos": 50.463,
+     "1000 anos": 86.709
+    },
+    "perda_anual_media_bi": 1.7225124111326593
+   }
+  },
+  "kappa_5": {
+   "xi": {
+    "media": 1.2622629404067993,
+    "ic90": [
+     0.802,
+     1.829
+    ]
+   },
+   "prob_xi_maior_que_1": 0.7946666666666666,
+   "diagnostico": {
+    "cadeias": 2,
+    "divergencias": 0,
+    "ess_min": 1708.0,
+    "rhat_max": 1.0009
+   },
+   "excedentes_usados": 55,
+   "registros_acima_do_teto_excluidos": [],
+   "Nova Friburgo": {
+    "perda_anual_bi_por_periodo_de_retorno": {
+     "2 anos": 0.0,
+     "5 anos": 0.002,
+     "10 anos": 0.023,
+     "25 anos": 0.082,
+     "50 anos": 0.175,
+     "100 anos": 0.366,
+     "200 anos": 0.768,
+     "500 anos": 2.14,
+     "1000 anos": 4.929
+    },
+    "perda_anual_media_bi": 0.03257694115584504,
+    "evento_de_2011": {
+     "prob_anual_de_igualar_ou_superar": 0.00095,
+     "periodo_de_retorno_anos": 1053,
+     "prob_em_34_anos": 0.03179879047278267,
+     "anos_em_que_ocorreu_na_simulacao": 190
+    },
+    "teto_bi": 40.3754908
+   },
+   "estado": {
+    "perda_anual_bi_por_periodo_de_retorno": {
+     "2 anos": 0.497,
+     "5 anos": 1.789,
+     "10 anos": 3.544,
+     "25 anos": 7.809,
+     "50 anos": 13.909,
+     "100 anos": 23.519,
+     "200 anos": 38.053,
+     "500 anos": 66.927,
+     "1000 anos": 106.064
+    },
+    "perda_anual_media_bi": 1.987211083711354
+   }
+  },
+  "nota": "kappa é hipótese (ordem de grandeza do estoque de capital sobre o produto); 2 e 5 mostram a sensibilidade. A média anual passa a existir porque a perda é limitada."
+ }
+}

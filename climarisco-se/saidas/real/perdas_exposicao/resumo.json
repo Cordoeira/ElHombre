@@ -1,0 +1,329 @@
+{
+ "aviso": "DADOS REAIS (Atlas oficial e IBGE). Perda total = danos materiais + prejuízos, COMO INFORMADOS; a moeda do Atlas não está confirmada e só parte dos registros informa valor.",
+ "dados": {
+  "anos_hidrologicos": [
+   1992,
+   2025
+  ],
+  "n_municipios": 92,
+  "n_registros": 1287,
+  "registros_com_perda_total": 545,
+  "populacao_de_referencia": 45068,
+  "fracao_com_valor": {
+   "antes_de_2013": 0.40823970037453183,
+   "de_2013_em_diante": 0.4342629482071713
+  },
+  "perda_total_informada_bi": 13.215274351869999
+ },
+ "ajuste": {
+  "frequencia": {
+   "cadeias": 2,
+   "divergencias": 0,
+   "ess_min": 368.0,
+   "rhat_max": 1.0087
+  },
+  "severidade": {
+   "cadeias": 2,
+   "divergencias": 0,
+   "ess_min": 634.0,
+   "rhat_max": 1.0039
+  }
+ },
+ "resultados": {
+  "frequencia": {
+   "razao_de_taxa_por_grau_ONI": {
+    "media": 0.9608926773071289,
+    "ic90": [
+     0.712,
+     1.254
+    ]
+   },
+   "prob_efeito_positivo": 0.38,
+   "elasticidade_populacao": {
+    "media": 0.1238374188542366,
+    "ic90": [
+     0.035,
+     0.212
+    ]
+   },
+   "razao_pos_2013": {
+    "media": 0.46511054039001465,
+    "ic90": [
+     0.17,
+     0.97
+    ]
+   },
+   "dp_choque_de_ano": {
+    "media": 0.9968300461769104,
+    "ic90": [
+     0.748,
+     1.319
+    ]
+   },
+   "dp_entre_municipios": {
+    "media": 0.6221155524253845,
+    "ic90": [
+     0.517,
+     0.741
+    ]
+   }
+  },
+  "severidade": {
+   "razao_da_perda_por_grau_ONI": {
+    "media": 1.011247992515564,
+    "ic90": [
+     0.682,
+     1.431
+    ]
+   },
+   "prob_efeito_positivo": 0.469,
+   "elasticidade_populacao": {
+    "media": 0.3874499797821045,
+    "ic90": [
+     0.244,
+     0.537
+    ]
+   },
+   "crescimento_por_decada": {
+    "media": 0.6431664824485779,
+    "ic90": [
+     0.36,
+     1.02
+    ]
+   },
+   "graus_de_liberdade_t": {
+    "media": 6.499927520751953,
+    "ic90": [
+     4.0,
+     10.5
+    ]
+   },
+   "dp_escala_log": {
+    "media": 1.7295935153961182,
+    "ic90": [
+     1.565,
+     1.897
+    ]
+   },
+   "dp_choque_de_ano": {
+    "media": 1.004523515701294,
+    "ic90": [
+     0.678,
+     1.391
+    ]
+   },
+   "dp_entre_municipios": {
+    "media": 0.701672375202179,
+    "ic90": [
+     0.463,
+     0.96
+    ]
+   }
+  },
+  "fracao_de_registros_com_valor_pos_2013": 0.4342629482071713,
+  "nova_friburgo": {
+   "taxa_relativa_descontada_a_populacao": {
+    "media": 1.328263759613037,
+    "ic90": [
+     0.8,
+     2.0
+    ]
+   },
+   "posicao_na_taxa_entre_92": 32,
+   "perda_relativa_por_registro": {
+    "media": 1.0930753946304321,
+    "ic90": [
+     0.39,
+     2.33
+    ]
+   },
+   "posicao_na_perda_por_registro_entre_92": 59
+  },
+  "municipios_com_maior_taxa_descontada_a_populacao": [
+   {
+    "municipio": "Bom Jesus do Itabapoana",
+    "taxa_relativa": 2.97
+   },
+   {
+    "municipio": "Petrópolis",
+    "taxa_relativa": 2.57
+   },
+   {
+    "municipio": "Cachoeiras de Macacu",
+    "taxa_relativa": 2.54
+   },
+   {
+    "municipio": "Angra dos Reis",
+    "taxa_relativa": 2.28
+   },
+   {
+    "municipio": "Miracema",
+    "taxa_relativa": 2.21
+   },
+   {
+    "municipio": "Magé",
+    "taxa_relativa": 2.16
+   },
+   {
+    "municipio": "Guapimirim",
+    "taxa_relativa": 2.11
+   },
+   {
+    "municipio": "Rio Claro",
+    "taxa_relativa": 2.06
+   }
+  ],
+  "municipios_com_maior_perda_por_registro": [
+   {
+    "municipio": "São Sebastião do Alto",
+    "perda_relativa": 2.25
+   },
+   {
+    "municipio": "Cachoeiras de Macacu",
+    "perda_relativa": 2.17
+   },
+   {
+    "municipio": "Rio Claro",
+    "perda_relativa": 1.96
+   },
+   {
+    "municipio": "Laje do Muriaé",
+    "perda_relativa": 1.83
+   },
+   {
+    "municipio": "Angra dos Reis",
+    "perda_relativa": 1.72
+   },
+   {
+    "municipio": "São José do Vale do Rio Preto",
+    "perda_relativa": 1.68
+   },
+   {
+    "municipio": "Mesquita",
+    "perda_relativa": 1.67
+   },
+   {
+    "municipio": "Petrópolis",
+    "perda_relativa": 1.65
+   }
+  ],
+  "preditiva_de_um_ano_no_regime_atual": {
+   "La Niña (−1,0)": {
+    "estado": {
+     "registros": {
+      "mediana": 48.0,
+      "ic90": [
+       7.0,
+       280.0
+      ]
+     },
+     "perda_informada_milhoes": {
+      "mediana": 269.4268196940488,
+      "ic90": [
+       4.0,
+       20227.0
+      ]
+     }
+    },
+    "nova_friburgo": {
+     "prob_de_ao_menos_um_registro": 0.4295,
+     "registros_media": 1.207,
+     "perda_informada_milhoes": {
+      "mediana": 0.0,
+      "p95": 42.84185994397419,
+      "p99": 503.3457330544443
+     }
+    }
+   },
+   "Neutro (0)": {
+    "estado": {
+     "registros": {
+      "mediana": 44.0,
+      "ic90": [
+       7.0,
+       251.0
+      ]
+     },
+     "perda_informada_milhoes": {
+      "mediana": 221.6186027292525,
+      "ic90": [
+       4.0,
+       13839.0
+      ]
+     }
+    },
+    "nova_friburgo": {
+     "prob_de_ao_menos_um_registro": 0.42325,
+     "registros_media": 1.12375,
+     "perda_informada_milhoes": {
+      "mediana": 0.0,
+      "p95": 28.19545815435434,
+      "p99": 415.1519827977826
+     }
+    }
+   },
+   "El Niño (+1,5)": {
+    "estado": {
+     "registros": {
+      "mediana": 42.0,
+      "ic90": [
+       6.0,
+       240.0
+      ]
+     },
+     "perda_informada_milhoes": {
+      "mediana": 224.31952946427919,
+      "ic90": [
+       3.0,
+       14235.0
+      ]
+     }
+    },
+    "nova_friburgo": {
+     "prob_de_ao_menos_um_registro": 0.4055,
+     "registros_media": 1.15825,
+     "perda_informada_milhoes": {
+      "mediana": 0.0,
+      "p95": 26.472969760716808,
+      "p99": 321.47579488636825
+     }
+    }
+   },
+   "El Niño forte (+2,0)": {
+    "estado": {
+     "registros": {
+      "mediana": 40.0,
+      "ic90": [
+       6.0,
+       243.0
+      ]
+     },
+     "perda_informada_milhoes": {
+      "mediana": 190.22882468489635,
+      "ic90": [
+       2.0,
+       15726.0
+      ]
+     }
+    },
+    "nova_friburgo": {
+     "prob_de_ao_menos_um_registro": 0.38975,
+     "registros_media": 0.986,
+     "perda_informada_milhoes": {
+      "mediana": 0.0,
+      "p95": 24.97622284458271,
+      "p99": 361.4574434680549
+     }
+    }
+   }
+  }
+ },
+ "verificacao": {
+  "cobertura_do_intervalo_de_90pct": 1.0,
+  "anos": 34,
+  "fracao_de_celulas_sem_registro": {
+   "observada": 0.7592710997442456
+  },
+  "nota": "Usa o choque de ano estimado: confere o ajuste, não a previsão de um ano novo."
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "painel": 0.3,
+ "fisica": 0.2,
+ "val_aleatoria": 2783.2,
+ "val_blocos": 203.3,
+ "val_temporal": 35.1,
+ "val_extrapolacao": 41.4,
+ "val_escassos": 21.3,
+ "shap": 29.7,
+ "figuras": 3.0,
+ "resumo": 0.0
+}

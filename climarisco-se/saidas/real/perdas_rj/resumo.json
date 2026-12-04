@@ -1,0 +1,454 @@
+{
+ "aviso": "DADOS REAIS de fonte derivada (ver dados/procedencia.json). Prejuízo = prejuízos públicos e privados INFORMADOS; conferir se os valores são correntes ou corrigidos antes de qualquer uso.",
+ "desastres": {
+  "uf": "RJ",
+  "anos_hidrologicos": [
+   1992,
+   2025
+  ],
+  "n_municipios": 92,
+  "n_registros": 1287,
+  "por_tipo": {
+   "Chuvas Intensas": 384,
+   "Enxurradas": 275,
+   "Movimento de Massa": 271,
+   "Inundações": 240,
+   "Alagamentos": 117
+  },
+  "municipios_com_registro": 91,
+  "registros_com_prejuizo": 439,
+  "fracao_com_prejuizo": {
+   "antes_de_2013": 0.3464419475655431,
+   "de_2013_em_diante": 0.33731739707835323
+  },
+  "registros_por_ano": {
+   "antes_de_2013": 25.428571428571427,
+   "de_2013_em_diante": 57.92307692307692
+  },
+  "prejuizo_informado_total_bi": 4.19795477775,
+  "maior_registro_bi": 0.6881,
+  "diagnostico": {
+   "frequencia": {
+    "cadeias": 2,
+    "divergencias": 0,
+    "ess_min": 341.0,
+    "rhat_max": 1.0027
+   },
+   "severidade": {
+    "cadeias": 2,
+    "divergencias": 0,
+    "ess_min": 526.0,
+    "rhat_max": 1.0038
+   },
+   "residuos_severidade": {
+    "curtose_excesso": 0.09937687564141706,
+    "assimetria": -0.14675562009914095,
+    "n": 439
+   }
+  },
+  "frequencia": {
+   "razao_de_taxa_por_grau_ONI": {
+    "media": 0.9742080569267273,
+    "ic90": [
+     0.703,
+     1.296
+    ]
+   },
+   "prob_efeito_positivo": 0.3985,
+   "razao_pos_2013": {
+    "media": 0.4523269534111023,
+    "ic90": [
+     0.18,
+     0.92
+    ]
+   },
+   "dp_choque_de_ano": {
+    "media": 0.9999728202819824,
+    "ic90": [
+     0.743,
+     1.311
+    ]
+   },
+   "dp_entre_municipios": {
+    "media": 0.647331953048706,
+    "ic90": [
+     0.541,
+     0.772
+    ]
+   },
+   "phi": {
+    "media": 1.490898847579956,
+    "ic90": [
+     1.202,
+     1.815
+    ]
+   },
+   "crescimento_por_decada_antes_de_2013": {
+    "media": 10.511783599853516,
+    "ic90": [
+     5.11,
+     18.85
+    ]
+   }
+  },
+  "severidade": {
+   "razao_do_prejuizo_por_grau_ONI": {
+    "media": 1.0963054895401,
+    "ic90": [
+     0.76,
+     1.519
+    ]
+   },
+   "prob_efeito_positivo": 0.645,
+   "mediana_por_registro_milhoes": {
+    "media": 0.7537243366241455,
+    "ic90": [
+     0.48,
+     1.1
+    ]
+   },
+   "dp_log": {
+    "media": 2.0632762908935547,
+    "ic90": [
+     1.933,
+     2.203
+    ]
+   },
+   "dp_choque_de_ano": {
+    "media": 0.9230554103851318,
+    "ic90": [
+     0.605,
+     1.31
+    ]
+   }
+  },
+  "fracao_de_registros_com_valor_pos_2013": 0.33731739707835323,
+  "maiores_choques_de_ano": [
+   {
+    "ano_hidrologico": 1996,
+    "w": 1.3349308967590332,
+    "registros": 11,
+    "oni_djf": -0.9
+   },
+   {
+    "ano_hidrologico": 1997,
+    "w": 1.2188304662704468,
+    "registros": 12,
+    "oni_djf": -0.4
+   },
+   {
+    "ano_hidrologico": 2004,
+    "w": 1.1067376136779785,
+    "registros": 46,
+    "oni_djf": 0.3
+   },
+   {
+    "ano_hidrologico": 2003,
+    "w": 1.084614872932434,
+    "registros": 34,
+    "oni_djf": 0.9
+   },
+   {
+    "ano_hidrologico": 2022,
+    "w": 1.00519859790802,
+    "registros": 129,
+    "oni_djf": -0.8
+   }
+  ],
+  "municipios_com_maior_taxa": [
+   {
+    "municipio": "Petrópolis",
+    "taxa_relativa": 3.1721439361572266,
+    "registros": 38
+   },
+   {
+    "municipio": "Bom Jesus do Itabapoana",
+    "taxa_relativa": 2.9143106937408447,
+    "registros": 42
+   },
+   {
+    "municipio": "Angra dos Reis",
+    "taxa_relativa": 2.604008674621582,
+    "registros": 34
+   },
+   {
+    "municipio": "Cachoeiras de Macacu",
+    "taxa_relativa": 2.590545654296875,
+    "registros": 38
+   },
+   {
+    "municipio": "Magé",
+    "taxa_relativa": 2.5804238319396973,
+    "registros": 38
+   },
+   {
+    "municipio": "Duque de Caxias",
+    "taxa_relativa": 2.3588457107543945,
+    "registros": 28
+   },
+   {
+    "municipio": "Campos dos Goytacazes",
+    "taxa_relativa": 2.3207929134368896,
+    "registros": 32
+   },
+   {
+    "municipio": "Barra do Piraí",
+    "taxa_relativa": 2.1426994800567627,
+    "registros": 26
+   }
+  ],
+  "por_fase": {
+   "La Niña (−1,0)": {
+    "registros_no_ano": {
+     "mediana": 43.0,
+     "ic90": [
+      8.0,
+      301.0
+     ]
+    },
+    "prejuizo_informado_milhoes": {
+     "mediana": 73.91755747196997,
+     "ic90": [
+      1.0,
+      1820.0
+     ]
+    }
+   },
+   "Neutro (0)": {
+    "registros_no_ano": {
+     "mediana": 45.0,
+     "ic90": [
+      7.0,
+      245.0
+     ]
+    },
+    "prejuizo_informado_milhoes": {
+     "mediana": 74.85146570977071,
+     "ic90": [
+      1.0,
+      1411.0
+     ]
+    }
+   },
+   "El Niño (+1,5)": {
+    "registros_no_ano": {
+     "mediana": 44.0,
+     "ic90": [
+      7.0,
+      259.0
+     ]
+    },
+    "prejuizo_informado_milhoes": {
+     "mediana": 85.87025046098908,
+     "ic90": [
+      1.0,
+      1946.0
+     ]
+    }
+   }
+  },
+  "observado_pos_2013": {
+   "anos": 13,
+   "registros_mediana": 57.0,
+   "registros_min_max": [
+    7,
+    129
+   ],
+   "prejuizo_informado_mediano_milhoes": 91.81692860999999,
+   "prejuizo_informado_min_max_milhoes": [
+    0.0,
+    1421.0571663199999
+   ]
+  }
+ },
+ "safras": {
+  "dados": {
+   "Milho": {
+    "municipios": 1362,
+    "ufs": [
+     "ES",
+     "MG",
+     "RJ",
+     "SP"
+    ],
+    "anos": [
+     1990,
+     2024
+    ],
+    "pontos_uf_ano": 135
+   },
+   "Feijão": {
+    "municipios": 945,
+    "ufs": [
+     "ES",
+     "MG",
+     "RJ",
+     "SP"
+    ],
+    "anos": [
+     1990,
+     2024
+    ],
+    "pontos_uf_ano": 140
+   },
+   "Soja": {
+    "municipios": 227,
+    "ufs": [
+     "MG",
+     "SP"
+    ],
+    "anos": [
+     1990,
+     2024
+    ],
+    "pontos_uf_ano": 70
+   }
+  },
+  "diagnostico": {
+   "Milho": {
+    "cadeias": 2,
+    "divergencias": 2,
+    "ess_min": 715.0,
+    "rhat_max": 1.003
+   },
+   "Feijão": {
+    "cadeias": 2,
+    "divergencias": 2,
+    "ess_min": 388.0,
+    "rhat_max": 1.0048
+   },
+   "Soja": {
+    "cadeias": 2,
+    "divergencias": 0,
+    "ess_min": 608.0,
+    "rhat_max": 1.0043
+   }
+  },
+  "Milho": {
+   "media_do_sudeste_pct_por_grau": {
+    "media": -0.0952860563993454,
+    "ic90": [
+     -1.9,
+     1.6
+    ]
+   },
+   "prob_efeito_negativo": 0.5345,
+   "por_uf": {
+    "ES": {
+     "pct_por_grau": -0.5156764388084412,
+     "ic90": [
+      -3.3,
+      1.6
+     ],
+     "prob_negativo": 0.6065,
+     "dp_residual_pct": 17.008499145507812
+    },
+    "MG": {
+     "pct_por_grau": 0.18373404443264008,
+     "ic90": [
+      -1.5,
+      1.9
+     ],
+     "prob_negativo": 0.438,
+     "dp_residual_pct": 9.615184783935547
+    },
+    "RJ": {
+     "pct_por_grau": -0.09980811923742294,
+     "ic90": [
+      -1.4,
+      1.1
+     ],
+     "prob_negativo": 0.552,
+     "dp_residual_pct": 5.636312484741211
+    },
+    "SP": {
+     "pct_por_grau": 0.03840397298336029,
+     "ic90": [
+      -1.1,
+      1.3
+     ],
+     "prob_negativo": 0.482,
+     "dp_residual_pct": 5.74590539932251
+    }
+   }
+  },
+  "Feijão": {
+   "media_do_sudeste_pct_por_grau": {
+    "media": 0.4277177155017853,
+    "ic90": [
+     -1.0,
+     2.0
+    ]
+   },
+   "prob_efeito_negativo": 0.262,
+   "por_uf": {
+    "ES": {
+     "pct_por_grau": -0.2170831710100174,
+     "ic90": [
+      -1.6,
+      1.0
+     ],
+     "prob_negativo": 0.5765,
+     "dp_residual_pct": 5.351767539978027
+    },
+    "MG": {
+     "pct_por_grau": 0.484794557094574,
+     "ic90": [
+      -0.9,
+      1.9
+     ],
+     "prob_negativo": 0.2675,
+     "dp_residual_pct": 7.258134841918945
+    },
+    "RJ": {
+     "pct_por_grau": 0.44715356826782227,
+     "ic90": [
+      -0.5,
+      1.4
+     ],
+     "prob_negativo": 0.199,
+     "dp_residual_pct": 4.035674571990967
+    },
+    "SP": {
+     "pct_por_grau": 0.7451719045639038,
+     "ic90": [
+      -0.2,
+      1.7
+     ],
+     "prob_negativo": 0.0935,
+     "dp_residual_pct": 4.00665283203125
+    }
+   }
+  },
+  "Soja": {
+   "media_do_sudeste_pct_por_grau": {
+    "media": -1.1999127864837646,
+    "ic90": [
+     -3.4,
+     1.1
+    ]
+   },
+   "prob_efeito_negativo": 0.837,
+   "por_uf": {
+    "MG": {
+     "pct_por_grau": -0.9063078165054321,
+     "ic90": [
+      -2.6,
+      0.9
+     ],
+     "prob_negativo": 0.7985,
+     "dp_residual_pct": 8.096979141235352
+    },
+    "SP": {
+     "pct_por_grau": -1.5068608522415161,
+     "ic90": [
+      -3.1,
+      0.1
+     ],
+     "prob_negativo": 0.941,
+     "dp_residual_pct": 6.781424522399902
+    }
+   }
+  }
+ }
+}

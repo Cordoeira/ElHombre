@@ -1,0 +1,363 @@
+{
+ "aviso": "DADOS REAIS de fonte derivada (ver dados/procedencia.json); série regional da RMSP, não rede de estações",
+ "dados": {
+  "fonte": "CHIRPS v2.0 agregado na RMSP (derivado de terceiro), 39 municípios",
+  "anos_maximos": [
+   1992,
+   2025
+  ],
+  "n_anos": 34,
+  "temporadas": [
+   1992,
+   2025
+  ],
+  "n_temporadas": 34,
+  "dias_por_temporada": 150,
+  "fracao_dias_com_chuva": 0.5549019607843138,
+  "maior_maximo_mm": {
+   "chuva_max": 168.19394369545225,
+   "chuva_media": 91.55821645868564
+  }
+ },
+ "gev": {
+  "chuva_max": {
+   "serie": "máximo entre municípios",
+   "n": 34,
+   "beta_mm_por_grau": {
+    "media": 1.8837558031082153,
+    "ic90": [
+     -4.7,
+     7.6
+    ]
+   },
+   "prob_beta_positivo": 0.705,
+   "xi": {
+    "media": 0.0884704738855362,
+    "ic90": [
+     -0.116,
+     0.294
+    ]
+   },
+   "sigma": {
+    "media": 21.654001235961914,
+    "ic90": [
+     16.2,
+     28.2
+    ]
+   },
+   "nr50_mm": {
+    "ONI=-1.0": {
+     "media": 194.82120395484628,
+     "ic90": [
+      160.0,
+      248.0
+     ]
+    },
+    "ONI=0.0": {
+     "media": 196.7049597837037,
+     "ic90": [
+      161.0,
+      251.0
+     ]
+    },
+    "ONI=1.5": {
+     "media": 199.53059358230294,
+     "ic90": [
+      162.0,
+      255.0
+     ]
+    }
+   },
+   "dif_nr50_el_nino_menos_la_nina": {
+    "media": 4.709389627456665,
+    "ic90": [
+     -12.0,
+     19.0
+    ]
+   },
+   "pit_ks_p": 0.9854265494223821
+  },
+  "chuva_media": {
+   "serie": "média regional",
+   "n": 34,
+   "beta_mm_por_grau": {
+    "media": 0.799100935459137,
+    "ic90": [
+     -2.8,
+     4.2
+    ]
+   },
+   "prob_beta_positivo": 0.6545,
+   "xi": {
+    "media": 0.05191827565431595,
+    "ic90": [
+     -0.131,
+     0.241
+    ]
+   },
+   "sigma": {
+    "media": 11.303165435791016,
+    "ic90": [
+     8.8,
+     14.4
+    ]
+   },
+   "nr50_mm": {
+    "ONI=-1.0": {
+     "media": 101.794309073834,
+     "ic90": [
+      85.0,
+      126.0
+     ]
+    },
+    "ONI=0.0": {
+     "media": 102.59341003933388,
+     "ic90": [
+      86.0,
+      126.0
+     ]
+    },
+    "ONI=1.5": {
+     "media": 103.7920615171476,
+     "ic90": [
+      86.0,
+      128.0
+     ]
+    }
+   },
+   "dif_nr50_el_nino_menos_la_nina": {
+    "media": 1.9977524433135987,
+    "ic90": [
+     -7.0,
+     10.0
+    ]
+   },
+   "pit_ks_p": 0.9998620930027814
+  },
+  "diagnostico": {
+   "chuva_max": {
+    "cadeias": 2,
+    "divergencias": 0,
+    "ess_min": 1127.0,
+    "rhat_max": 1.0006
+   },
+   "chuva_media": {
+    "cadeias": 2,
+    "divergencias": 0,
+    "ess_min": 1414.0,
+    "rhat_max": 1.0008
+   }
+  }
+ },
+ "nhmm": {
+  "b": {
+   "media": [
+    0.0,
+    -0.009999999776482582,
+    0.08100000023841858
+   ],
+   "ic90": [
+    [
+     0.0,
+     -0.116,
+     -0.001
+    ],
+    [
+     0.0,
+     0.084,
+     0.171
+    ]
+   ]
+  },
+  "prob_b_positivo": [
+   0.45,
+   0.948
+  ],
+  "chuva_media_por_regime_mm": [
+   2.200000047683716,
+   9.100000381469727,
+   16.399999618530273
+  ],
+  "prob_chuva_por_regime": [
+   0.10999999940395355,
+   0.9240000247955322,
+   0.9860000014305115
+  ],
+  "frequencia_regimes": {
+   "ONI=-1.0": {
+    "media": [
+     0.486,
+     0.216,
+     0.298
+    ],
+    "ic90": [
+     [
+      0.451,
+      0.139,
+      0.218
+     ],
+     [
+      0.518,
+      0.299,
+      0.376
+     ]
+    ]
+   },
+   "ONI=0.0": {
+    "media": [
+     0.478,
+     0.2,
+     0.321
+    ],
+    "ic90": [
+     [
+      0.449,
+      0.132,
+      0.241
+     ],
+     [
+      0.504,
+      0.279,
+      0.388
+     ]
+    ]
+   },
+   "ONI=1.5": {
+    "media": [
+     0.462,
+     0.18,
+     0.358
+    ],
+    "ic90": [
+     [
+      0.426,
+      0.1,
+      0.263
+     ],
+     [
+      0.499,
+      0.27,
+      0.433
+     ]
+    ]
+   }
+  },
+  "verificacao_preditiva": {
+   "fracao_dias_com_chuva": {
+    "observado": 0.5549019607843138,
+    "preditivo_ic90": [
+     0.528,
+     0.578
+    ],
+    "dentro": true
+   },
+   "chuva_media_em_dia_chuvoso_mm": {
+    "observado": 12.575509316476149,
+    "preditivo_ic90": [
+     12.076,
+     13.137
+    ],
+    "dentro": true
+   },
+   "total_da_temporada_mm": {
+    "observado": 1046.7262166361031,
+    "preditivo_ic90": [
+     982.757,
+     1109.144
+    ],
+    "dentro": true
+   },
+   "dp_do_total_mm": {
+    "observado": 159.57209789564016,
+    "preditivo_ic90": [
+     127.4,
+     206.896
+    ],
+    "dentro": true
+   },
+   "max_5_dias_mm": {
+    "observado": 111.86650915925922,
+    "preditivo_ic90": [
+     108.45,
+     124.447
+    ],
+    "dentro": true
+   },
+   "duracao_media_de_veranico_dias": {
+    "observado": 2.8163771712158807,
+    "preditivo_ic90": [
+     2.518,
+     2.878
+    ],
+    "dentro": true
+   },
+   "maior_dia_mm": {
+    "observado": 54.076198443773364,
+    "preditivo_ic90": [
+     50.237,
+     58.576
+    ],
+    "dentro": true
+   },
+   "corr_total_com_oni": {
+    "observado": 0.19519271266104415,
+    "preditivo_ic90": [
+     -0.116,
+     0.623
+    ],
+    "dentro": true
+   }
+  },
+  "diagnostico": {
+   "cadeias": 2,
+   "divergencias": 0,
+   "ess_min": 325.0,
+   "rhat_max": 1.0154
+  }
+ },
+ "seca": {
+  "periodo": [
+   1991,
+   2025
+  ],
+  "por_fase": [
+   {
+    "fase_enso": "La Niña",
+    "meses": 116,
+    "freq_seca": 0.2413793103448276,
+    "p_entrar_em_seca": 0.11909194138031845,
+    "p_entrar_ic90": [
+     0.07,
+     0.176
+    ],
+    "p_sair_da_seca": 0.30373106924258086,
+    "spi_medio": -0.22926641740057374
+   },
+   {
+    "fase_enso": "Neutro",
+    "meses": 185,
+    "freq_seca": 0.13978494623655913,
+    "p_entrar_em_seca": 0.08711320507004436,
+    "p_entrar_ic90": [
+     0.054,
+     0.126
+    ],
+    "p_sair_da_seca": 0.435305429369695,
+    "spi_medio": -0.018332782897082248
+   },
+   {
+    "fase_enso": "El Niño",
+    "meses": 115,
+    "freq_seca": 0.1391304347826087,
+    "p_entrar_em_seca": 0.09822154798566803,
+    "p_entrar_ic90": [
+     0.055,
+     0.151
+    ],
+    "p_sair_da_seca": 0.4353147703908423,
+    "spi_medio": 0.25837433244068375
+   }
+  ],
+  "corr_spi3_oni": 0.17925391967529314
+ }
+}

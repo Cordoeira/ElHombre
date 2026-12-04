@@ -1,0 +1,129 @@
+{
+ "aviso": "EXPERIMENTO NUMERICO: solo e chuva idealizados; nao e um sitio real",
+ "solo": {
+  "theta_r": 0.08,
+  "theta_s": 0.43,
+  "alpha": 2.0,
+  "n": 1.6,
+  "Ks": 0.5
+ },
+ "cenario": {
+  "L": 1.5,
+  "T": 2.0,
+  "psi0": -1.0,
+  "Rp": 0.3,
+  "t1": 0.1,
+  "t2": 0.9,
+  "rampa": 0.03,
+  "chuva_t": [],
+  "chuva_r": []
+ },
+ "chuva_total_mm": 240.0,
+ "verificacao": {
+  "precisao": "simples",
+  "dif_max_derivadas": 2.980232238769531e-07
+ },
+ "direto": {
+  "passos_adam": 8000,
+  "passos_lbfgs": 4000,
+  "tempo_s": 55.7,
+  "perda_final": {
+   "passo": 12000,
+   "perda": 0.000614288030192256,
+   "fase": "lbfgs"
+  },
+  "rmse_m": 0.004451137497112441,
+  "erro_rel_L2": 0.0066188832451831445,
+  "erro_max_m": 0.07311152035521296,
+  "erro_abs_p95_m": 0.008293201501055945
+ },
+ "fs": {
+  "fs_inicial": 1.2310003457799368,
+  "fs_min_ref": 0.975711553197187,
+  "fs_min_pinn": 0.9757324138745745,
+  "t_fs_min_ref_dias": 0.86,
+  "t_fs_min_pinn_dias": 0.88,
+  "rmse_fs_min_serie": 0.0017227942911895707
+ },
+ "inverso": {
+  "Ks_verdadeiro": 0.5,
+  "n_obs": 120,
+  "ruido_m": 0.02,
+  "passos_adam": 8000,
+  "passos_lbfgs": 4000,
+  "ajustes": [
+   {
+    "Ks_inicial": 0.15,
+    "Ks_estimado": 0.4897262156009674,
+    "erro_rel_Ks": -0.020547568798065186,
+    "rmse_psi_m": 0.008248071403832397,
+    "tempo_s": 63.0,
+    "trajetoria_Ks": [
+     [
+      500,
+      0.3105
+     ],
+     [
+      2500,
+      0.5888
+     ],
+     [
+      4500,
+      0.5435
+     ],
+     [
+      6500,
+      0.5214
+     ],
+     [
+      8500,
+      0.4896
+     ],
+     [
+      10500,
+      0.4883
+     ]
+    ]
+   },
+   {
+    "Ks_inicial": 1.2,
+    "Ks_estimado": 0.4904860854148865,
+    "erro_rel_Ks": -0.01902782917022705,
+    "rmse_psi_m": 0.010510088135692673,
+    "tempo_s": 80.8,
+    "trajetoria_Ks": [
+     [
+      500,
+      0.9598
+     ],
+     [
+      2500,
+      0.6021
+     ],
+     [
+      4500,
+      0.5429
+     ],
+     [
+      6500,
+      0.5245
+     ],
+     [
+      8500,
+      0.5099
+     ],
+     [
+      10500,
+      0.4905
+     ]
+    ]
+   }
+  ]
+ },
+ "inverso_sem_ruido": {
+  "Ks_inicial": 0.15,
+  "Ks_estimado": 0.5008638501167297,
+  "erro_rel_Ks": 0.0017277002334594727,
+  "tempo_s": 125.3
+ }
+}

@@ -1,0 +1,210 @@
+{
+ "aviso": "DADOS REAIS de fonte oficial (CHIRPS v3, UCSB/CHC; malha do IBGE). O valor diário é o total da pêntada repartido pelo ERA5 (rnl) ou pelo IMERG (sat): extremos de um dia saem atenuados.",
+ "obter": {
+  "fonte": "CHIRPS v3 diário final, 0,05 grau (UCSB/CHC), COG por byte-range",
+  "produto": "rnl",
+  "url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/{produto}/cogs/{ano}/chirps-v3.0.{produto}.{ano}.{mes:02d}.{dia:02d}.cog",
+  "malha": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/33?intrarregiao=municipio&formato=application/vnd.geo%2Bjson&qualidade=intermediaria",
+  "periodo": [
+   "1981-01-01",
+   "2026-10-31"
+  ],
+  "n_dias": 16739,
+  "dias_faltando": [
+   "1990-01-01"
+  ],
+  "grade": {
+   "lat": 56,
+   "lon": 82,
+   "celulas_com_dado": 3819
+  },
+  "arquivos": 46,
+  "bytes_em_disco": 190937958
+ },
+ "agregar": {
+  "municipios": 92,
+  "dias": 16739,
+  "celulas_por_municipio": {
+   "min": 1,
+   "mediana": 13.0,
+   "max": 141
+  },
+  "sem_centro_de_celula_dentro": [],
+  "tabelas": [
+   "chirps3_rnl_rj_media.csv",
+   "chirps3_rnl_rj_max.csv"
+  ]
+ },
+ "conferir": {
+  "periodo": [
+   "2026-01-01",
+   "2026-08-31"
+  ],
+  "controle_dos_postos": {
+   "regra": "total do período abaixo de 0,4 vez a mediana dos postos a até 30 km (ao menos 3 vizinhos)",
+   "postos": 187,
+   "descartados": 45,
+   "fracao_de_dias_sem_chuva_nos_descartados_mediana": 0.8271604938271605,
+   "fracao_de_dias_sem_chuva_nos_mantidos_mediana": 0.5967078189300411,
+   "razao_do_total_chirps_sobre_postos": {
+    "sem_o_controle": 1.4133116630183893,
+    "com_o_controle": 1.1959663650230516
+   }
+  },
+  "municipios_comparados": 56,
+  "municipios_do_cemaden_sem_codigo": [],
+  "diario": {
+   "pares": 13608,
+   "correlacao": 0.581395957750186,
+   "spearman": 0.6221572105929359,
+   "media_posto_mm": 3.521935503625318,
+   "media_chirps_mm": 4.212116402116402,
+   "erro_abs_medio_mm": 3.587009724671762
+  },
+  "pentada": {
+   "pares": 2632,
+   "correlacao": 0.7486079554236169,
+   "spearman": 0.719466481271275,
+   "media_posto_mm": 17.047049772036473,
+   "media_chirps_mm": 19.969532674772037,
+   "erro_abs_medio_mm": 10.994925278622087
+  },
+  "mensal": {
+   "pares": 448,
+   "correlacao": 0.7987755967958508,
+   "spearman": 0.7083684109689933,
+   "media_posto_mm": 106.97879092261905,
+   "media_chirps_mm": 127.94303571428573,
+   "erro_abs_medio_mm": 46.52633556547619
+  },
+  "correlacao_diaria_por_municipio": {
+   "mediana": 0.6412386256555203,
+   "p10": 0.31901197408886495,
+   "p90": 0.7398698398801121
+  },
+  "dias_mais_chuvosos_do_posto_1pct": {
+   "pares": 137,
+   "media_posto_mm": 67.21282238442822,
+   "media_chirps_mm": 29.422408759124085,
+   "razao": 0.4377499369218667
+  },
+  "nota": "O posto mede um ponto e o CHIRPS a média de células de ~30 km2; o acumulado de 24 h do CEMADEN e o dia UTC do CHIRPS não cobrem a mesma janela. A comparação por pêntada evita as duas coisas."
+ },
+ "nova_friburgo": {
+  "cod_ibge": 3303401,
+  "anos_hidrologicos": [
+   1982,
+   2026
+  ],
+  "total_anual_mm": {
+   "media": 2048.344,
+   "min": 1362.6200000000001,
+   "max": 2586.94
+  },
+  "rx1day_media_mm": {
+   "mediana": 65.52,
+   "max": 104.01,
+   "ano_do_max": 2000
+  },
+  "rx5day_media_mm": {
+   "mediana": 153.4499999999999,
+   "max": 267.1699999999999,
+   "ano_do_max": 1991
+  },
+  "dez_maiores_dias": [
+   {
+    "data": "2000-01-02",
+    "media_mm": 104.0,
+    "max_celula_mm": 149.2
+   },
+   {
+    "data": "2004-11-29",
+    "media_mm": 100.0,
+    "max_celula_mm": 136.0
+   },
+   {
+    "data": "1991-01-17",
+    "media_mm": 97.6,
+    "max_celula_mm": 136.4
+   },
+   {
+    "data": "2012-01-02",
+    "media_mm": 93.2,
+    "max_celula_mm": 108.2
+   },
+   {
+    "data": "2011-01-15",
+    "media_mm": 86.2,
+    "max_celula_mm": 103.5
+   },
+   {
+    "data": "1996-11-21",
+    "media_mm": 82.5,
+    "max_celula_mm": 160.8
+   },
+   {
+    "data": "1983-06-02",
+    "media_mm": 78.9,
+    "max_celula_mm": 113.5
+   },
+   {
+    "data": "2016-11-14",
+    "media_mm": 77.8,
+    "max_celula_mm": 111.0
+   },
+   {
+    "data": "1992-01-21",
+    "media_mm": 77.7,
+    "max_celula_mm": 95.3
+   },
+   {
+    "data": "1983-04-07",
+    "media_mm": 76.8,
+    "max_celula_mm": 109.6
+   }
+  ],
+  "janeiro_2011": {
+   "por_dia": [
+    {
+     "data": "2011-01-09",
+     "media_mm": 1.0,
+     "max_celula_mm": 2.1
+    },
+    {
+     "data": "2011-01-10",
+     "media_mm": 1.8,
+     "max_celula_mm": 2.6
+    },
+    {
+     "data": "2011-01-11",
+     "media_mm": 34.7,
+     "max_celula_mm": 45.0
+    },
+    {
+     "data": "2011-01-12",
+     "media_mm": 23.4,
+     "max_celula_mm": 35.6
+    },
+    {
+     "data": "2011-01-13",
+     "media_mm": 16.9,
+     "max_celula_mm": 19.1
+    },
+    {
+     "data": "2011-01-14",
+     "media_mm": 70.8,
+     "max_celula_mm": 82.6
+    },
+    {
+     "data": "2011-01-15",
+     "media_mm": 86.2,
+     "max_celula_mm": 103.5
+    }
+   ],
+   "soma_11_e_12_mm": 58.0,
+   "pentada_de_11_a_15_mm": 231.9,
+   "percentil_da_pentada_na_serie": 0.9999,
+   "percentil_do_dia_12_na_serie": 0.943
+  }
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "inventario": [
+  {
+   "tabela": "ENSO (ONI, RONI)",
+   "origem": "NOAA/CPC",
+   "periodo": "1950 a 2026",
+   "conteudo": "trimestres móveis",
+   "limite": "transcrito; conferido contra ERSSTv5"
+  },
+  {
+   "tabela": "Desastres, Sudeste",
+   "origem": "Atlas Digital (derivado)",
+   "periodo": "1991 a 2025",
+   "conteudo": "16445 registros; 9192 ligados a chuva; 4511 com prejuízo informado",
+   "limite": "sem danos materiais; valor informado em minoria dos registros"
+  },
+  {
+   "tabela": "Chuva diária, RMSP",
+   "origem": "CHIRPS (derivado)",
+   "periodo": "1991-01-30 a 2025-12-31",
+   "conteudo": "12755 dias; média e máximo entre 39 municípios",
+   "limite": "série regional, não por município"
+  },
+  {
+   "tabela": "Rendimento agrícola, Sudeste",
+   "origem": "PAM/IBGE (derivado)",
+   "periodo": "1974 a 2024",
+   "conteudo": "1656 municípios; Cevada, Feijão, Milho, Soja, Trigo",
+   "limite": "sem café, cana e laranja"
+  },
+  {
+   "tabela": "Chuva diária, estações do RJ",
+   "origem": "CEMADEN (derivado)",
+   "periodo": "2026-01-01 a 2026-08-31",
+   "conteudo": "193 estações em 62 municípios",
+   "limite": "um único ano"
+  },
+  {
+   "tabela": "Municípios do Sudeste",
+   "origem": "IBGE (derivado)",
+   "periodo": "",
+   "conteudo": "1668 municípios com coordenadas da sede",
+   "limite": "fonte não oficial"
+  }
+ ],
+ "atlas": "oficial",
+ "linhas": {
+  "municipios_sudeste": 1668,
+  "atlas_sudeste_eventos": 16445,
+  "rmsp_chuva_diaria": 12755,
+  "pam_sudeste": 167324,
+  "cemaden_rj_2026": 46899
+ },
+ "conferencia_enso": {
+  "periodo": [
+   1975,
+   2018
+  ],
+  "n_trimestres": 528,
+  "correlacao": 0.9931793073466894,
+  "dif_media": 0.024521144471987322,
+  "dif_abs_media": 0.08450821601983273,
+  "dif_abs_max": 0.32114143371582027,
+  "fracao_dentro_de_0.2": 0.9242424242424242,
+  "mesma_fase": 0.9545454545454546,
+  "maiores_diferencas": [
+   {
+    "ano": 1998,
+    "trimestre": "JAS",
+    "valor": -0.8,
+    "oni_calc": -1.12,
+    "dif": 0.32
+   },
+   {
+    "ano": 1998,
+    "trimestre": "ASO",
+    "valor": -1.0,
+    "oni_calc": -1.31,
+    "dif": 0.31
+   },
+   {
+    "ano": 1978,
+    "trimestre": "FMA",
+    "valor": 0.2,
+    "oni_calc": -0.09,
+    "dif": 0.29
+   },
+   {
+    "ano": 1976,
+    "trimestre": "FMA",
+    "valor": -0.6,
+    "oni_calc": -0.88,
+    "dif": 0.28
+   },
+   {
+    "ano": 1979,
+    "trimestre": "DJF",
+    "valor": 0.2,
+    "oni_calc": -0.07,
+    "dif": 0.27
+   }
+  ],
+  "nota": "A tabela transcrita é o ONI em ERSSTv6; o cálculo usa ERSSTv5 em grade de 2 graus. Diferenças de até cerca de 0,2 são esperadas; uma célula transcrita errada apareceria como diferença isolada grande."
+ },
+ "conferencia_pam": {
+  "pares_comparados": 82521,
+  "iguais": 1.0,
+  "dif_relativa_p99": 0.0,
+  "anos": [
+   2000,
+   2024
+  ]
+ },
+ "atlas_rj_chuva": [
+  {
+   "uf": "RJ",
+   "tipo": "Alagamentos",
+   "registros": 117,
+   "com_valor": 17,
+   "prejuizo_bi": 0.1
+  },
+  {
+   "uf": "RJ",
+   "tipo": "Chuvas Intensas",
+   "registros": 393,
+   "com_valor": 167,
+   "prejuizo_bi": 2.17
+  },
+  {
+   "uf": "RJ",
+   "tipo": "Enxurradas",
+   "registros": 279,
+   "com_valor": 104,
+   "prejuizo_bi": 3.74
+  },
+  {
+   "uf": "RJ",
+   "tipo": "Inundações",
+   "registros": 240,
+   "com_valor": 97,
+   "prejuizo_bi": 1.39
+  },
+  {
+   "uf": "RJ",
+   "tipo": "Movimento de Massa",
+   "registros": 272,
+   "com_valor": 54,
+   "prejuizo_bi": 0.81
+  }
+ ],
+ "ainda_sem_dado_real": [
+  "chuva por município ou em grade fora da RMSP",
+  "inventário pontual de deslizamentos",
+  "sensores de sucção ou umidade em encosta",
+  "população e PIB municipal (exposição)",
+  "café, cana e laranja"
+ ]
+}

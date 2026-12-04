@@ -1,0 +1,5 @@
+config,otimizador,cenarios,razao_mediana,razao_min,razao_max,tempo_s,cenarios_em_que_e_o_melhor
+adam_lbfgs,Adam + L-BFGS,6,1.0,1.0,1.0,37.9,1
+adam,Adam,6,1.9794,1.183,6.331,25.8,0
+soap,SOAP,6,0.2622,0.1759,2.8869,25.95,2
+soap_lbfgs,SOAP + L-BFGS,6,0.2724,0.1619,2.8398,66.25,3

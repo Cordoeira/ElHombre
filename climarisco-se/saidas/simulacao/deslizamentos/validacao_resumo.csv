@@ -1,0 +1,28 @@
+,,auc,auc,ap,ap,bss,bss
+,,mean,std,mean,std,mean,std
+esquema,modelo,,,,,,
+Aleatória,Físico regional (FS),0.894,0.004,0.142,0.004,,
+Aleatória,Gradient boosting,0.992,0.001,0.75,0.013,0.533,0.011
+Aleatória,Híbrido (GBM + físico),0.991,0.001,0.746,0.009,0.529,0.009
+Aleatória,Limiar I-D,0.722,0.005,0.049,0.001,,
+Aleatória,Regressão logística,0.947,0.001,0.26,0.009,0.145,0.007
+Blocos espaciais,Físico regional (FS),0.892,0.03,0.146,0.063,,
+Blocos espaciais,Gradient boosting,0.957,0.024,0.36,0.129,0.192,0.12
+Blocos espaciais,Híbrido (GBM + físico),0.958,0.023,0.339,0.094,0.176,0.088
+Blocos espaciais,Limiar I-D,0.751,0.075,0.056,0.03,,
+Blocos espaciais,Regressão logística,0.944,0.027,0.267,0.06,-0.348,1.089
+Corte temporal,Físico regional (FS),0.89,,0.147,,,
+Corte temporal,Gradient boosting,0.991,,0.762,,0.542,
+Corte temporal,Híbrido (GBM + físico),0.991,,0.758,,0.539,
+Corte temporal,Limiar I-D,0.713,,0.064,,,
+Corte temporal,Regressão logística,0.945,,0.276,,0.155,
+Dados escassos (8 eventos),Físico regional (FS),0.89,0.0,0.147,0.0,,
+Dados escassos (8 eventos),Gradient boosting,0.975,0.004,0.555,0.018,0.35,0.008
+Dados escassos (8 eventos),Híbrido (GBM + físico),0.977,0.002,0.547,0.017,0.349,0.019
+Dados escassos (8 eventos),Limiar I-D,0.688,0.049,0.052,0.022,,
+Dados escassos (8 eventos),Regressão logística,0.912,0.039,0.197,0.109,-0.765,1.57
+Extrapolação (eventos fortes),Físico regional (FS),0.888,,0.238,,,
+Extrapolação (eventos fortes),Gradient boosting,0.968,,0.691,,0.426,
+Extrapolação (eventos fortes),Híbrido (GBM + físico),0.976,,0.712,,0.471,
+Extrapolação (eventos fortes),Limiar I-D,0.667,,0.07,,,
+Extrapolação (eventos fortes),Regressão logística,0.91,,0.217,,-0.255,

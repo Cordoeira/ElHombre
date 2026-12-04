@@ -1,0 +1,18 @@
+[evento_paraty_2022] baixar ...
+[evento_paraty_2022] baixar: 154.7 s
+[evento_paraty_2022] grade ...
+[evento_paraty_2022] grade: 7.2 s
+[evento_paraty_2022] deteccao ...
+[evento_paraty_2022] deteccao: 0.6 s
+[evento_paraty_2022] chuva ...
+Traceback (most recent call last):
+  File "/home/cordoeira/Documentos/Doutorado/Artigos/Simulação Climática/ElHombre/climarisco-se/scripts/22_eventos_cicatrizes.py", line 315, in <module>
+    axs[0].errorbar(pos + desl, a, yerr=np.abs([a - ic[:, 0], ic[:, 1] - a]), fmt="none", ecolor=estilo.TINTA, elinewidth=1.0, capsize=2)
+    ^^^^^^^^
+  File "/home/cordoeira/Documentos/Doutorado/Artigos/Simulação Climática/ElHombre/climarisco-se/climarisco/etapas.py", line 120, in executar
+    f(self)
+    ~^^^^^^
+  File "/home/cordoeira/Documentos/Doutorado/Artigos/Simulação Climática/ElHombre/climarisco-se/scripts/22_eventos_cicatrizes.py", line 159, in chuva
+    il = np.flatnonzero((d["lat"] > s_ - 0.11) & (d["lat"] < n_ + 0.11))
+                                             ^^^^^^^^
+AttributeError: 'numpy.datetime64' object has no attribute 'date'. Did you mean: 'data'?

@@ -1,0 +1,26 @@
+cenario,descricao,config,sementes,rmse_cm,rmse_cm_min,rmse_cm_max,erro_rel_L2,erro_fs_abs,tempo_s,razao_contra_adam_lbfgs
+nf2011-arenoso,"Franco-arenoso, chuva de Nova Friburgo, jan/2011",adam,3,35.34948,32.27562,36.44546,0.72508,0.0049,68.9,1.18303
+nf2011-arenoso,"Franco-arenoso, chuva de Nova Friburgo, jan/2011",adam_lbfgs,3,29.88035,13.32915,30.27978,0.6129,0.00478,88.0,1.0
+nf2011-arenoso,"Franco-arenoso, chuva de Nova Friburgo, jan/2011",soap,3,14.88766,13.66689,16.6683,0.30537,0.0204,70.1,0.49824
+nf2011-arenoso,"Franco-arenoso, chuva de Nova Friburgo, jan/2011",soap_lbfgs,3,8.16781,6.82966,9.94991,0.16754,0.00034,95.0,0.27335
+nf2011-franco,"Franco, chuva de Nova Friburgo, jan/2011",adam,3,0.31276,0.25353,0.33604,0.00731,0.00025,27.6,2.08898
+nf2011-franco,"Franco, chuva de Nova Friburgo, jan/2011",adam_lbfgs,3,0.14972,0.14215,0.18466,0.0035,5e-05,41.3,1.0
+nf2011-franco,"Franco, chuva de Nova Friburgo, jan/2011",lm,1,0.11272,0.11272,0.11272,0.00264,0.00041,615.8,0.75291
+nf2011-franco,"Franco, chuva de Nova Friburgo, jan/2011",soap,3,0.02633,0.02054,0.04001,0.00062,0.0,27.0,0.17588
+nf2011-franco,"Franco, chuva de Nova Friburgo, jan/2011",soap_lbfgs,3,0.02423,0.02155,0.03135,0.00057,3e-05,189.6,0.16187
+nf2011-siltoso,"Franco-siltoso, chuva de Nova Friburgo, jan/2011",adam,3,46.49325,45.87045,54.56177,0.77077,0.12876,25.9,1.86988
+nf2011-siltoso,"Franco-siltoso, chuva de Nova Friburgo, jan/2011",adam_lbfgs,3,24.86433,24.36475,58.93937,0.41221,0.00039,39.1,1.0
+nf2011-siltoso,"Franco-siltoso, chuva de Nova Friburgo, jan/2011",soap,3,71.7817,70.67563,77.15163,1.19001,0.09506,26.0,2.88693
+nf2011-siltoso,"Franco-siltoso, chuva de Nova Friburgo, jan/2011",soap_lbfgs,3,70.61071,65.11871,73.36106,1.1706,0.08324,37.5,2.83984
+pulso-arenoso,"Franco-arenoso, pulso de 80 mm/dia",adam,3,9.75346,6.8779,15.54148,0.25717,0.0,25.6,1.65132
+pulso-arenoso,"Franco-arenoso, pulso de 80 mm/dia",adam_lbfgs,3,5.90647,4.11041,6.6931,0.15574,5e-05,36.6,1.0
+pulso-arenoso,"Franco-arenoso, pulso de 80 mm/dia",soap,3,2.03683,1.87821,2.47744,0.05371,0.0,25.9,0.34485
+pulso-arenoso,"Franco-arenoso, pulso de 80 mm/dia",soap_lbfgs,3,1.65482,1.61874,1.98979,0.04363,0.0,36.8,0.28017
+pulso-franco,"Franco, pulso de 80 mm/dia",adam,3,0.52825,0.50285,0.53922,0.01542,0.00084,25.6,2.88674
+pulso-franco,"Franco, pulso de 80 mm/dia",adam_lbfgs,3,0.18299,0.16919,0.31683,0.00534,0.0004,36.7,1.0
+pulso-franco,"Franco, pulso de 80 mm/dia",soap,3,0.03286,0.02419,0.04521,0.00096,4e-05,25.8,0.17957
+pulso-franco,"Franco, pulso de 80 mm/dia",soap_lbfgs,3,0.04966,0.04063,0.04999,0.00145,6e-05,37.1,0.27138
+pulso-siltoso,"Franco-siltoso, pulso de 80 mm/dia",adam,3,5.36465,4.34731,5.44481,0.11629,0.00236,25.7,6.33105
+pulso-siltoso,"Franco-siltoso, pulso de 80 mm/dia",adam_lbfgs,3,0.84736,0.62496,0.95211,0.01837,0.00143,36.7,1.0
+pulso-siltoso,"Franco-siltoso, pulso de 80 mm/dia",soap,3,0.14989,0.14742,0.23939,0.00325,4e-05,25.9,0.17689
+pulso-siltoso,"Franco-siltoso, pulso de 80 mm/dia",soap_lbfgs,3,0.19526,0.14519,0.2371,0.00423,5e-05,147.2,0.23044

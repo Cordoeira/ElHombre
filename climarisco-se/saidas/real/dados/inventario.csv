@@ -1,0 +1,7 @@
+tabela,origem,periodo,conteudo,limite
+"ENSO (ONI, RONI)",NOAA/CPC,1950 a 2026,trimestres móveis,transcrito; conferido contra ERSSTv5
+"Desastres, Sudeste",Atlas Digital (derivado),1991 a 2025,16445 registros; 9192 ligados a chuva; 4511 com prejuízo informado,sem danos materiais; valor informado em minoria dos registros
+"Chuva diária, RMSP",CHIRPS (derivado),1991-01-30 a 2025-12-31,12755 dias; média e máximo entre 39 municípios,"série regional, não por município"
+"Rendimento agrícola, Sudeste",PAM/IBGE (derivado),1974 a 2024,"1656 municípios; Cevada, Feijão, Milho, Soja, Trigo","sem café, cana e laranja"
+"Chuva diária, estações do RJ",CEMADEN (derivado),2026-01-01 a 2026-08-31,193 estações em 62 municípios,um único ano
+Municípios do Sudeste,IBGE (derivado),,1668 municípios com coordenadas da sede,fonte não oficial

@@ -1,0 +1,75 @@
+[otimizadores] treino ...
+   == Franco, chuva de Nova Friburgo, jan/2011
+   == Franco-arenoso, chuva de Nova Friburgo, jan/2011
+      Adam + L-BFGS          semente 0: erro final  29.880 cm, menor  29.860 cm,   89.6 s
+      Adam + L-BFGS          semente 1: erro final  13.329 cm, menor  12.425 cm,   75.3 s
+      Adam + L-BFGS          semente 2: erro final  30.280 cm, menor  30.248 cm,   88.0 s
+      Adam                   semente 0: erro final  36.445 cm, menor  35.053 cm,   68.9 s
+      Adam                   semente 1: erro final  35.349 cm, menor  20.920 cm,   68.1 s
+      Adam                   semente 2: erro final  32.276 cm, menor  31.731 cm,   69.0 s
+      SOAP                   semente 0: erro final  13.667 cm, menor  11.128 cm,   70.1 s
+      SOAP                   semente 1: erro final  16.668 cm, menor  10.954 cm,   70.8 s
+      SOAP                   semente 2: erro final  14.888 cm, menor   9.236 cm,   70.0 s
+      SOAP + L-BFGS          semente 0: erro final   6.830 cm, menor   6.879 cm,   71.7 s
+      SOAP + L-BFGS          semente 1: erro final   8.168 cm, menor   8.287 cm,  143.2 s
+      SOAP + L-BFGS          semente 2: erro final   9.950 cm, menor   9.973 cm,   95.0 s
+   == Franco-siltoso, chuva de Nova Friburgo, jan/2011
+      Adam + L-BFGS          semente 0: erro final  24.365 cm, menor  22.113 cm,   94.5 s
+      Adam + L-BFGS          semente 1: erro final  58.939 cm, menor  39.276 cm,   39.1 s
+      Adam + L-BFGS          semente 2: erro final  24.864 cm, menor  21.865 cm,   38.5 s
+      Adam                   semente 0: erro final  45.870 cm, menor  21.428 cm,   26.0 s
+      Adam                   semente 1: erro final  54.562 cm, menor  40.475 cm,   25.9 s
+      Adam                   semente 2: erro final  46.493 cm, menor  18.676 cm,   25.7 s
+      SOAP                   semente 0: erro final  71.782 cm, menor  18.317 cm,   26.2 s
+      SOAP                   semente 1: erro final  70.676 cm, menor  27.331 cm,   26.0 s
+      SOAP                   semente 2: erro final  77.152 cm, menor  22.498 cm,   26.0 s
+      SOAP + L-BFGS          semente 0: erro final  73.361 cm, menor  34.219 cm,   37.5 s
+      SOAP + L-BFGS          semente 1: erro final  65.119 cm, menor  23.778 cm,   38.1 s
+      SOAP + L-BFGS          semente 2: erro final  70.611 cm, menor  31.593 cm,   37.4 s
+   == Franco, pulso de 80 mm/dia
+      Adam + L-BFGS          semente 0: erro final   0.317 cm, menor   0.317 cm,   36.9 s
+      Adam + L-BFGS          semente 1: erro final   0.169 cm, menor   0.174 cm,   36.7 s
+      Adam + L-BFGS          semente 2: erro final   0.183 cm, menor   0.185 cm,   36.7 s
+      Adam                   semente 0: erro final   0.539 cm, menor   0.528 cm,   25.6 s
+      Adam                   semente 1: erro final   0.503 cm, menor   0.414 cm,   25.6 s
+      Adam                   semente 2: erro final   0.528 cm, menor   0.496 cm,   25.7 s
+      SOAP                   semente 0: erro final   0.024 cm, menor   0.023 cm,   25.8 s
+      SOAP                   semente 1: erro final   0.045 cm, menor   0.027 cm,   25.8 s
+      SOAP                   semente 2: erro final   0.033 cm, menor   0.030 cm,   25.9 s
+      SOAP + L-BFGS          semente 0: erro final   0.050 cm, menor   0.028 cm,   38.7 s
+      SOAP + L-BFGS          semente 1: erro final   0.050 cm, menor   0.032 cm,   37.0 s
+      SOAP + L-BFGS          semente 2: erro final   0.041 cm, menor   0.033 cm,   37.1 s
+   == Franco-arenoso, pulso de 80 mm/dia
+      Adam + L-BFGS          semente 0: erro final   6.693 cm, menor   6.681 cm,   36.6 s
+      Adam + L-BFGS          semente 1: erro final   5.906 cm, menor   5.447 cm,   37.0 s
+      Adam + L-BFGS          semente 2: erro final   4.110 cm, menor   4.060 cm,   36.5 s
+      Adam                   semente 0: erro final  15.541 cm, menor  14.673 cm,   25.6 s
+      Adam                   semente 1: erro final   6.878 cm, menor   6.451 cm,   25.7 s
+      Adam                   semente 2: erro final   9.753 cm, menor   7.888 cm,   25.5 s
+      SOAP                   semente 0: erro final   1.878 cm, menor   1.799 cm,   25.9 s
+      SOAP                   semente 1: erro final   2.477 cm, menor   2.472 cm,   25.9 s
+      SOAP                   semente 2: erro final   2.037 cm, menor   1.807 cm,   25.8 s
+      SOAP + L-BFGS          semente 0: erro final   1.619 cm, menor   1.636 cm,   36.8 s
+      SOAP + L-BFGS          semente 1: erro final   1.990 cm, menor   1.969 cm,   36.9 s
+      SOAP + L-BFGS          semente 2: erro final   1.655 cm, menor   1.669 cm,   36.8 s
+   == Franco-siltoso, pulso de 80 mm/dia
+      Adam + L-BFGS          semente 0: erro final   0.625 cm, menor   0.630 cm,   36.8 s
+      Adam + L-BFGS          semente 1: erro final   0.952 cm, menor   0.953 cm,   36.7 s
+      Adam + L-BFGS          semente 2: erro final   0.847 cm, menor   0.836 cm,   36.7 s
+      Adam                   semente 0: erro final   4.347 cm, menor   4.319 cm,   25.7 s
+      Adam                   semente 1: erro final   5.445 cm, menor   5.412 cm,   25.6 s
+      Adam                   semente 2: erro final   5.365 cm, menor   5.158 cm,   25.7 s
+      SOAP                   semente 0: erro final   0.150 cm, menor   0.133 cm,   25.9 s
+      SOAP                   semente 1: erro final   0.239 cm, menor   0.208 cm,   25.9 s
+      SOAP                   semente 2: erro final   0.147 cm, menor   0.141 cm,   25.9 s
+      SOAP + L-BFGS          semente 0: erro final   0.195 cm, menor   0.157 cm,  147.2 s
+      SOAP + L-BFGS          semente 1: erro final   0.237 cm, menor   0.237 cm,  145.6 s
+      SOAP + L-BFGS          semente 2: erro final   0.145 cm, menor   0.144 cm,  163.8 s
+[otimizadores] treino: 2900.5 s
+[otimizadores] tabela ...
+[otimizadores] tabela: 0.0 s
+[otimizadores] figuras ...
+[otimizadores] figuras: 3.3 s
+[otimizadores] resumo ...
+[otimizadores] resumo: 0.0 s
+[otimizadores] concluído em 2903.9 s nesta chamada; soma das etapas em cache: 2903.8 s

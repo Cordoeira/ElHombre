@@ -1,0 +1,1731 @@
+{
+ "chuva": {
+  "janela": [
+   "2011-01-06",
+   "2011-01-15"
+  ],
+  "produtos": {
+   "br_dwgd": {
+    "rotulo": "BR-DWGD (pluviômetros)",
+    "celulas_no_municipio": 19,
+    "passo_graus": 0.1,
+    "total_10_dias_mm": {
+     "min": 147.38607788085938,
+     "max": 349.0943908691406
+    },
+    "maior_chuva_de_3_dias_mm": {
+     "min": 107.11996459960938,
+     "max": 279.2947082519531
+    },
+    "dia_mais_chuvoso_da_celula_mais_chuvosa": "2011-01-12"
+   },
+   "merge": {
+    "rotulo": "MERGE",
+    "celulas_no_municipio": 19,
+    "passo_graus": 0.1,
+    "total_10_dias_mm": {
+     "min": 113.75,
+     "max": 228.375
+    },
+    "maior_chuva_de_3_dias_mm": {
+     "min": 77.4375,
+     "max": 167.0
+    },
+    "dia_mais_chuvoso_da_celula_mais_chuvosa": "2011-01-12"
+   },
+   "rnl": {
+    "rotulo": "CHIRPS v3 rnl",
+    "celulas_no_municipio": 51,
+    "passo_graus": 0.05,
+    "total_10_dias_mm": {
+     "min": 185.29922485351562,
+     "max": 302.1676025390625
+    },
+    "maior_chuva_de_3_dias_mm": {
+     "min": 145.1376190185547,
+     "max": 199.43365478515625
+    },
+    "dia_mais_chuvoso_da_celula_mais_chuvosa": "2011-01-14"
+   },
+   "sat": {
+    "rotulo": "CHIRPS v3 sat",
+    "celulas_no_municipio": 51,
+    "passo_graus": 0.05,
+    "total_10_dias_mm": {
+     "min": 185.2992401123047,
+     "max": 302.1675720214844
+    },
+    "maior_chuva_de_3_dias_mm": {
+     "min": 116.61848449707031,
+     "max": 233.49505615234375
+    },
+    "dia_mais_chuvoso_da_celula_mais_chuvosa": "2011-01-12"
+   }
+  }
+ },
+ "parametros": {
+  "amostras": 32,
+  "origem": "posteriori da calibração com prioris de valores publicados (script 19, rede neural + NUTS)",
+  "prioris": {
+   "log_Ks": [
+    -1.3093333199837622,
+    1.72
+   ],
+   "log_menos_psi0": [
+    -0.2231435513142097,
+    0.6
+   ],
+   "log_F0": [
+    0.334,
+    0.264
+   ],
+   "caixa_Ks_m_dia": [
+    0.0037,
+    19.8989
+   ],
+   "caixa_psi0_m": [
+    -3.585,
+    -0.179
+   ]
+  },
+  "fixos": {
+   "H_m": 1.25,
+   "phi_graus": 37.0,
+   "gama_kN_m3": 19.6
+  },
+  "mediana": {
+   "Ks": 0.3521685302257538,
+   "psi0": -0.6198158264160156,
+   "c": 0.9931681752204895,
+   "s": 0.13948942720890045
+  },
+  "pico_do_evento_na_calibracao": "2011-01-13",
+  "chuva_do_pluviometro_mm": [
+   0.0,
+   2.1,
+   0.0,
+   0.0,
+   4.6,
+   13.7,
+   183.5,
+   11.7,
+   11.3,
+   55.1
+  ]
+ },
+ "solucoes": {
+  "solucoes_da_equacao": 4512,
+  "tempo_s": 225.6,
+  "S_kPa": {
+   "br_dwgd": {
+    "min": -5.231927553832212,
+    "mediana": -1.6041895567232876,
+    "max": -0.01070592237509264
+   },
+   "merge": {
+    "min": -6.871746462970129,
+    "mediana": -2.8901294980497134,
+    "max": -0.08998096333515974
+   },
+   "rnl": {
+    "min": -6.991794815764681,
+    "mediana": -1.8063611388959964,
+    "max": -0.010705895164454504
+   },
+   "sat": {
+    "min": -4.518501391320141,
+    "mediana": -2.074091549732538,
+    "max": -0.012285045567625422
+   },
+   "uniforme": {
+    "min": -3.3492219343315828,
+    "mediana": -1.3311591849263413,
+    "max": -0.010706917471376042
+   }
+  }
+ },
+ "mapa": {
+  "br_dwgd": {
+   "prob_media": 0.02977287583053112,
+   "fracao_com_fs_mediano_menor_que_1": 0.021967466513184427,
+   "fs_mediano_p10_p50_p90": [
+    1.2900010347366333,
+    2.0647149085998535,
+    5.201656341552734
+   ]
+  },
+  "merge": {
+   "prob_media": 0.021148748695850372,
+   "fracao_com_fs_mediano_menor_que_1": 0.013154108168405693,
+   "fs_mediano_p10_p50_p90": [
+    1.381527066230774,
+    2.1971561908721924,
+    5.51344633102417
+   ]
+  },
+  "rnl": {
+   "prob_media": 0.026208067312836647,
+   "fracao_com_fs_mediano_menor_que_1": 0.02015416880415711,
+   "fs_mediano_p10_p50_p90": [
+    1.3044992685317993,
+    2.091226816177368,
+    5.273077011108398
+   ]
+  },
+  "sat": {
+   "prob_media": 0.025511393323540688,
+   "fracao_com_fs_mediano_menor_que_1": 0.01835338323431098,
+   "fs_mediano_p10_p50_p90": [
+    1.322770357131958,
+    2.1102547645568848,
+    5.314253807067871
+   ]
+  },
+  "uniforme": {
+   "prob_media": 0.03336942568421364,
+   "fracao_com_fs_mediano_menor_que_1": 0.025763457046307427,
+   "fs_mediano_p10_p50_p90": [
+    1.2594422101974487,
+    2.0302982330322266,
+    5.138086318969727
+   ]
+  }
+ },
+ "validacao": {
+  "declividade_minima_30": {
+   "celulas": 171732,
+   "area_km2": 154.6,
+   "positivas": 2347,
+   "fracao_positiva": 0.01367,
+   "blocos": 19,
+   "reamostras_validas": 200,
+   "preditores": {
+    "declividade": {
+     "rotulo": "Declividade",
+     "auc": 0.4936,
+     "ic90": [
+      0.4726,
+      0.5833
+     ],
+     "ganho_sobre_declividade": {
+      "media": 0.0,
+      "ic90": [
+       0.0,
+       0.0
+      ],
+      "fracao_das_reamostras_com_ganho": 0.0
+     }
+    },
+    "r3_br_dwgd": {
+     "rotulo": "Chuva de 3 dias, BR-DWGD (pluviômetros)",
+     "auc": 0.854,
+     "ic90": [
+      0.6884,
+      0.8924
+     ],
+     "ganho_sobre_declividade": {
+      "media": 0.3117,
+      "ic90": [
+       0.1277,
+       0.4049
+      ],
+      "fracao_das_reamostras_com_ganho": 0.995
+     }
+    },
+    "r3_merge": {
+     "rotulo": "Chuva de 3 dias, MERGE",
+     "auc": 0.4398,
+     "ic90": [
+      0.2849,
+      0.7068
+     ],
+     "ganho_sobre_declividade": {
+      "media": -0.0192,
+      "ic90": [
+       -0.22,
+       0.1907
+      ],
+      "fracao_das_reamostras_com_ganho": 0.445
+     }
+    },
+    "r3_rnl": {
+     "rotulo": "Chuva de 3 dias, CHIRPS v3 rnl",
+     "auc": 0.4679,
+     "ic90": [
+      0.3385,
+      0.6717
+     ],
+     "ganho_sobre_declividade": {
+      "media": -0.0117,
+      "ic90": [
+       -0.1692,
+       0.1346
+      ],
+      "fracao_das_reamostras_com_ganho": 0.455
+     }
+    },
+    "r3_sat": {
+     "rotulo": "Chuva de 3 dias, CHIRPS v3 sat",
+     "auc": 0.7369,
+     "ic90": [
+      0.62,
+      0.8326
+     ],
+     "ganho_sobre_declividade": {
+      "media": 0.2175,
+      "ic90": [
+       0.0666,
+       0.3492
+      ],
+      "fracao_das_reamostras_com_ganho": 0.98
+     }
+    },
+    "suc_br_dwgd": {
+     "rotulo": "Infiltração (tensão de sucção), BR-DWGD (pluviômetros)",
+     "auc": 0.8306,
+     "ic90": [
+      0.6583,
+      0.8841
+     ],
+     "ganho_sobre_declividade": {
+      "media": 0.2902,
+      "ic90": [
+       0.0914,
+       0.3924
+      ],
+      "fracao_das_reamostras_com_ganho": 0.995
+     }
+    },
+    "suc_merge": {
+     "rotulo": "Infiltração (tensão de sucção), MERGE",
+     "auc": 0.4575,
+     "ic90": [
+      0.2949,
+      0.7098
+     ],
+     "ganho_sobre_declividade": {
+      "media": -0.0041,
+      "ic90": [
+       -0.1952,
+       0.2063
+      ],
+      "fracao_das_reamostras_com_ganho": 0.465
+     }
+    },
+    "suc_rnl": {
+     "rotulo": "Infiltração (tensão de sucção), CHIRPS v3 rnl",
+     "auc": 0.4209,
+     "ic90": [
+      0.3275,
+      0.6266
+     ],
+     "ganho_sobre_declividade": {
+      "media": -0.0455,
+      "ic90": [
+       -0.177,
+       0.0895
+      ],
+      "fracao_das_reamostras_com_ganho": 0.305
+     }
+    },
+    "suc_sat": {
+     "rotulo": "Infiltração (tensão de sucção), CHIRPS v3 sat",
+     "auc": 0.6841,
+     "ic90": [
+      0.5732,
+      0.7904
+     ],
+     "ganho_sobre_declividade": {
+      "media": 0.1708,
+      "ic90": [
+       0.045,
+       0.3089
+      ],
+      "fracao_das_reamostras_com_ganho": 0.985
+     }
+    },
+    "prob_uniforme": {
+     "rotulo": "Modelo, chuva uniforme (pluviômetro)",
+     "auc": 0.4936,
+     "ic90": [
+      0.4726,
+      0.5833
+     ],
+     "ganho_sobre_declividade": {
+      "media": 0.0,
+      "ic90": [
+       -0.0,
+       0.0
+      ],
+      "fracao_das_reamostras_com_ganho": 0.92
+     }
+    },
+    "prob_br_dwgd": {
+     "rotulo": "Modelo, BR-DWGD (pluviômetros)",
+     "auc": 0.5483,
+     "ic90": [
+      0.5259,
+      0.6169
+     ],
+     "ganho_sobre_declividade": {
+      "media": 0.0517,
+      "ic90": [
+       0.0237,
+       0.0832
+      ],
+      "fracao_das_reamostras_com_ganho": 1.0
+     }
+    },
+    "prob_merge": {
+     "rotulo": "Modelo, MERGE",
+     "auc": 0.4916,
+     "ic90": [
+      0.4658,
+      0.5977
+     ],
+     "ganho_sobre_declividade": {
+      "media": 0.0035,
+      "ic90": [
+       -0.0227,
+       0.0315
+      ],
+      "fracao_das_reamostras_com_ganho": 0.55
+     }
+    },
+    "prob_rnl": {
+     "rotulo": "Modelo, CHIRPS v3 rnl",
+     "auc": 0.4934,
+     "ic90": [
+      0.4715,
+      0.5909
+     ],
+     "ganho_sobre_declividade": {
+      "media": 0.0019,
+      "ic90": [
+       -0.0095,
+       0.0128
+      ],
+      "fracao_das_reamostras_com_ganho": 0.585
+     }
+    },
+    "prob_sat": {
+     "rotulo": "Modelo, CHIRPS v3 sat",
+     "auc": 0.5164,
+     "ic90": [
+      0.4952,
+      0.5979
+     ],
+     "ganho_sobre_declividade": {
+      "media": 0.0226,
+      "ic90": [
+       0.0089,
+       0.037
+      ],
+      "fracao_das_reamostras_com_ganho": 1.0
+     }
+    }
+   }
+  },
+  "declividade_minima_15": {
+   "celulas": 663735,
+   "area_km2": 597.4,
+   "positivas": 6034,
+   "fracao_positiva": 0.00909,
+   "blocos": 19,
+   "reamostras_validas": 200,
+   "preditores": {
+    "declividade": {
+     "rotulo": "Declividade",
+     "auc": 0.5773,
+     "ic90": [
+      0.5451,
+      0.6247
+     ],
+     "ganho_sobre_declividade": {
+      "media": 0.0,
+      "ic90": [
+       0.0,
+       0.0
+      ],
+      "fracao_das_reamostras_com_ganho": 0.0
+     }
+    },
+    "r3_br_dwgd": {
+     "rotulo": "Chuva de 3 dias, BR-DWGD (pluviômetros)",
+     "auc": 0.8233,
+     "ic90": [
+      0.6685,
+      0.8667
+     ],
+     "ganho_sobre_declividade": {
+      "media": 0.1994,
+      "ic90": [
+       0.0513,
+       0.3121
+      ],
+      "fracao_das_reamostras_com_ganho": 0.975
+     }
+    },
+    "r3_merge": {
+     "rotulo": "Chuva de 3 dias, MERGE",
+     "auc": 0.4364,
+     "ic90": [
+      0.2945,
+      0.6697
+     ],
+     "ganho_sobre_declividade": {
+      "media": -0.1138,
+      "ic90": [
+       -0.2911,
+       0.1051
+      ],
+      "fracao_das_reamostras_com_ganho": 0.155
+     }
+    },
+    "r3_rnl": {
+     "rotulo": "Chuva de 3 dias, CHIRPS v3 rnl",
+     "auc": 0.5082,
+     "ic90": [
+      0.3781,
+      0.6914
+     ],
+     "ganho_sobre_declividade": {
+      "media": -0.051,
+      "ic90": [
+       -0.2043,
+       0.1101
+      ],
+      "fracao_das_reamostras_com_ganho": 0.32
+     }
+    },
+    "r3_sat": {
+     "rotulo": "Chuva de 3 dias, CHIRPS v3 sat",
+     "auc": 0.7241,
+     "ic90": [
+      0.6047,
+      0.8202
+     ],
+     "ganho_sobre_declividade": {
+      "media": 0.1294,
+      "ic90": [
+       0.003,
+       0.2767
+      ],
+      "fracao_das_reamostras_com_ganho": 0.95
+     }
+    },
+    "suc_br_dwgd": {
+     "rotulo": "Infiltração (tensão de sucção), BR-DWGD (pluviômetros)",
+     "auc": 0.793,
+     "ic90": [
+      0.6219,
+      0.848
+     ],
+     "ganho_sobre_declividade": {
+      "media": 0.1713,
+      "ic90": [
+       0.0124,
+       0.3012
+      ],
+      "fracao_das_reamostras_com_ganho": 0.97
+     }
+    },
+    "suc_merge": {
+     "rotulo": "Infiltração (tensão de sucção), MERGE",
+     "auc": 0.4476,
+     "ic90": [
+      0.3008,
+      0.6932
+     ],
+     "ganho_sobre_declividade": {
+      "media": -0.105,
+      "ic90": [
+       -0.2875,
+       0.1079
+      ],
+      "fracao_das_reamostras_com_ganho": 0.175
+     }
+    },
+    "suc_rnl": {
+     "rotulo": "Infiltração (tensão de sucção), CHIRPS v3 rnl",
+     "auc": 0.4416,
+     "ic90": [
+      0.3559,
+      0.6708
+     ],
+     "ganho_sobre_declividade": {
+      "media": -0.1046,
+      "ic90": [
+       -0.2312,
+       0.042
+      ],
+      "fracao_das_reamostras_com_ganho": 0.14
+     }
+    },
+    "suc_sat": {
+     "rotulo": "Infiltração (tensão de sucção), CHIRPS v3 sat",
+     "auc": 0.6723,
+     "ic90": [
+      0.5733,
+      0.7556
+     ],
+     "ganho_sobre_declividade": {
+      "media": 0.0819,
+      "ic90": [
+       -0.0128,
+       0.1829
+      ],
+      "fracao_das_reamostras_com_ganho": 0.93
+     }
+    },
+    "prob_uniforme": {
+     "rotulo": "Modelo, chuva uniforme (pluviômetro)",
+     "auc": 0.5773,
+     "ic90": [
+      0.5451,
+      0.6247
+     ],
+     "ganho_sobre_declividade": {
+      "media": 0.0,
+      "ic90": [
+       0.0,
+       0.0
+      ],
+      "fracao_das_reamostras_com_ganho": 0.975
+     }
+    },
+    "prob_br_dwgd": {
+     "rotulo": "Modelo, BR-DWGD (pluviômetros)",
+     "auc": 0.5955,
+     "ic90": [
+      0.5656,
+      0.6402
+     ],
+     "ganho_sobre_declividade": {
+      "media": 0.0165,
+      "ic90": [
+       0.0082,
+       0.0261
+      ],
+      "fracao_das_reamostras_com_ganho": 1.0
+     }
+    },
+    "prob_merge": {
+     "rotulo": "Modelo, MERGE",
+     "auc": 0.5756,
+     "ic90": [
+      0.545,
+      0.6304
+     ],
+     "ganho_sobre_declividade": {
+      "media": 0.0002,
+      "ic90": [
+       -0.0085,
+       0.0108
+      ],
+      "fracao_das_reamostras_com_ganho": 0.47
+     }
+    },
+    "prob_rnl": {
+     "rotulo": "Modelo, CHIRPS v3 rnl",
+     "auc": 0.5759,
+     "ic90": [
+      0.5434,
+      0.6264
+     ],
+     "ganho_sobre_declividade": {
+      "media": -0.0008,
+      "ic90": [
+       -0.0031,
+       0.0024
+      ],
+      "fracao_das_reamostras_com_ganho": 0.27
+     }
+    },
+    "prob_sat": {
+     "rotulo": "Modelo, CHIRPS v3 sat",
+     "auc": 0.5867,
+     "ic90": [
+      0.5562,
+      0.6352
+     ],
+     "ganho_sobre_declividade": {
+      "media": 0.009,
+      "ic90": [
+       0.0039,
+       0.0144
+      ],
+      "fracao_das_reamostras_com_ganho": 1.0
+     }
+    }
+   }
+  },
+  "nota": "Positivas: perda de vegetação confirmada do script 20, que tem até um terço de falsos em encosta. A AUC mede ordenação dentro do município em um único evento."
+ },
+ "espessura": {
+  "regra": "h = 2,0 - 1,5 clip((tan beta - tan 15)/(tan 45 - tan 15), 0, 1) m",
+  "profundidades_resolvidas_m": [
+   0.5,
+   0.75,
+   1.0,
+   1.25,
+   1.5,
+   1.75,
+   2.0
+  ],
+  "perfil_m": 2.25,
+  "espessura_no_municipio_m": {
+   "p10": 1.1825438676226725,
+   "mediana": 1.7186426365448082,
+   "p90": 2.0
+  },
+  "solucoes_da_equacao": 4512,
+  "tempo_s": 240.5,
+  "declividade_minima_30": {
+   "celulas": 171732,
+   "positivas": 2347,
+   "preditores": {
+    "declividade": {
+     "rotulo": "Declividade",
+     "auc": 0.4936,
+     "ic90": [
+      0.4726,
+      0.5833
+     ]
+    },
+    "r3_br_dwgd": {
+     "rotulo": "Chuva de 3 dias, BR-DWGD (pluviômetros)",
+     "auc": 0.854,
+     "ic90": [
+      0.6884,
+      0.8924
+     ]
+    },
+    "r3_merge": {
+     "rotulo": "Chuva de 3 dias, MERGE",
+     "auc": 0.4398,
+     "ic90": [
+      0.2849,
+      0.7068
+     ]
+    },
+    "r3_rnl": {
+     "rotulo": "Chuva de 3 dias, CHIRPS v3 rnl",
+     "auc": 0.4679,
+     "ic90": [
+      0.3385,
+      0.6717
+     ]
+    },
+    "r3_sat": {
+     "rotulo": "Chuva de 3 dias, CHIRPS v3 sat",
+     "auc": 0.7369,
+     "ic90": [
+      0.62,
+      0.8326
+     ]
+    },
+    "con_br_dwgd": {
+     "rotulo": "Modelo, espessura constante, BR-DWGD (pluviômetros)",
+     "auc": 0.5494,
+     "ic90": [
+      0.5269,
+      0.6174
+     ]
+    },
+    "con_merge": {
+     "rotulo": "Modelo, espessura constante, MERGE",
+     "auc": 0.4913,
+     "ic90": [
+      0.466,
+      0.5977
+     ]
+    },
+    "con_rnl": {
+     "rotulo": "Modelo, espessura constante, CHIRPS v3 rnl",
+     "auc": 0.4922,
+     "ic90": [
+      0.4705,
+      0.5909
+     ]
+    },
+    "con_sat": {
+     "rotulo": "Modelo, espessura constante, CHIRPS v3 sat",
+     "auc": 0.517,
+     "ic90": [
+      0.4957,
+      0.5978
+     ]
+    },
+    "con_uniforme": {
+     "rotulo": "Modelo, espessura constante, chuva uniforme",
+     "auc": 0.4936,
+     "ic90": [
+      0.4726,
+      0.5833
+     ]
+    },
+    "var_br_dwgd": {
+     "rotulo": "Modelo, espessura variável, BR-DWGD (pluviômetros)",
+     "auc": 0.5624,
+     "ic90": [
+      0.5363,
+      0.6335
+     ],
+     "ganho_sobre_espessura_constante": {
+      "media": 0.0131,
+      "ic90": [
+       0.0055,
+       0.0222
+      ],
+      "fracao_das_reamostras_com_ganho": 1.0
+     },
+     "ganho_sobre_a_chuva_de_3_dias": {
+      "media": -0.2459,
+      "ic90": [
+       -0.335,
+       -0.0808
+      ],
+      "fracao_das_reamostras_com_ganho": 0.01
+     }
+    },
+    "var_merge": {
+     "rotulo": "Modelo, espessura variável, MERGE",
+     "auc": 0.4931,
+     "ic90": [
+      0.4613,
+      0.6082
+     ],
+     "ganho_sobre_espessura_constante": {
+      "media": 0.0045,
+      "ic90": [
+       -0.0076,
+       0.0192
+      ],
+      "fracao_das_reamostras_com_ganho": 0.665
+     },
+     "ganho_sobre_a_chuva_de_3_dias": {
+      "media": 0.0267,
+      "ic90": [
+       -0.1575,
+       0.1972
+      ],
+      "fracao_das_reamostras_com_ganho": 0.62
+     }
+    },
+    "var_rnl": {
+     "rotulo": "Modelo, espessura variável, CHIRPS v3 rnl",
+     "auc": 0.4894,
+     "ic90": [
+      0.4668,
+      0.5906
+     ],
+     "ganho_sobre_espessura_constante": {
+      "media": -0.0022,
+      "ic90": [
+       -0.0057,
+       0.0017
+      ],
+      "fracao_das_reamostras_com_ganho": 0.185
+     },
+     "ganho_sobre_a_chuva_de_3_dias": {
+      "media": 0.0104,
+      "ic90": [
+       -0.1224,
+       0.151
+      ],
+      "fracao_das_reamostras_com_ganho": 0.54
+     }
+    },
+    "var_sat": {
+     "rotulo": "Modelo, espessura variável, CHIRPS v3 sat",
+     "auc": 0.5263,
+     "ic90": [
+      0.5055,
+      0.6101
+     ],
+     "ganho_sobre_espessura_constante": {
+      "media": 0.0098,
+      "ic90": [
+       0.004,
+       0.016
+      ],
+      "fracao_das_reamostras_com_ganho": 1.0
+     },
+     "ganho_sobre_a_chuva_de_3_dias": {
+      "media": -0.1846,
+      "ic90": [
+       -0.2918,
+       -0.0428
+      ],
+      "fracao_das_reamostras_com_ganho": 0.025
+     }
+    },
+    "var_uniforme": {
+     "rotulo": "Modelo, espessura variável, chuva uniforme",
+     "auc": 0.4937,
+     "ic90": [
+      0.4727,
+      0.5832
+     ],
+     "ganho_sobre_espessura_constante": {
+      "media": 0.0001,
+      "ic90": [
+       -0.0001,
+       0.0002
+      ],
+      "fracao_das_reamostras_com_ganho": 0.88
+     }
+    }
+   }
+  },
+  "declividade_minima_15": {
+   "celulas": 663735,
+   "positivas": 6034,
+   "preditores": {
+    "declividade": {
+     "rotulo": "Declividade",
+     "auc": 0.5773,
+     "ic90": [
+      0.5451,
+      0.6247
+     ]
+    },
+    "r3_br_dwgd": {
+     "rotulo": "Chuva de 3 dias, BR-DWGD (pluviômetros)",
+     "auc": 0.8233,
+     "ic90": [
+      0.6685,
+      0.8667
+     ]
+    },
+    "r3_merge": {
+     "rotulo": "Chuva de 3 dias, MERGE",
+     "auc": 0.4364,
+     "ic90": [
+      0.2945,
+      0.6697
+     ]
+    },
+    "r3_rnl": {
+     "rotulo": "Chuva de 3 dias, CHIRPS v3 rnl",
+     "auc": 0.5082,
+     "ic90": [
+      0.3781,
+      0.6914
+     ]
+    },
+    "r3_sat": {
+     "rotulo": "Chuva de 3 dias, CHIRPS v3 sat",
+     "auc": 0.7241,
+     "ic90": [
+      0.6047,
+      0.8202
+     ]
+    },
+    "con_br_dwgd": {
+     "rotulo": "Modelo, espessura constante, BR-DWGD (pluviômetros)",
+     "auc": 0.5955,
+     "ic90": [
+      0.5659,
+      0.6405
+     ]
+    },
+    "con_merge": {
+     "rotulo": "Modelo, espessura constante, MERGE",
+     "auc": 0.5754,
+     "ic90": [
+      0.5447,
+      0.63
+     ]
+    },
+    "con_rnl": {
+     "rotulo": "Modelo, espessura constante, CHIRPS v3 rnl",
+     "auc": 0.5759,
+     "ic90": [
+      0.5432,
+      0.6267
+     ]
+    },
+    "con_sat": {
+     "rotulo": "Modelo, espessura constante, CHIRPS v3 sat",
+     "auc": 0.5869,
+     "ic90": [
+      0.5565,
+      0.6352
+     ]
+    },
+    "con_uniforme": {
+     "rotulo": "Modelo, espessura constante, chuva uniforme",
+     "auc": 0.5773,
+     "ic90": [
+      0.5451,
+      0.6247
+     ]
+    },
+    "var_br_dwgd": {
+     "rotulo": "Modelo, espessura variável, BR-DWGD (pluviômetros)",
+     "auc": 0.5939,
+     "ic90": [
+      0.5645,
+      0.6399
+     ],
+     "ganho_sobre_espessura_constante": {
+      "media": -0.0014,
+      "ic90": [
+       -0.0027,
+       -0.0003
+      ],
+      "fracao_das_reamostras_com_ganho": 0.005
+     },
+     "ganho_sobre_a_chuva_de_3_dias": {
+      "media": -0.1842,
+      "ic90": [
+       -0.2909,
+       -0.0358
+      ],
+      "fracao_das_reamostras_com_ganho": 0.03
+     }
+    },
+    "var_merge": {
+     "rotulo": "Modelo, espessura variável, MERGE",
+     "auc": 0.5768,
+     "ic90": [
+      0.5466,
+      0.6323
+     ],
+     "ganho_sobre_espessura_constante": {
+      "media": 0.0014,
+      "ic90": [
+       0.0002,
+       0.0028
+      ],
+      "fracao_das_reamostras_com_ganho": 0.97
+     },
+     "ganho_sobre_a_chuva_de_3_dias": {
+      "media": 0.1153,
+      "ic90": [
+       -0.0969,
+       0.2868
+      ],
+      "fracao_das_reamostras_com_ganho": 0.855
+     }
+    },
+    "var_rnl": {
+     "rotulo": "Modelo, espessura variável, CHIRPS v3 rnl",
+     "auc": 0.5818,
+     "ic90": [
+      0.5496,
+      0.6334
+     ],
+     "ganho_sobre_espessura_constante": {
+      "media": 0.0056,
+      "ic90": [
+       0.0015,
+       0.0103
+      ],
+      "fracao_das_reamostras_com_ganho": 0.995
+     },
+     "ganho_sobre_a_chuva_de_3_dias": {
+      "media": 0.0559,
+      "ic90": [
+       -0.0994,
+       0.2027
+      ],
+      "fracao_das_reamostras_com_ganho": 0.71
+     }
+    },
+    "var_sat": {
+     "rotulo": "Modelo, espessura variável, CHIRPS v3 sat",
+     "auc": 0.5852,
+     "ic90": [
+      0.5546,
+      0.6343
+     ],
+     "ganho_sobre_espessura_constante": {
+      "media": -0.0014,
+      "ic90": [
+       -0.0028,
+       -0.0002
+      ],
+      "fracao_das_reamostras_com_ganho": 0.045
+     },
+     "ganho_sobre_a_chuva_de_3_dias": {
+      "media": -0.1215,
+      "ic90": [
+       -0.2621,
+       0.0024
+      ],
+      "fracao_das_reamostras_com_ganho": 0.06
+     }
+    },
+    "var_uniforme": {
+     "rotulo": "Modelo, espessura variável, chuva uniforme",
+     "auc": 0.5773,
+     "ic90": [
+      0.5451,
+      0.6247
+     ],
+     "ganho_sobre_espessura_constante": {
+      "media": 0.0,
+      "ic90": [
+       -0.0,
+       0.0
+      ],
+      "fracao_das_reamostras_com_ganho": 0.87
+     }
+    }
+   }
+  },
+  "nota": "A calibração dos parâmetros foi feita com espessura constante de 1,25 m num perfil de 1,5 m; aqui só a aplicação espacial muda."
+ },
+ "controles": {
+  "declividade_minima_30": {
+   "celulas": 171732,
+   "positivas": 2347,
+   "faixas_de_latitude": 4,
+   "preditores": {
+    "latitude": {
+     "rotulo": "Latitude (para o norte)",
+     "auc": 0.8693,
+     "ic90": [
+      0.7497,
+      0.9044
+     ]
+    },
+    "r3_br_dwgd": {
+     "rotulo": "Chuva de 3 dias, BR-DWGD (pluviômetros)",
+     "auc": 0.854,
+     "ic90": [
+      0.6514,
+      0.8981
+     ],
+     "auc_dentro_de_faixas_de_latitude": {
+      "auc": 0.6343,
+      "ic90": [
+       0.5001,
+       0.7283
+      ]
+     }
+    },
+    "r3_merge": {
+     "rotulo": "Chuva de 3 dias, MERGE",
+     "auc": 0.4398,
+     "ic90": [
+      0.2844,
+      0.6676
+     ],
+     "auc_dentro_de_faixas_de_latitude": {
+      "auc": 0.3993,
+      "ic90": [
+       0.3042,
+       0.5807
+      ]
+     }
+    },
+    "r3_rnl": {
+     "rotulo": "Chuva de 3 dias, CHIRPS v3 rnl",
+     "auc": 0.4679,
+     "ic90": [
+      0.3599,
+      0.6641
+     ],
+     "auc_dentro_de_faixas_de_latitude": {
+      "auc": 0.5013,
+      "ic90": [
+       0.4638,
+       0.6053
+      ]
+     }
+    },
+    "r3_sat": {
+     "rotulo": "Chuva de 3 dias, CHIRPS v3 sat",
+     "auc": 0.7369,
+     "ic90": [
+      0.6173,
+      0.8432
+     ],
+     "auc_dentro_de_faixas_de_latitude": {
+      "auc": 0.5833,
+      "ic90": [
+       0.5135,
+       0.7079
+      ]
+     }
+    },
+    "r10_br_dwgd": {
+     "rotulo": "Total de 10 dias, BR-DWGD (pluviômetros)",
+     "auc": 0.8595,
+     "ic90": [
+      0.6765,
+      0.9026
+     ],
+     "auc_dentro_de_faixas_de_latitude": {
+      "auc": 0.6527,
+      "ic90": [
+       0.5055,
+       0.7578
+      ]
+     }
+    },
+    "r10_merge": {
+     "rotulo": "Total de 10 dias, MERGE",
+     "auc": 0.7024,
+     "ic90": [
+      0.5091,
+      0.8553
+     ],
+     "auc_dentro_de_faixas_de_latitude": {
+      "auc": 0.5997,
+      "ic90": [
+       0.4128,
+       0.7004
+      ]
+     }
+    },
+    "r10_rnl": {
+     "rotulo": "Total de 10 dias, CHIRPS v3 rnl",
+     "auc": 0.6435,
+     "ic90": [
+      0.524,
+      0.7957
+     ],
+     "auc_dentro_de_faixas_de_latitude": {
+      "auc": 0.5829,
+      "ic90": [
+       0.5003,
+       0.7041
+      ]
+     }
+    },
+    "r10_sat": {
+     "rotulo": "Total de 10 dias, CHIRPS v3 sat",
+     "auc": 0.6435,
+     "ic90": [
+      0.524,
+      0.7957
+     ],
+     "auc_dentro_de_faixas_de_latitude": {
+      "auc": 0.5829,
+      "ic90": [
+       0.5003,
+       0.7041
+      ]
+     }
+    }
+   },
+   "diferencas_pareadas": {
+    "r3_sat - r3_rnl": {
+     "media": 0.2221,
+     "ic90": [
+      0.0595,
+      0.3515
+     ],
+     "fracao_positiva": 0.995
+    },
+    "r3_sat - r10_sat": {
+     "media": 0.0759,
+     "ic90": [
+      0.0072,
+      0.1481
+     ],
+     "fracao_positiva": 0.965
+    },
+    "r3_rnl - r10_rnl": {
+     "media": -0.1463,
+     "ic90": [
+      -0.2617,
+      -0.0111
+     ],
+     "fracao_positiva": 0.035
+    },
+    "r3_br_dwgd - r10_br_dwgd": {
+     "media": -0.0059,
+     "ic90": [
+      -0.0249,
+      0.0012
+     ],
+     "fracao_positiva": 0.34
+    },
+    "r3_br_dwgd - latitude": {
+     "media": -0.0294,
+     "ic90": [
+      -0.1042,
+      0.0196
+     ],
+     "fracao_positiva": 0.2
+    },
+    "r3_br_dwgd - r3_sat": {
+     "media": 0.0774,
+     "ic90": [
+      -0.0181,
+      0.214
+     ],
+     "fracao_positiva": 0.89
+    }
+   },
+   "diferencas_pareadas_dentro_de_faixas": {
+    "r3_sat - r3_rnl": {
+     "media": 0.0735,
+     "ic90": [
+      -0.0018,
+      0.1791
+     ],
+     "fracao_positiva": 0.945
+    },
+    "r3_sat - r10_sat": {
+     "media": 0.0045,
+     "ic90": [
+      -0.1007,
+      0.1171
+     ],
+     "fracao_positiva": 0.51
+    },
+    "r3_rnl - r10_rnl": {
+     "media": -0.069,
+     "ic90": [
+      -0.1606,
+      0.0374
+     ],
+     "fracao_positiva": 0.165
+    },
+    "r3_br_dwgd - r10_br_dwgd": {
+     "media": -0.0137,
+     "ic90": [
+      -0.0572,
+      0.0068
+     ],
+     "fracao_positiva": 0.35
+    },
+    "r3_br_dwgd - r3_sat": {
+     "media": 0.0144,
+     "ic90": [
+      -0.1248,
+      0.1506
+     ],
+     "fracao_positiva": 0.565
+    }
+   },
+   "placebo": {
+    "celulas": 183305,
+    "evento": {
+     "positivas": 2342,
+     "preditores": {
+      "latitude": {
+       "rotulo": "Latitude (para o norte)",
+       "auc": 0.8395,
+       "ic90": [
+        0.6798,
+        0.8866
+       ]
+      },
+      "r3_br_dwgd": {
+       "rotulo": "Chuva de 3 dias, BR-DWGD (pluviômetros)",
+       "auc": 0.8257,
+       "ic90": [
+        0.618,
+        0.8683
+       ]
+      },
+      "r3_merge": {
+       "rotulo": "Chuva de 3 dias, MERGE",
+       "auc": 0.409,
+       "ic90": [
+        0.2586,
+        0.6707
+       ]
+      },
+      "r3_rnl": {
+       "rotulo": "Chuva de 3 dias, CHIRPS v3 rnl",
+       "auc": 0.4386,
+       "ic90": [
+        0.3366,
+        0.6056
+       ]
+      },
+      "r3_sat": {
+       "rotulo": "Chuva de 3 dias, CHIRPS v3 sat",
+       "auc": 0.6959,
+       "ic90": [
+        0.5223,
+        0.8125
+       ]
+      }
+     }
+    },
+    "controle": {
+     "positivas": 173,
+     "preditores": {
+      "latitude": {
+       "rotulo": "Latitude (para o norte)",
+       "auc": 0.6914,
+       "ic90": [
+        0.5802,
+        0.7566
+       ]
+      },
+      "r3_br_dwgd": {
+       "rotulo": "Chuva de 3 dias, BR-DWGD (pluviômetros)",
+       "auc": 0.6372,
+       "ic90": [
+        0.511,
+        0.7067
+       ]
+      },
+      "r3_merge": {
+       "rotulo": "Chuva de 3 dias, MERGE",
+       "auc": 0.4895,
+       "ic90": [
+        0.3873,
+        0.5955
+       ]
+      },
+      "r3_rnl": {
+       "rotulo": "Chuva de 3 dias, CHIRPS v3 rnl",
+       "auc": 0.527,
+       "ic90": [
+        0.4784,
+        0.6364
+       ]
+      },
+      "r3_sat": {
+       "rotulo": "Chuva de 3 dias, CHIRPS v3 sat",
+       "auc": 0.6157,
+       "ic90": [
+        0.5239,
+        0.7092
+       ]
+      }
+     }
+    }
+   }
+  },
+  "declividade_minima_15": {
+   "celulas": 663735,
+   "positivas": 6034,
+   "faixas_de_latitude": 4,
+   "preditores": {
+    "latitude": {
+     "rotulo": "Latitude (para o norte)",
+     "auc": 0.8396,
+     "ic90": [
+      0.7228,
+      0.8906
+     ]
+    },
+    "r3_br_dwgd": {
+     "rotulo": "Chuva de 3 dias, BR-DWGD (pluviômetros)",
+     "auc": 0.8233,
+     "ic90": [
+      0.6787,
+      0.8661
+     ],
+     "auc_dentro_de_faixas_de_latitude": {
+      "auc": 0.6041,
+      "ic90": [
+       0.4735,
+       0.6997
+      ]
+     }
+    },
+    "r3_merge": {
+     "rotulo": "Chuva de 3 dias, MERGE",
+     "auc": 0.4364,
+     "ic90": [
+      0.3073,
+      0.6528
+     ],
+     "auc_dentro_de_faixas_de_latitude": {
+      "auc": 0.369,
+      "ic90": [
+       0.2936,
+       0.5114
+      ]
+     }
+    },
+    "r3_rnl": {
+     "rotulo": "Chuva de 3 dias, CHIRPS v3 rnl",
+     "auc": 0.5082,
+     "ic90": [
+      0.3938,
+      0.6588
+     ],
+     "auc_dentro_de_faixas_de_latitude": {
+      "auc": 0.5266,
+      "ic90": [
+       0.474,
+       0.6037
+      ]
+     }
+    },
+    "r3_sat": {
+     "rotulo": "Chuva de 3 dias, CHIRPS v3 sat",
+     "auc": 0.7241,
+     "ic90": [
+      0.6142,
+      0.8164
+     ],
+     "auc_dentro_de_faixas_de_latitude": {
+      "auc": 0.5653,
+      "ic90": [
+       0.5047,
+       0.6497
+      ]
+     }
+    },
+    "r10_br_dwgd": {
+     "rotulo": "Total de 10 dias, BR-DWGD (pluviômetros)",
+     "auc": 0.8242,
+     "ic90": [
+      0.6857,
+      0.869
+     ],
+     "auc_dentro_de_faixas_de_latitude": {
+      "auc": 0.6057,
+      "ic90": [
+       0.4798,
+       0.6991
+      ]
+     }
+    },
+    "r10_merge": {
+     "rotulo": "Total de 10 dias, MERGE",
+     "auc": 0.6538,
+     "ic90": [
+      0.4622,
+      0.8197
+     ],
+     "auc_dentro_de_faixas_de_latitude": {
+      "auc": 0.5441,
+      "ic90": [
+       0.4222,
+       0.6695
+      ]
+     }
+    },
+    "r10_rnl": {
+     "rotulo": "Total de 10 dias, CHIRPS v3 rnl",
+     "auc": 0.6444,
+     "ic90": [
+      0.5217,
+      0.7827
+     ],
+     "auc_dentro_de_faixas_de_latitude": {
+      "auc": 0.5867,
+      "ic90": [
+       0.5088,
+       0.6748
+      ]
+     }
+    },
+    "r10_sat": {
+     "rotulo": "Total de 10 dias, CHIRPS v3 sat",
+     "auc": 0.6444,
+     "ic90": [
+      0.5217,
+      0.7827
+     ],
+     "auc_dentro_de_faixas_de_latitude": {
+      "auc": 0.5867,
+      "ic90": [
+       0.5088,
+       0.6748
+      ]
+     }
+    }
+   },
+   "diferencas_pareadas": {
+    "r3_sat - r3_rnl": {
+     "media": 0.1917,
+     "ic90": [
+      0.0732,
+      0.307
+     ],
+     "fracao_positiva": 1.0
+    },
+    "r3_sat - r10_sat": {
+     "media": 0.0711,
+     "ic90": [
+      0.0089,
+      0.1372
+     ],
+     "fracao_positiva": 0.96
+    },
+    "r3_rnl - r10_rnl": {
+     "media": -0.1206,
+     "ic90": [
+      -0.2188,
+      -0.012
+     ],
+     "fracao_positiva": 0.03
+    },
+    "r3_br_dwgd - r10_br_dwgd": {
+     "media": -0.0016,
+     "ic90": [
+      -0.0072,
+      0.0018
+     ],
+     "fracao_positiva": 0.315
+    },
+    "r3_br_dwgd - latitude": {
+     "media": -0.0257,
+     "ic90": [
+      -0.0891,
+      0.0175
+     ],
+     "fracao_positiva": 0.17
+    },
+    "r3_br_dwgd - r3_sat": {
+     "media": 0.079,
+     "ic90": [
+      -0.0198,
+      0.1946
+     ],
+     "fracao_positiva": 0.895
+    }
+   },
+   "diferencas_pareadas_dentro_de_faixas": {
+    "r3_sat - r3_rnl": {
+     "media": 0.037,
+     "ic90": [
+      -0.0163,
+      0.1002
+     ],
+     "fracao_positiva": 0.875
+    },
+    "r3_sat - r10_sat": {
+     "media": -0.0175,
+     "ic90": [
+      -0.1177,
+      0.0653
+     ],
+     "fracao_positiva": 0.41
+    },
+    "r3_rnl - r10_rnl": {
+     "media": -0.0545,
+     "ic90": [
+      -0.1522,
+      0.0427
+     ],
+     "fracao_positiva": 0.215
+    },
+    "r3_br_dwgd - r10_br_dwgd": {
+     "media": -0.0023,
+     "ic90": [
+      -0.0167,
+      0.009
+     ],
+     "fracao_positiva": 0.345
+    },
+    "r3_br_dwgd - r3_sat": {
+     "media": 0.0136,
+     "ic90": [
+      -0.1169,
+      0.1538
+     ],
+     "fracao_positiva": 0.56
+    }
+   },
+   "placebo": {
+    "celulas": 734157,
+    "evento": {
+     "positivas": 6021,
+     "preditores": {
+      "latitude": {
+       "rotulo": "Latitude (para o norte)",
+       "auc": 0.804,
+       "ic90": [
+        0.6721,
+        0.8629
+       ]
+      },
+      "r3_br_dwgd": {
+       "rotulo": "Chuva de 3 dias, BR-DWGD (pluviômetros)",
+       "auc": 0.7885,
+       "ic90": [
+        0.6239,
+        0.8451
+       ]
+      },
+      "r3_merge": {
+       "rotulo": "Chuva de 3 dias, MERGE",
+       "auc": 0.4099,
+       "ic90": [
+        0.286,
+        0.6228
+       ]
+      },
+      "r3_rnl": {
+       "rotulo": "Chuva de 3 dias, CHIRPS v3 rnl",
+       "auc": 0.4895,
+       "ic90": [
+        0.3751,
+        0.6255
+       ]
+      },
+      "r3_sat": {
+       "rotulo": "Chuva de 3 dias, CHIRPS v3 sat",
+       "auc": 0.6915,
+       "ic90": [
+        0.562,
+        0.7948
+       ]
+      }
+     }
+    },
+    "controle": {
+     "positivas": 2088,
+     "preditores": {
+      "latitude": {
+       "rotulo": "Latitude (para o norte)",
+       "auc": 0.7093,
+       "ic90": [
+        0.6257,
+        0.7742
+       ]
+      },
+      "r3_br_dwgd": {
+       "rotulo": "Chuva de 3 dias, BR-DWGD (pluviômetros)",
+       "auc": 0.6922,
+       "ic90": [
+        0.6264,
+        0.7312
+       ]
+      },
+      "r3_merge": {
+       "rotulo": "Chuva de 3 dias, MERGE",
+       "auc": 0.444,
+       "ic90": [
+        0.3692,
+        0.5593
+       ]
+      },
+      "r3_rnl": {
+       "rotulo": "Chuva de 3 dias, CHIRPS v3 rnl",
+       "auc": 0.4946,
+       "ic90": [
+        0.4306,
+        0.6057
+       ]
+      },
+      "r3_sat": {
+       "rotulo": "Chuva de 3 dias, CHIRPS v3 sat",
+       "auc": 0.6239,
+       "ic90": [
+        0.5196,
+        0.7074
+       ]
+      }
+     }
+    }
+   }
+  },
+  "correlacao_da_chuva_de_3_dias_com_a_latitude": {
+   "br_dwgd": 0.822,
+   "merge": 0.263,
+   "rnl": 0.263,
+   "sat": 0.661
+  },
+  "nota": "Placebo: perda de vegetação entre 2008 e 2010, antes do evento. AUC acima de 0,5 nesse alvo mede gradiente de fundo."
+ }
+}

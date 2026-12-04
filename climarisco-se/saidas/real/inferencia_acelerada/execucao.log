@@ -1,0 +1,161 @@
+[inferencia_acelerada] dados: em cache, pulando
+[inferencia_acelerada] puro ...
+   [puro, cadeia 1] passo 100/600  aceitação 0.31  215 s
+   [puro, cadeia 1] passo 200/600  aceitação 0.32  427 s
+   [puro, cadeia 1] passo 300/600  aceitação 0.31  593 s
+   [puro, cadeia 1] passo 400/600  aceitação 0.30  815 s
+   [puro, cadeia 1] passo 500/600  aceitação 0.31  1051 s
+   [puro, cadeia 1] passo 600/600  aceitação 0.32  1321 s
+   [puro, cadeia 2] passo 100/600  aceitação 0.31  185 s
+   [puro, cadeia 2] passo 200/600  aceitação 0.32  444 s
+   [puro, cadeia 2] passo 300/600  aceitação 0.30  669 s
+   [puro, cadeia 2] passo 400/600  aceitação 0.28  858 s
+   [puro, cadeia 2] passo 500/600  aceitação 0.26  1021 s
+   [puro, cadeia 2] passo 600/600  aceitação 0.25  1173 s
+[inferencia_acelerada] puro: 2494.0 s
+[inferencia_acelerada] projeto ...
+[inferencia_acelerada] projeto: 770.8 s
+[inferencia_acelerada] rede ...
+[inferencia_acelerada] rede: 7.4 s
+[inferencia_acelerada] pinn ...
+   [pinn] evento 1/12 (1991-01-18): perda final 1.64e-03, 109 s
+   [pinn] evento 2/12 (1998-02-17): perda final 9.58e-04, 217 s
+   [pinn] evento 3/12 (2000-01-03): perda final 1.64e-03, 326 s
+   [pinn] evento 4/12 (2002-12-17): perda final 3.76e-03, 425 s
+   [pinn] evento 5/12 (2005-01-19): perda final 3.16e-03, 474 s
+   [pinn] evento 6/12 (2005-02-05): perda final 1.84e-03, 513 s
+   [pinn] evento 7/12 (2007-01-05): perda final 3.32e-03, 563 s
+   [pinn] evento 8/12 (2009-01-23): perda final 4.89e-03, 598 s
+   [pinn] evento 9/12 (2011-01-13): perda final 1.98e-03, 632 s
+   [pinn] evento 10/12 (2016-11-15): perda final 2.26e-03, 666 s
+   [pinn] evento 11/12 (2020-12-09): perda final 4.08e-03, 700 s
+   [pinn] evento 12/12 (2022-02-13): perda final 2.42e-03, 734 s
+[inferencia_acelerada] pinn: 1080.7 s
+[inferencia_acelerada] comparacao ...
+[inferencia_acelerada] comparacao: 0.2 s
+[inferencia_acelerada] figuras ...
+Traceback (most recent call last):
+  File "/home/cordoeira/Documentos/Doutorado/Artigos/Simulação Climática/ElHombre/climarisco-se/scripts/19_inferencia_acelerada.py", line 332, in <module>
+    b.executar()
+    ~~~~~~~~~~^^
+  File "/home/cordoeira/Documentos/Doutorado/Artigos/Simulação Climática/ElHombre/climarisco-se/climarisco/etapas.py", line 120, in executar
+    f(self)
+    ~^^^^^^
+  File "/home/cordoeira/Documentos/Doutorado/Artigos/Simulação Climática/ElHombre/climarisco-se/scripts/19_inferencia_acelerada.py", line 290, in figuras
+    fig.savefig(b.saida / "posteriori_por_motor.png"); plt.close(fig)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cordoeira/Documentos/Doutorado/Artigos/Simulação Climática/ElHombre/climarisco-se/.venv/lib/python3.14/site-packages/matplotlib/figure.py", line 3515, in savefig
+    self.canvas.print_figure(fname, **kwargs)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/cordoeira/Documentos/Doutorado/Artigos/Simulação Climática/ElHombre/climarisco-se/.venv/lib/python3.14/site-packages/matplotlib/backend_bases.py", line 2257, in print_figure
+    self.figure.draw(renderer)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/home/cordoeira/Documentos/Doutorado/Artigos/Simulação Climática/ElHombre/climarisco-se/.venv/lib/python3.14/site-packages/matplotlib/artist.py", line 94, in draw_wrapper
+    result = draw(artist, renderer, *args, **kwargs)
+  File "/home/cordoeira/Documentos/Doutorado/Artigos/Simulação Climática/ElHombre/climarisco-se/.venv/lib/python3.14/site-packages/matplotlib/artist.py", line 71, in draw_wrapper
+    return draw(artist, renderer)
+  File "/home/cordoeira/Documentos/Doutorado/Artigos/Simulação Climática/ElHombre/climarisco-se/.venv/lib/python3.14/site-packages/matplotlib/figure.py", line 3276, in draw
+    self.get_layout_engine().execute(self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/home/cordoeira/Documentos/Doutorado/Artigos/Simulação Climática/ElHombre/climarisco-se/.venv/lib/python3.14/site-packages/matplotlib/layout_engine.py", line 278, in execute
+    return do_constrained_layout(fig, w_pad=w_pad, h_pad=h_pad,
+                                 wspace=self._params['wspace'],
+                                 hspace=self._params['hspace'],
+                                 rect=self._params['rect'],
+                                 compress=self._compress)
+  File "/home/cordoeira/Documentos/Doutorado/Artigos/Simulação Climática/ElHombre/climarisco-se/.venv/lib/python3.14/site-packages/matplotlib/_constrained_layout.py", line 116, in do_constrained_layout
+    make_layout_margins(layoutgrids, fig, renderer, h_pad=h_pad,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        w_pad=w_pad, hspace=hspace, wspace=wspace)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cordoeira/Documentos/Doutorado/Artigos/Simulação Climática/ElHombre/climarisco-se/.venv/lib/python3.14/site-packages/matplotlib/_constrained_layout.py", line 389, in make_layout_margins
+    pos, bbox = get_pos_and_bbox(ax, renderer)
+                ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/cordoeira/Documentos/Doutorado/Artigos/Simulação Climática/ElHombre/climarisco-se/.venv/lib/python3.14/site-packages/matplotlib/_constrained_layout.py", line 637, in get_pos_and_bbox
+    tightbbox = martist._get_tightbbox_for_layout_only(ax, renderer)
+  File "/home/cordoeira/Documentos/Doutorado/Artigos/Simulação Climática/ElHombre/climarisco-se/.venv/lib/python3.14/site-packages/matplotlib/artist.py", line 1485, in _get_tightbbox_for_layout_only
+    return obj.get_tightbbox(*args, **{**kwargs, "for_layout_only": True})
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cordoeira/Documentos/Doutorado/Artigos/Simulação Climática/ElHombre/climarisco-se/.venv/lib/python3.14/site-packages/matplotlib/axes/_base.py", line 4763, in get_tightbbox
+    ba = martist._get_tightbbox_for_layout_only(axis, renderer)
+  File "/home/cordoeira/Documentos/Doutorado/Artigos/Simulação Climática/ElHombre/climarisco-se/.venv/lib/python3.14/site-packages/matplotlib/artist.py", line 1485, in _get_tightbbox_for_layout_only
+    return obj.get_tightbbox(*args, **{**kwargs, "for_layout_only": True})
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cordoeira/Documentos/Doutorado/Artigos/Simulação Climática/ElHombre/climarisco-se/.venv/lib/python3.14/site-packages/matplotlib/axis.py", line 1443, in get_tightbbox
+    bb = self.label.get_window_extent(renderer)
+  File "/home/cordoeira/Documentos/Doutorado/Artigos/Simulação Climática/ElHombre/climarisco-se/.venv/lib/python3.14/site-packages/matplotlib/text.py", line 1076, in get_window_extent
+    bbox, _, _ = self._get_layout(self._renderer)
+                 ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/cordoeira/Documentos/Doutorado/Artigos/Simulação Climática/ElHombre/climarisco-se/.venv/lib/python3.14/site-packages/matplotlib/text.py", line 479, in _get_layout
+    w, h, d = _get_text_metrics_with_cache(
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        renderer, clean_line, self._fontproperties,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        ismath=ismath, dpi=self.get_figure(root=True).dpi)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cordoeira/Documentos/Doutorado/Artigos/Simulação Climática/ElHombre/climarisco-se/.venv/lib/python3.14/site-packages/matplotlib/text.py", line 59, in _get_text_metrics_with_cache
+    return get_text_metrics(text, fontprop.copy(), ismath, dpi)
+  File "/home/cordoeira/Documentos/Doutorado/Artigos/Simulação Climática/ElHombre/climarisco-se/.venv/lib/python3.14/site-packages/matplotlib/text.py", line 125, in _text_metrics
+    return local_renderer.get_text_width_height_descent(text, fontprop, ismath)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cordoeira/Documentos/Doutorado/Artigos/Simulação Climática/ElHombre/climarisco-se/.venv/lib/python3.14/site-packages/matplotlib/backends/backend_agg.py", line 256, in get_text_width_height_descent
+    return super().get_text_width_height_descent(s, prop, ismath)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/cordoeira/Documentos/Doutorado/Artigos/Simulação Climática/ElHombre/climarisco-se/.venv/lib/python3.14/site-packages/matplotlib/backend_bases.py", line 589, in get_text_width_height_descent
+    return self.get_texmanager().get_text_width_height_descent(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        s, fontsize, renderer=self)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cordoeira/Documentos/Doutorado/Artigos/Simulação Climática/ElHombre/climarisco-se/.venv/lib/python3.14/site-packages/matplotlib/texmanager.py", line 369, in get_text_width_height_descent
+    dvipath = cls.make_dvi(tex, fontsize)
+  File "/home/cordoeira/Documentos/Doutorado/Artigos/Simulação Climática/ElHombre/climarisco-se/.venv/lib/python3.14/site-packages/matplotlib/texmanager.py", line 301, in make_dvi
+    cls._run_checked_subprocess(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        ["latex", "-interaction=nonstopmode", "-halt-on-error",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+         "-no-shell-escape", "file.tex"], tex, cwd=tmpdir)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cordoeira/Documentos/Doutorado/Artigos/Simulação Climática/ElHombre/climarisco-se/.venv/lib/python3.14/site-packages/matplotlib/texmanager.py", line 262, in _run_checked_subprocess
+    raise RuntimeError(
+    ...<9 lines>...
+        ) from None
+RuntimeError: latex was not able to process the following string:
+b'Densidade a posteriori\\\\n(60 eventos)'
+Here is the full command invocation and its output:
+latex -interaction=nonstopmode -halt-on-error -no-shell-escape file.tex
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=latex)
+entering extended mode
+(./file.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(/usr/share/texmf-dist/tex/latex/base/fix-cm.sty
+(/usr/share/texmf-dist/tex/latex/base/ts1enc.def))
+(/usr/share/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(/usr/share/texmf-dist/tex/latex/base/size10.clo))
+(/usr/share/texmf-dist/tex/latex/type1cm/type1cm.sty)
+(/usr/share/texmf-dist/tex/latex/base/inputenc.sty)
+(/usr/share/texmf-dist/tex/latex/geometry/geometry.sty
+(/usr/share/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texmf-dist/tex/generic/iftex/ifvtex.sty
+(/usr/share/texmf-dist/tex/generic/iftex/iftex.sty)))
+(/usr/share/texmf-dist/tex/latex/base/fontenc.sty)
+(/usr/share/texmf-dist/tex/latex/base/textcomp.sty)
+(/usr/share/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texmf-dist/tex/latex/underscore/underscore.sty)
+==> First Aid for underscore.sty applied!
+(/usr/share/texmf-dist/tex/latex/firstaid/underscore-ltx.sty)
+(/usr/share/texmf-dist/tex/latex/l3backend/l3backend-dvips.def)
+No file file.aux.
+*geometry* driver: auto-detecting
+*geometry* detected driver: dvips
+! Undefined control sequence.
+l.29 {\rmfamily Densidade a posteriori\n
+                                        (60 eventos)}%
+No pages of output.
+Transcript written on file.log.

@@ -1,0 +1,348 @@
+{
+ "aviso": "DADOS REAIS. Exposição: fonte oficial (IBGE/SIDRA). Prejuízos: Atlas de Desastres por derivado de terceiro; não está confirmado se os valores são correntes ou já corrigidos, e as duas leituras são apresentadas. Prejuízo informado não é prejuízo ocorrido: só um terço dos registros traz valor.",
+ "obter": {
+  "fonte": "IBGE/SIDRA",
+  "consultas": {
+   "populacao_censos": "https://apisidra.ibge.gov.br/values/t/200/n6/in%20n3%2033/v/93/p/1991,2000,2010/c2/0/c1/0/c58/0?formato=json",
+   "populacao_censo_2022": "https://apisidra.ibge.gov.br/values/t/4709/n6/in%20n3%2033/v/93/p/2022?formato=json",
+   "populacao_estimada": "https://apisidra.ibge.gov.br/values/t/6579/n6/in%20n3%2033/v/9324/p/all?formato=json",
+   "pib": "https://apisidra.ibge.gov.br/values/t/5938/n6/in%20n3%2033/v/37/p/all?formato=json",
+   "ipca": "https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/all?formato=json"
+  },
+  "arquivos": {
+   "populacao_censos": "populacao_censos_rj.json",
+   "populacao_censo_2022": "populacao_censo_2022_rj.json",
+   "populacao_estimada": "populacao_estimada_rj.json",
+   "pib": "pib_rj.json",
+   "ipca": "ipca_brasil.json"
+  }
+ },
+ "padronizar": {
+  "ano_base_dos_valores": 2025,
+  "ipca_anos": [
+   1995,
+   2025
+  ],
+  "municipios": 92,
+  "anos": [
+   1991,
+   2026
+  ],
+  "pib_anos": [
+   2002,
+   2023
+  ],
+  "sem_populacao_em_1991": [
+   "Aperibé",
+   "Areal",
+   "Armação dos Búzios",
+   "Belford Roxo",
+   "Carapebus",
+   "Cardoso Moreira",
+   "Comendador Levy Gasparian",
+   "Guapimirim",
+   "Iguaba Grande",
+   "Japeri",
+   "Macuco",
+   "Mesquita",
+   "Pinheiral",
+   "Porto Real",
+   "Quatis",
+   "Queimados",
+   "Rio das Ostras",
+   "Seropédica",
+   "São Francisco de Itabapoana",
+   "São José de Ubá",
+   "Tanguá",
+   "Varre-Sai"
+  ],
+  "estado": {
+   "populacao_2022": 16055174,
+   "pib_2023_bi_base": 1285.5060602744297
+  },
+  "nova_friburgo": {
+   "cod_ibge": 3303401,
+   "populacao": {
+    "1991": 167081,
+    "2000": 173418,
+    "2010": 182082,
+    "2022": 189939
+   },
+   "pib_2023_bi_base": 8.075098164064514,
+   "pib_per_capita_2023_base": 41090.464909752256,
+   "posicao_no_estado_em_populacao_2022": 16
+  }
+ },
+ "moeda": {
+  "o_que_a_fonte_documenta": "A planilha oficial do Atlas tem os valores originais, informados pelo município a preços do ano do registro, e os corrigidos pelo IGP-DI de dezembro do ano do registro a dezembro de 2025; o CSV traz só os corrigidos. Aqui `como_informado` é o valor original e `deflacionado` é o original levado a reais de 2025 pelo IPCA médio anual.",
+  "perda_total_no_estado_bi": {
+   "original": 13.215754351869998,
+   "deflacionada_ipca": 24.05280161591874,
+   "corrigida_atlas_igpdi": 26.16054027598389
+  },
+  "fator_de_2011": {
+   "atlas_igpdi": 2.507,
+   "ipca": 2.198
+  },
+  "fator_de_1995": {
+   "atlas_igpdi": null,
+   "ipca": 6.397713738236611
+  },
+  "mediana_por_periodo": [
+   {
+    "periodo": "1995-2002",
+    "registros": 13,
+    "mediana_como_informado": 1045000.0,
+    "mediana_deflacionado": 4024521.62,
+    "fator_medio": 4.19
+   },
+   {
+    "periodo": "2003-2012",
+    "registros": 172,
+    "mediana_como_informado": 1272913.0,
+    "mediana_deflacionado": 3465709.65,
+    "fator_medio": 2.74
+   },
+   {
+    "periodo": "2013-2019",
+    "registros": 92,
+    "mediana_como_informado": 302500.0,
+    "mediana_deflacionado": 464718.92,
+    "fator_medio": 1.63
+   },
+   {
+    "periodo": "2020-2025",
+    "registros": 162,
+    "mediana_como_informado": 443885.78,
+    "mediana_deflacionado": 523385.86,
+    "fator_medio": 1.17
+   }
+  ],
+  "crescimento_anual_da_perda_por_registro": {
+   "como_informado": -4.7,
+   "deflacionado": -9.9
+  },
+  "inflacao_media_anual_ipca_pct": 6.2,
+  "registros_antes_de_1995": {
+   "n": 5,
+   "com_valor": 0,
+   "nota": "A fonte zera os valores anteriores a 1995 (antes do real)."
+  },
+  "como_ler": "O IGP-DI subiu mais do que o IPCA no período, de modo que a correção do Atlas infla os registros antigos mais do que a deflação pelo IPCA. Para dividir pelo PIB do mesmo ano usam-se os valores originais."
+ },
+ "perdas": {
+  "periodo": [
+   1991,
+   2025
+  ],
+  "registros": 1301,
+  "mortes": 1701,
+  "estado_bi": {
+   "como_informado": 4.197954777750001,
+   "deflacionado": 7.560020124267819
+  },
+  "registros_sem_fator_antes_de_1995": 5,
+  "danos_materiais": {
+   "fonte": "arquivo oficial do Atlas (colunas DM)",
+   "registros_com_dano_informado": 515,
+   "registros_com_dano_ou_prejuizo": 548,
+   "estado_bi": {
+    "como_informado": 9.01779957412,
+    "deflacionado": 16.492781491650923
+   },
+   "perda_total_estado_bi": {
+    "como_informado": 13.215754351869998,
+    "deflacionado": 24.05280161591874
+   },
+   "casas_destruidas": 17585,
+   "casas_danificadas": 217265,
+   "maiores_perda_total_por_habitante": [
+    {
+     "municipio": "Rio Claro",
+     "total_deflacionado_por_habitante": 46742.7
+    },
+    {
+     "municipio": "Nova Friburgo",
+     "total_deflacionado_por_habitante": 29017.57
+    },
+    {
+     "municipio": "São Sebastião do Alto",
+     "total_deflacionado_por_habitante": 23254.53
+    },
+    {
+     "municipio": "Laje do Muriaé",
+     "total_deflacionado_por_habitante": 18365.33
+    },
+    {
+     "municipio": "Aperibé",
+     "total_deflacionado_por_habitante": 17008.05
+    },
+    {
+     "municipio": "Teresópolis",
+     "total_deflacionado_por_habitante": 16893.81
+    },
+    {
+     "municipio": "São José do Vale do Rio Preto",
+     "total_deflacionado_por_habitante": 16824.49
+    },
+    {
+     "municipio": "Areal",
+     "total_deflacionado_por_habitante": 15976.62
+    }
+   ],
+   "nova_friburgo": {
+    "casas_destruidas": 2609,
+    "casas_danificadas": 2811,
+    "danos_milhoes": {
+     "como_informado": 2105.92183326,
+     "deflacionado": 4664.917858109782
+    },
+    "perda_total_milhoes": {
+     "como_informado": 2487.9145552200002,
+     "deflacionado": 5511.568877601004
+    },
+    "perda_total_pct_pib_pior_ano": 78.95126893822383,
+    "posicao_entre_92": {
+     "casas_destruidas": 2,
+     "perda_total_deflacionado": 1,
+     "perda_total_por_habitante": 2
+    }
+   }
+  },
+  "maiores_por_habitante_deflacionado": [
+   {
+    "municipio": "Rio Claro",
+    "deflacionado_por_habitante": 34425.49
+   },
+   {
+    "municipio": "Laje do Muriaé",
+    "deflacionado_por_habitante": 13587.07
+   },
+   {
+    "municipio": "Comendador Levy Gasparian",
+    "deflacionado_por_habitante": 13053.48
+   },
+   {
+    "municipio": "São José do Vale do Rio Preto",
+    "deflacionado_por_habitante": 9655.66
+   },
+   {
+    "municipio": "Macuco",
+    "deflacionado_por_habitante": 7741.01
+   },
+   {
+    "municipio": "Petrópolis",
+    "deflacionado_por_habitante": 5641.69
+   },
+   {
+    "municipio": "Bom Jesus do Itabapoana",
+    "deflacionado_por_habitante": 5118.6
+   },
+   {
+    "municipio": "Paraíba do Sul",
+    "deflacionado_por_habitante": 4707.73
+   }
+  ],
+  "maiores_pct_pib_no_pior_ano": [
+   {
+    "municipio": "Rio Claro",
+    "pct_pib_pior_ano": 121.13,
+    "ano": 2010
+   },
+   {
+    "municipio": "Laje do Muriaé",
+    "pct_pib_pior_ano": 46.89,
+    "ano": 2005
+   },
+   {
+    "municipio": "São José do Vale do Rio Preto",
+    "pct_pib_pior_ano": 17.2,
+    "ano": 2011
+   },
+   {
+    "municipio": "Comendador Levy Gasparian",
+    "pct_pib_pior_ano": 14.36,
+    "ano": 2004
+   },
+   {
+    "municipio": "Macuco",
+    "pct_pib_pior_ano": 14.23,
+    "ano": 2009
+   },
+   {
+    "municipio": "Italva",
+    "pct_pib_pior_ano": 12.56,
+    "ano": 2005
+   },
+   {
+    "municipio": "Nova Friburgo",
+    "pct_pib_pior_ano": 11.81,
+    "ano": 2011
+   },
+   {
+    "municipio": "Cambuci",
+    "pct_pib_pior_ano": 10.5,
+    "ano": 2004
+   }
+  ],
+  "nova_friburgo": {
+   "registros": 19,
+   "com_valor": 7,
+   "mortes": 432,
+   "prejuizo_milhoes": {
+    "como_informado": 381.99272196,
+    "deflacionado": 846.6510194912204
+   },
+   "por_habitante": {
+    "como_informado": 2011.1336900794465,
+    "deflacionado": 4457.489085923483
+   },
+   "pct_pib_pior_ano": 11.813824666603875,
+   "pior_ano": 2011,
+   "posicao_entre_92": {
+    "registros": 23,
+    "mortes": 2,
+    "prejuizo_deflacionado": 3,
+    "por_habitante_deflacionado": 10,
+    "pct_pib_pior_ano": 7
+   },
+   "anos_com_mais_prejuizo": [
+    {
+     "ano": 2011,
+     "registros": 1,
+     "mortes": 420,
+     "deflacionado_milhoes": 788.6,
+     "pct_pib": 11.81
+    },
+    {
+     "ano": 2007,
+     "registros": 1,
+     "mortes": 11,
+     "deflacionado_milhoes": 50.5,
+     "pct_pib": 0.92
+    },
+    {
+     "ano": 2005,
+     "registros": 2,
+     "mortes": 1,
+     "deflacionado_milhoes": 3.9,
+     "pct_pib": 0.08
+    },
+    {
+     "ano": 2024,
+     "registros": 1,
+     "mortes": 0,
+     "deflacionado_milhoes": 3.5,
+     "pct_pib": null
+    },
+    {
+     "ano": 2019,
+     "registros": 1,
+     "mortes": 0,
+     "deflacionado_milhoes": 0.1,
+     "pct_pib": 0.0
+    }
+   ]
+  }
+ }
+}

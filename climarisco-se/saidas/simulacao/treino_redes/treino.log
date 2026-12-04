@@ -1,0 +1,144 @@
+[treino_redes] chuva ...
+[treino_redes] chuva: 0.2 s
+[treino_redes] referencia ...
+[treino_redes] referencia: 0.9 s
+[treino_redes] sensores ...
+[treino_redes] sensores: 0.0 s
+[treino_redes] treino_nn ...
+   Rede neural (só dados): 8000 passos de Adam + 2000 de L-BFGS
+   [nn     ] passo    250  adam   perda 1.894e-01  pde 1.16e-01  topo 5.25e-02  base 1.91e-01  obs 3.79e-03  |  erro contra a referência   6.42 cm
+   [nn     ] passo    500  adam   perda 7.605e-02  pde 9.30e-02  topo 2.69e-02  base 2.35e-01  obs 1.52e-03  |  erro contra a referência   3.46 cm
+   [nn     ] passo    750  adam   perda 2.709e-02  pde 9.62e-02  topo 2.19e-02  base 2.18e-01  obs 5.42e-04  |  erro contra a referência   2.89 cm
+   [nn     ] passo   1000  adam   perda 1.643e-02  pde 1.59e-01  topo 2.27e-02  base 2.05e-01  obs 3.29e-04  |  erro contra a referência   2.52 cm
+   [nn     ] passo   1250  adam   perda 1.210e-02  pde 2.51e-01  topo 2.81e-02  base 4.82e-01  obs 2.42e-04  |  erro contra a referência   2.89 cm
+   [nn     ] passo   1500  adam   perda 1.118e-02  pde 3.30e-01  topo 3.01e-02  base 4.13e-01  obs 2.24e-04  |  erro contra a referência   3.17 cm
+   [nn     ] passo   1750  adam   perda 1.070e-02  pde 5.17e-01  topo 4.36e-02  base 3.67e-01  obs 2.14e-04  |  erro contra a referência   3.29 cm
+   [nn     ] passo   2000  adam   perda 1.036e-02  pde 7.33e-01  topo 5.61e-02  base 4.28e-01  obs 2.07e-04  |  erro contra a referência   3.43 cm
+   [nn     ] passo   2250  adam   perda 1.016e-02  pde 1.01e+00  topo 6.14e-02  base 4.36e-01  obs 2.03e-04  |  erro contra a referência   3.57 cm
+   [nn     ] passo   2500  adam   perda 9.737e-03  pde 1.18e+00  topo 7.10e-02  base 3.24e-01  obs 1.95e-04  |  erro contra a referência   3.76 cm
+   [nn     ] passo   2750  adam   perda 9.454e-03  pde 1.84e+00  topo 6.10e-02  base 3.56e-01  obs 1.89e-04  |  erro contra a referência   3.95 cm
+   [nn     ] passo   3000  adam   perda 9.237e-03  pde 2.33e+00  topo 7.25e-02  base 3.69e-01  obs 1.85e-04  |  erro contra a referência   4.11 cm
+   [nn     ] passo   3250  adam   perda 9.041e-03  pde 2.62e+00  topo 7.62e-02  base 2.90e-01  obs 1.81e-04  |  erro contra a referência   4.24 cm
+   [nn     ] passo   3500  adam   perda 8.899e-03  pde 3.55e+00  topo 6.46e-02  base 3.88e-01  obs 1.78e-04  |  erro contra a referência   4.34 cm
+   [nn     ] passo   3750  adam   perda 8.767e-03  pde 2.73e+00  topo 6.74e-02  base 4.69e-01  obs 1.75e-04  |  erro contra a referência   4.41 cm
+   [nn     ] passo   4000  adam   perda 8.635e-03  pde 3.18e+00  topo 6.50e-02  base 4.81e-01  obs 1.73e-04  |  erro contra a referência   4.49 cm
+   [nn     ] passo   4250  adam   perda 8.495e-03  pde 3.34e+00  topo 7.55e-02  base 4.96e-01  obs 1.70e-04  |  erro contra a referência   4.55 cm
+   [nn     ] passo   4500  adam   perda 8.344e-03  pde 3.89e+00  topo 8.04e-02  base 4.76e-01  obs 1.67e-04  |  erro contra a referência   4.61 cm
+   [nn     ] passo   4750  adam   perda 8.175e-03  pde 3.89e+00  topo 7.37e-02  base 3.76e-01  obs 1.64e-04  |  erro contra a referência   4.67 cm
+   [nn     ] passo   5000  adam   perda 7.995e-03  pde 3.83e+00  topo 6.69e-02  base 2.36e-01  obs 1.60e-04  |  erro contra a referência   4.71 cm
+   [nn     ] passo   5250  adam   perda 7.824e-03  pde 4.91e+00  topo 7.76e-02  base 6.68e-01  obs 1.56e-04  |  erro contra a referência   4.74 cm
+   [nn     ] passo   5500  adam   perda 7.673e-03  pde 5.25e+00  topo 9.89e-02  base 5.25e-01  obs 1.53e-04  |  erro contra a referência   4.77 cm
+   [nn     ] passo   5750  adam   perda 7.541e-03  pde 5.76e+00  topo 9.15e-02  base 4.60e-01  obs 1.51e-04  |  erro contra a referência   4.80 cm
+   [nn     ] passo   6000  adam   perda 7.417e-03  pde 6.93e+00  topo 8.10e-02  base 5.59e-01  obs 1.48e-04  |  erro contra a referência   4.83 cm
+   [nn     ] passo   6250  adam   perda 7.293e-03  pde 6.52e+00  topo 9.02e-02  base 3.27e-01  obs 1.46e-04  |  erro contra a referência   4.87 cm
+   [nn     ] passo   6500  adam   perda 7.163e-03  pde 5.61e+00  topo 8.39e-02  base 5.13e-01  obs 1.43e-04  |  erro contra a referência   4.93 cm
+   [nn     ] passo   6750  adam   perda 7.018e-03  pde 5.67e+00  topo 1.09e-01  base 3.30e-01  obs 1.40e-04  |  erro contra a referência   4.99 cm
+   [nn     ] passo   7000  adam   perda 6.848e-03  pde 1.19e+01  topo 1.11e-01  base 7.02e-01  obs 1.37e-04  |  erro contra a referência   5.08 cm
+   [nn     ] passo   7250  adam   perda 6.640e-03  pde 1.07e+01  topo 1.20e-01  base 5.17e-01  obs 1.33e-04  |  erro contra a referência   5.19 cm
+   [nn     ] passo   7500  adam   perda 6.373e-03  pde 1.12e+01  topo 1.65e-01  base 4.02e-01  obs 1.27e-04  |  erro contra a referência   5.33 cm
+   [nn     ] passo   7750  adam   perda 6.012e-03  pde 1.12e+01  topo 1.92e-01  base 6.49e-01  obs 1.20e-04  |  erro contra a referência   5.50 cm
+   [nn     ] passo   8000  adam   perda 5.510e-03  pde 1.33e+01  topo 3.29e-01  base 5.65e-01  obs 1.10e-04  |  erro contra a referência   5.70 cm
+   [nn     ] passo   8250  lbfgs  perda 3.685e-03    |  erro contra a referência   8.13 cm
+   [nn     ] passo   8500  lbfgs  perda 3.280e-03    |  erro contra a referência  11.18 cm
+   [nn     ] passo   8750  lbfgs  perda 2.736e-03    |  erro contra a referência  12.45 cm
+   [nn     ] passo   9000  lbfgs  perda 2.592e-03    |  erro contra a referência  12.82 cm
+   [nn     ] passo   9250  lbfgs  perda 2.292e-03    |  erro contra a referência  13.33 cm
+   [nn     ] passo   9500  lbfgs  perda 1.980e-03    |  erro contra a referência  13.27 cm
+   [nn     ] passo   9750  lbfgs  perda 1.844e-03    |  erro contra a referência  13.54 cm
+   [nn     ] passo  10000  lbfgs  perda 1.735e-03    |  erro contra a referência  14.40 cm
+[treino_redes] treino_nn: 115.1 s
+[treino_redes] treino_pinn ...
+   PINN (só física): 8000 passos de Adam + 2000 de L-BFGS
+   [pinn   ] passo    250  adam   perda 2.528e-01  pde 3.69e-02  topo 2.15e-02  base 1.03e-03  |  erro contra a referência  16.77 cm
+   [pinn   ] passo    500  adam   perda 2.234e-01  pde 3.75e-02  topo 1.84e-02  base 2.11e-03  |  erro contra a referência  16.04 cm
+   [pinn   ] passo    750  adam   perda 1.624e-01  pde 3.39e-02  topo 1.25e-02  base 3.49e-03  |  erro contra a referência  15.85 cm
+   [pinn   ] passo   1000  adam   perda 1.068e-01  pde 2.70e-02  topo 7.80e-03  base 1.89e-03  |  erro contra a referência  16.24 cm
+   [pinn   ] passo   1250  adam   perda 9.222e-02  pde 1.84e-02  topo 7.16e-03  base 2.24e-03  |  erro contra a referência  13.89 cm
+   [pinn   ] passo   1500  adam   perda 8.916e-02  pde 1.55e-02  topo 7.14e-03  base 2.22e-03  |  erro contra a referência  12.62 cm
+   [pinn   ] passo   1750  adam   perda 7.989e-02  pde 1.53e-02  topo 6.22e-03  base 2.37e-03  |  erro contra a referência  12.24 cm
+   [pinn   ] passo   2000  adam   perda 6.350e-02  pde 1.07e-02  topo 5.08e-03  base 2.05e-03  |  erro contra a referência   9.59 cm
+   [pinn   ] passo   2250  adam   perda 5.014e-02  pde 9.94e-03  topo 3.85e-03  base 1.69e-03  |  erro contra a referência   8.30 cm
+   [pinn   ] passo   2500  adam   perda 2.472e-02  pde 6.68e-03  topo 1.72e-03  base 8.73e-04  |  erro contra a referência   5.79 cm
+   [pinn   ] passo   2750  adam   perda 2.205e-02  pde 5.07e-03  topo 1.63e-03  base 6.39e-04  |  erro contra a referência   5.24 cm
+   [pinn   ] passo   3000  adam   perda 1.632e-02  pde 3.65e-03  topo 1.21e-03  base 5.33e-04  |  erro contra a referência   4.32 cm
+   [pinn   ] passo   3250  adam   perda 1.610e-02  pde 3.18e-03  topo 1.26e-03  base 3.10e-04  |  erro contra a referência   4.62 cm
+   [pinn   ] passo   3500  adam   perda 1.131e-02  pde 2.55e-03  topo 8.33e-04  base 4.31e-04  |  erro contra a referência   3.84 cm
+   [pinn   ] passo   3750  adam   perda 1.005e-02  pde 1.86e-03  topo 7.95e-04  base 2.41e-04  |  erro contra a referência   2.42 cm
+   [pinn   ] passo   4000  adam   perda 1.071e-02  pde 2.26e-03  topo 8.20e-04  base 2.52e-04  |  erro contra a referência   2.75 cm
+   [pinn   ] passo   4250  adam   perda 1.090e-02  pde 1.97e-03  topo 8.67e-04  base 2.63e-04  |  erro contra a referência   2.18 cm
+   [pinn   ] passo   4500  adam   perda 8.315e-03  pde 1.71e-03  topo 6.42e-04  base 1.86e-04  |  erro contra a referência   2.25 cm
+   [pinn   ] passo   4750  adam   perda 7.935e-03  pde 1.39e-03  topo 6.41e-04  base 1.34e-04  |  erro contra a referência   2.25 cm
+   [pinn   ] passo   5000  adam   perda 7.276e-03  pde 1.35e-03  topo 5.78e-04  base 1.52e-04  |  erro contra a referência   2.01 cm
+   [pinn   ] passo   5250  adam   perda 5.477e-03  pde 1.15e-03  topo 4.18e-04  base 1.54e-04  |  erro contra a referência   1.87 cm
+   [pinn   ] passo   5500  adam   perda 6.284e-03  pde 1.12e-03  topo 5.03e-04  base 1.35e-04  |  erro contra a referência   1.76 cm
+   [pinn   ] passo   5750  adam   perda 6.745e-03  pde 9.86e-04  topo 5.61e-04  base 1.53e-04  |  erro contra a referência   1.93 cm
+   [pinn   ] passo   6000  adam   perda 5.218e-03  pde 1.00e-03  topo 4.09e-04  base 1.24e-04  |  erro contra a referência   1.98 cm
+   [pinn   ] passo   6250  adam   perda 5.509e-03  pde 9.08e-04  topo 4.47e-04  base 1.36e-04  |  erro contra a referência   1.85 cm
+   [pinn   ] passo   6500  adam   perda 5.659e-03  pde 8.95e-04  topo 4.64e-04  base 1.21e-04  |  erro contra a referência   2.01 cm
+   [pinn   ] passo   6750  adam   perda 5.224e-03  pde 7.59e-04  topo 4.38e-04  base 8.47e-05  |  erro contra a referência   1.74 cm
+   [pinn   ] passo   7000  adam   perda 5.089e-03  pde 6.65e-04  topo 4.32e-04  base 1.05e-04  |  erro contra a referência   1.52 cm
+   [pinn   ] passo   7250  adam   perda 4.395e-03  pde 8.21e-04  topo 3.45e-04  base 1.20e-04  |  erro contra a referência   1.55 cm
+   [pinn   ] passo   7500  adam   perda 4.392e-03  pde 7.31e-04  topo 3.57e-04  base 9.15e-05  |  erro contra a referência   1.26 cm
+   [pinn   ] passo   7750  adam   perda 4.309e-03  pde 7.84e-04  topo 3.44e-04  base 8.83e-05  |  erro contra a referência   1.37 cm
+   [pinn   ] passo   8000  adam   perda 3.966e-03  pde 7.14e-04  topo 3.15e-04  base 1.02e-04  |  erro contra a referência   1.17 cm
+   [pinn   ] passo   8250  lbfgs  perda 4.190e-03    |  erro contra a referência   0.89 cm
+   [pinn   ] passo   8500  lbfgs  perda 3.086e-03    |  erro contra a referência   0.60 cm
+   [pinn   ] passo   8750  lbfgs  perda 2.095e-03    |  erro contra a referência   0.49 cm
+   [pinn   ] passo   9000  lbfgs  perda 1.401e-03    |  erro contra a referência   0.31 cm
+   [pinn   ] passo   9250  lbfgs  perda 1.015e-03    |  erro contra a referência   0.16 cm
+   [pinn   ] passo   9500  lbfgs  perda 8.089e-04    |  erro contra a referência   0.17 cm
+   [pinn   ] passo   9750  lbfgs  perda 6.924e-04    |  erro contra a referência   0.13 cm
+   [pinn   ] passo  10000  lbfgs  perda 6.000e-04    |  erro contra a referência   0.19 cm
+[treino_redes] treino_pinn: 86.3 s
+[treino_redes] treino_hibrida ...
+   PINN com dados: 8000 passos de Adam + 2000 de L-BFGS
+   [hibrida] passo    250  adam   perda 4.683e-01  pde 2.82e-02  topo 2.68e-02  base 2.33e-02  obs 2.98e-03  |  erro contra a referência   5.49 cm
+   [hibrida] passo    500  adam   perda 2.619e-01  pde 1.71e-02  topo 1.83e-02  base 5.69e-03  obs 1.12e-03  |  erro contra a referência   3.26 cm
+   [hibrida] passo    750  adam   perda 1.713e-01  pde 2.24e-02  topo 1.12e-02  base 3.10e-03  obs 6.70e-04  |  erro contra a referência   2.83 cm
+   [hibrida] passo   1000  adam   perda 8.290e-02  pde 1.36e-02  topo 4.88e-03  base 1.85e-03  obs 3.73e-04  |  erro contra a referência   2.14 cm
+   [hibrida] passo   1250  adam   perda 5.829e-02  pde 9.11e-03  topo 3.14e-03  base 1.08e-03  obs 3.35e-04  |  erro contra a referência   1.52 cm
+   [hibrida] passo   1500  adam   perda 4.585e-02  pde 5.48e-03  topo 2.52e-03  base 8.60e-04  obs 2.86e-04  |  erro contra a referência   1.42 cm
+   [hibrida] passo   1750  adam   perda 4.336e-02  pde 4.58e-03  topo 2.22e-03  base 6.39e-04  obs 3.18e-04  |  erro contra a referência   1.26 cm
+   [hibrida] passo   2000  adam   perda 4.014e-02  pde 4.23e-03  topo 2.11e-03  base 5.55e-04  obs 2.86e-04  |  erro contra a referência   1.43 cm
+   [hibrida] passo   2250  adam   perda 4.628e-02  pde 4.16e-03  topo 2.66e-03  base 4.54e-04  obs 3.01e-04  |  erro contra a referência   1.33 cm
+   [hibrida] passo   2500  adam   perda 2.848e-02  pde 3.22e-03  topo 9.93e-04  base 3.53e-04  obs 3.00e-04  |  erro contra a referência   1.06 cm
+   [hibrida] passo   2750  adam   perda 2.714e-02  pde 2.93e-03  topo 9.84e-04  base 2.90e-04  obs 2.82e-04  |  erro contra a referência   1.00 cm
+   [hibrida] passo   3000  adam   perda 2.496e-02  pde 2.58e-03  topo 8.19e-04  base 2.90e-04  obs 2.78e-04  |  erro contra a referência   1.09 cm
+   [hibrida] passo   3250  adam   perda 2.540e-02  pde 3.20e-03  topo 7.85e-04  base 2.36e-04  obs 2.82e-04  |  erro contra a referência   1.03 cm
+   [hibrida] passo   3500  adam   perda 2.269e-02  pde 2.33e-03  topo 6.10e-04  base 2.50e-04  obs 2.80e-04  |  erro contra a referência   1.19 cm
+   [hibrida] passo   3750  adam   perda 2.172e-02  pde 2.03e-03  topo 6.02e-04  base 1.74e-04  obs 2.70e-04  |  erro contra a referência   0.98 cm
+   [hibrida] passo   4000  adam   perda 2.146e-02  pde 2.12e-03  topo 5.41e-04  base 1.41e-04  obs 2.76e-04  |  erro contra a referência   0.90 cm
+   [hibrida] passo   4250  adam   perda 2.033e-02  pde 2.07e-03  topo 4.77e-04  base 1.46e-04  obs 2.67e-04  |  erro contra a referência   0.95 cm
+   [hibrida] passo   4500  adam   perda 2.074e-02  pde 2.17e-03  topo 4.98e-04  base 1.35e-04  obs 2.69e-04  |  erro contra a referência   0.89 cm
+   [hibrida] passo   4750  adam   perda 2.041e-02  pde 2.01e-03  topo 5.01e-04  base 1.08e-04  obs 2.65e-04  |  erro contra a referência   0.97 cm
+   [hibrida] passo   5000  adam   perda 1.934e-02  pde 2.03e-03  topo 3.95e-04  base 1.13e-04  obs 2.65e-04  |  erro contra a referência   0.94 cm
+   [hibrida] passo   5250  adam   perda 1.908e-02  pde 2.05e-03  topo 3.81e-04  base 1.20e-04  obs 2.62e-04  |  erro contra a referência   0.92 cm
+   [hibrida] passo   5500  adam   perda 1.911e-02  pde 1.95e-03  topo 3.95e-04  base 8.88e-05  obs 2.63e-04  |  erro contra a referência   0.92 cm
+   [hibrida] passo   5750  adam   perda 1.923e-02  pde 1.90e-03  topo 4.11e-04  base 8.66e-05  obs 2.63e-04  |  erro contra a referência   0.90 cm
+   [hibrida] passo   6000  adam   perda 1.850e-02  pde 1.91e-03  topo 3.45e-04  base 8.25e-05  obs 2.61e-04  |  erro contra a referência   0.90 cm
+   [hibrida] passo   6250  adam   perda 1.864e-02  pde 1.88e-03  topo 3.66e-04  base 7.54e-05  obs 2.61e-04  |  erro contra a referência   0.91 cm
+   [hibrida] passo   6500  adam   perda 1.851e-02  pde 1.99e-03  topo 3.46e-04  base 5.55e-05  obs 2.60e-04  |  erro contra a referência   0.90 cm
+   [hibrida] passo   6750  adam   perda 1.782e-02  pde 1.74e-03  topo 3.13e-04  base 6.87e-05  obs 2.58e-04  |  erro contra a referência   0.89 cm
+   [hibrida] passo   7000  adam   perda 1.841e-02  pde 1.78e-03  topo 3.85e-04  base 6.20e-05  obs 2.54e-04  |  erro contra a referência   0.90 cm
+   [hibrida] passo   7250  adam   perda 1.756e-02  pde 1.89e-03  topo 2.84e-04  base 6.53e-05  obs 2.55e-04  |  erro contra a referência   0.90 cm
+   [hibrida] passo   7500  adam   perda 1.755e-02  pde 1.93e-03  topo 2.64e-04  base 4.82e-05  obs 2.59e-04  |  erro contra a referência   0.89 cm
+   [hibrida] passo   7750  adam   perda 1.758e-02  pde 1.85e-03  topo 2.95e-04  base 5.95e-05  obs 2.54e-04  |  erro contra a referência   0.89 cm
+   [hibrida] passo   8000  adam   perda 1.721e-02  pde 1.81e-03  topo 2.60e-04  base 6.05e-05  obs 2.55e-04  |  erro contra a referência   0.90 cm
+   [hibrida] passo   8250  lbfgs  perda 1.743e-02    |  erro contra a referência   0.88 cm
+   [hibrida] passo   8500  lbfgs  perda 1.628e-02    |  erro contra a referência   0.90 cm
+   [hibrida] passo   8750  lbfgs  perda 1.524e-02    |  erro contra a referência   0.85 cm
+   [hibrida] passo   9000  lbfgs  perda 1.456e-02    |  erro contra a referência   0.86 cm
+   [hibrida] passo   9250  lbfgs  perda 1.387e-02    |  erro contra a referência   0.84 cm
+   [hibrida] passo   9500  lbfgs  perda 1.353e-02    |  erro contra a referência   0.84 cm
+   [hibrida] passo   9750  lbfgs  perda 1.335e-02    |  erro contra a referência   0.83 cm
+   [hibrida] passo  10000  lbfgs  perda 1.323e-02    |  erro contra a referência   0.84 cm
+[treino_redes] treino_hibrida: 40.1 s
+[treino_redes] avaliacao ...
+[treino_redes] avaliacao: 0.3 s
+[treino_redes] figuras ...
+[treino_redes] figuras: 11.2 s
+[treino_redes] animacao ...
+[treino_redes] animacao: 28.8 s
+[treino_redes] resumo ...
+[treino_redes] resumo: 0.0 s
+[treino_redes] concluído em 283.0 s nesta chamada; soma das etapas em cache: 282.9 s

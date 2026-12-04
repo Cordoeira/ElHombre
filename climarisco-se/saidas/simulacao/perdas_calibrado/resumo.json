@@ -1,0 +1,300 @@
+{
+ "aviso": "SIMULACAO: dados sinteticos com verdade conhecida; nao sao resultados empiricos",
+ "calibrado_em_dado_real": true,
+ "desastres": {
+  "n_municipios": 92,
+  "n_anos": 30,
+  "n_eventos": 1494,
+  "diagnostico": {
+   "cadeias": 2,
+   "divergencias": 0,
+   "ess_min": 354.0,
+   "rhat_max": 1.015
+  },
+  "parametros": {
+   "a0": {
+    "verdade": -0.9146214723587036,
+    "media": -0.98,
+    "ic90": [
+     -1.096,
+     -0.856
+    ]
+   },
+   "a_chuva": {
+    "verdade": 0.55,
+    "media": 0.545,
+    "ic90": [
+     0.488,
+     0.602
+    ]
+   },
+   "a_enso": {
+    "verdade": -0.04254517704248428,
+    "media": -0.009,
+    "ic90": [
+     -0.061,
+     0.046
+    ]
+   },
+   "phi": {
+    "verdade": 1.490898847579956,
+    "media": 1.478,
+    "ic90": [
+     1.224,
+     1.815
+    ]
+   },
+   "m0": {
+    "verdade": 14.260519981384277,
+    "media": 14.359,
+    "ic90": [
+     14.254,
+     14.459
+    ]
+   },
+   "m_expo": {
+    "verdade": 0.75,
+    "media": 0.778,
+    "ic90": [
+     0.695,
+     0.86
+    ]
+   },
+   "m_chuva": {
+    "verdade": 0.35,
+    "media": 0.305,
+    "ic90": [
+     0.218,
+     0.391
+    ]
+   },
+   "s": {
+    "verdade": 2.056445837020874,
+    "media": 2.09,
+    "ic90": [
+     2.028,
+     2.153
+    ]
+   },
+   "tau_mun": {
+    "verdade": 0.647331953048706,
+    "media": 0.632,
+    "ic90": [
+     0.536,
+     0.735
+    ]
+   }
+  },
+  "La Niña (−1,0)": {
+   "EAL_verdade": 871.1,
+   "EAL_media": 994.9,
+   "EAL_ic90": [
+    817.2,
+    1183.4
+   ],
+   "EAL_verdade_por_simulacao": 881.3,
+   "EAL_preditiva_por_simulacao": 996.9,
+   "VaR99_verdade": 5207.1,
+   "VaR99_preditivo": 5828.5
+  },
+  "Neutro (0)": {
+   "EAL_verdade": 1045.4,
+   "EAL_media": 1218.6,
+   "EAL_ic90": [
+    1006.6,
+    1455.6
+   ],
+   "EAL_verdade_por_simulacao": 1056.8,
+   "EAL_preditiva_por_simulacao": 1212.8,
+   "VaR99_verdade": 6161.6,
+   "VaR99_preditivo": 7121.2
+  },
+  "El Niño (+1,5)": {
+   "EAL_verdade": 1374.5,
+   "EAL_media": 1655.2,
+   "EAL_ic90": [
+    1337.5,
+    2040.4
+   ],
+   "EAL_verdade_por_simulacao": 1375.1,
+   "EAL_preditiva_por_simulacao": 1675.5,
+   "VaR99_verdade": 7151.3,
+   "VaR99_preditivo": 9082.4
+  }
+ },
+ "safras": {
+  "n_municipios": 150,
+  "n_anos": 30,
+  "n_ufs": 4,
+  "diagnostico_produtividade": {
+   "cadeias": 2,
+   "divergencias": 0,
+   "ess_min": 1052.0,
+   "rhat_max": 1.0003
+  },
+  "diagnostico_spi": {
+   "cadeias": 2,
+   "divergencias": 0,
+   "ess_min": 1545.0,
+   "rhat_max": 1.0005
+  },
+  "b2": {
+   "verdade": -0.045,
+   "media": -0.045,
+   "ic90": [
+    -0.0469,
+    -0.0431
+   ]
+  },
+  "tendencia": {
+   "verdade": 0.018,
+   "media": 0.018,
+   "ic90": [
+    0.0177,
+    0.0182
+   ]
+  },
+  "por_uf": [
+   {
+    "uf": "UF1",
+    "b1": {
+     "verdade": 0.1,
+     "media": 0.103,
+     "ic90": [
+      0.098,
+      0.108
+     ]
+    },
+    "g_enso": {
+     "verdade": -0.35,
+     "media": -0.339,
+     "ic90": [
+      -0.385,
+      -0.29
+     ]
+    },
+    "perda_pct_SPI_-1.5": {
+     "verdade": -22.2,
+     "media": -22.6,
+     "ic90": [
+      -23.3,
+      -21.9
+     ]
+    },
+    "efeito_pct_ONI_+1.5": {
+     "verdade": -5.83,
+     "media": -5.73,
+     "ic90": [
+      -6.7,
+      -4.8
+     ]
+    }
+   },
+   {
+    "uf": "UF2",
+    "b1": {
+     "verdade": 0.07,
+     "media": 0.072,
+     "ic90": [
+      0.067,
+      0.077
+     ]
+    },
+    "g_enso": {
+     "verdade": -0.1,
+     "media": -0.14,
+     "ic90": [
+      -0.183,
+      -0.099
+     ]
+    },
+    "perda_pct_SPI_-1.5": {
+     "verdade": -18.6,
+     "media": -18.9,
+     "ic90": [
+      -19.6,
+      -18.2
+     ]
+    },
+    "efeito_pct_ONI_+1.5": {
+     "verdade": -1.06,
+     "media": -1.57,
+     "ic90": [
+      -2.11,
+      -1.07
+     ]
+    }
+   },
+   {
+    "uf": "UF3",
+    "b1": {
+     "verdade": 0.13,
+     "media": 0.131,
+     "ic90": [
+      0.127,
+      0.135
+     ]
+    },
+    "g_enso": {
+     "verdade": 0.15,
+     "media": 0.165,
+     "ic90": [
+      0.125,
+      0.204
+     ]
+    },
+    "perda_pct_SPI_-1.5": {
+     "verdade": -25.6,
+     "media": -25.7,
+     "ic90": [
+      -26.3,
+      -25.2
+     ]
+    },
+    "efeito_pct_ONI_+1.5": {
+     "verdade": 2.53,
+     "media": 2.76,
+     "ic90": [
+      2.14,
+      3.39
+     ]
+    }
+   },
+   {
+    "uf": "UF4",
+    "b1": {
+     "verdade": 0.05,
+     "media": 0.046,
+     "ic90": [
+      0.04,
+      0.051
+     ]
+    },
+    "g_enso": {
+     "verdade": -0.25,
+     "media": -0.247,
+     "ic90": [
+      -0.298,
+      -0.198
+     ]
+    },
+    "perda_pct_SPI_-1.5": {
+     "verdade": -16.2,
+     "media": -15.6,
+     "ic90": [
+      -16.4,
+      -14.8
+     ]
+    },
+    "efeito_pct_ONI_+1.5": {
+     "verdade": -2.29,
+     "media": -2.11,
+     "ic90": [
+      -2.69,
+      -1.56
+     ]
+    }
+   }
+  ]
+ }
+}

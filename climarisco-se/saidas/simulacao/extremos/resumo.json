@@ -1,0 +1,164 @@
+{
+ "aviso": "SIMULACAO: dados sinteticos com verdade conhecida; nao sao resultados empiricos",
+ "calibrado_em_dado_real": false,
+ "gev": {
+  "n_estacoes": 30,
+  "n_anos": 45,
+  "xi": {
+   "verdade": 0.12,
+   "media": 0.10294876247644424,
+   "ic90": [
+    0.068,
+    0.14
+   ]
+  },
+  "beta0": {
+   "verdade": 3.0,
+   "media": 3.502091884613037,
+   "ic90": [
+    2.335,
+    4.568
+   ]
+  },
+  "tau_beta": {
+   "verdade": 3.0,
+   "media": 2.787874460220337,
+   "ic90": [
+    1.661,
+    4.068
+   ]
+  },
+  "cobertura90_beta_s": 0.9666666666666667,
+  "cobertura90_mu_s": 0.8,
+  "cobertura90_sigma_s": 0.8666666666666667,
+  "cobertura90_nr50_el_nino": 0.8666666666666667,
+  "cobertura90_dif_nr50": 0.9666666666666667,
+  "rmse_beta_s": 1.76001590632543,
+  "rmse_beta_s_mle_sem_hierarquia": 2.3802939814098205,
+  "diagnostico": {
+   "cadeias": 2,
+   "divergencias": 0,
+   "ess_min": 517.0,
+   "rhat_max": 1.0034
+  }
+ },
+ "nhmm": {
+  "n_temporadas": 30,
+  "n_dias": 120,
+  "n_estacoes": 8,
+  "b": {
+   "verdade": [
+    0.0,
+    0.25,
+    0.6
+   ],
+   "media": [
+    0.0,
+    0.20399999618530273,
+    0.6200000047683716
+   ],
+   "ic90": [
+    [
+     0.0,
+     0.128,
+     0.524
+    ],
+    [
+     0.0,
+     0.276,
+     0.714
+    ]
+   ]
+  },
+  "media_mm": {
+   "verdade": [
+    2.0,
+    9.0,
+    28.0
+   ],
+   "media": [
+    1.9299999475479126,
+    9.079999923706055,
+    28.489999771118164
+   ],
+   "ic90": [
+    [
+     1.82,
+     8.84,
+     27.8
+    ],
+    [
+     2.05,
+     9.32,
+     29.19
+    ]
+   ]
+  },
+  "cobertura90_prob_chuva": 1.0,
+  "cobertura90_P_neutro": 1.0,
+  "P_estado_intenso_persistir": {
+   "x=-1.0": {
+    "verdade": 0.349,
+    "media": 0.341,
+    "ic90": [
+     0.296,
+     0.386
+    ]
+   },
+   "x=0.0": {
+    "verdade": 0.45,
+    "media": 0.453,
+    "ic90": [
+     0.415,
+     0.491
+    ]
+   },
+   "x=1.5": {
+    "verdade": 0.602,
+    "media": 0.623,
+    "ic90": [
+     0.585,
+     0.658
+    ]
+   }
+  },
+  "diagnostico": {
+   "cadeias": 2,
+   "divergencias": 0,
+   "ess_min": 484.0,
+   "rhat_max": 1.0023
+  }
+ },
+ "seca": [
+  {
+   "fase_enso": "La Niña",
+   "meses": 146,
+   "freq_seca": 0.07534246575342465,
+   "p_entrar_em_seca": 0.07891805139494283,
+   "p_entrar_ic90": [
+    0.045,
+    0.119
+   ]
+  },
+  {
+   "fase_enso": "Neutro",
+   "meses": 244,
+   "freq_seca": 0.13821138211382114,
+   "p_entrar_em_seca": 0.08969462219994898,
+   "p_entrar_ic90": [
+    0.06,
+    0.124
+   ]
+  },
+  {
+   "fase_enso": "El Niño",
+   "meses": 147,
+   "freq_seca": 0.2857142857142857,
+   "p_entrar_em_seca": 0.16330683038887558,
+   "p_entrar_ic90": [
+    0.111,
+    0.223
+   ]
+  }
+ ]
+}

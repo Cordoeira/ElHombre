@@ -1,0 +1,5 @@
+modelo,log_evidencia,n_parametros,log_BF_vs_melhor
+Ordem 0 (independente),-332.815439667919,2,-85.07875849945532
+Ordem 1 homogênea,-250.7174192749989,6,-2.980738106535199
+Ordem 1 periódica (por estação),-247.7366811684637,24,0.0
+Ordem 2 homogênea,-255.7741483377788,18,-8.037467169315107

@@ -1,0 +1,21 @@
+uf,tipo,registros,com_valor,prejuizo_bi
+ES,Alagamentos,98,21,0.23
+ES,Chuvas Intensas,236,111,0.73
+ES,Enxurradas,504,256,3.2
+ES,Inundações,201,45,0.81
+ES,Movimento de Massa,121,29,0.06
+MG,Alagamentos,227,105,0.48
+MG,Chuvas Intensas,1868,1395,5.63
+MG,Enxurradas,1196,600,1.75
+MG,Inundações,1088,732,2.66
+MG,Movimento de Massa,362,160,0.22
+RJ,Alagamentos,117,17,0.1
+RJ,Chuvas Intensas,393,167,2.17
+RJ,Enxurradas,279,104,3.74
+RJ,Inundações,240,97,1.39
+RJ,Movimento de Massa,272,54,0.81
+SP,Alagamentos,310,25,0.34
+SP,Chuvas Intensas,324,246,2.46
+SP,Enxurradas,563,254,1.2
+SP,Inundações,512,70,0.87
+SP,Movimento de Massa,281,23,0.09

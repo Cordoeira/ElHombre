@@ -1,0 +1,28 @@
+# Bases clonadas e tabelas padronizadas: refeitas por scripts/10_dados_reais.py
+dados/externos/
+dados/processados/
+
+# Intermediários por etapa: refeitos por cada script
+cache/
+
+# Baixados por climarisco/download.py (de 1,3 GB por ano, no caso do CHIRPS)
+dados/chirps/
+dados/chirps3/
+dados/malhas/
+dados/era5land/
+dados/pam/
+dados/enso/bruto/
+dados/enso/oni_oficial_cpc.csv
+
+# Estado do monitor de fontes (scripts/98_monitor_fontes.py)
+saidas/real/monitor/
+
+.venv/
+__pycache__/
+*.pyc
+dados/ibge/
+dados/atlas/
+dados/br_dwgd/
+dados/merge/
+dados/landsat/
+dados/relevo/

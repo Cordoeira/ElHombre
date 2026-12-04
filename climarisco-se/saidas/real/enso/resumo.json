@@ -1,0 +1,724 @@
+{
+ "ONI": {
+  "n_estacoes": 307,
+  "n_transicoes": 306,
+  "periodo": "DJF 1950 a JJA 2026",
+  "freq_fases": {
+   "La Niña": 0.28,
+   "Neutro": 0.456,
+   "El Niño": 0.264
+  },
+  "matriz_media": [
+   [
+    0.719,
+    0.27,
+    0.011
+   ],
+   [
+    0.154,
+    0.65,
+    0.195
+   ],
+   [
+    0.024,
+    0.313,
+    0.662
+   ]
+  ],
+  "contagens": [
+   [
+    63,
+    23,
+    0
+   ],
+   [
+    21,
+    92,
+    27
+   ],
+   [
+    1,
+    25,
+    54
+   ]
+  ],
+  "estacionaria_media": [
+   0.274,
+   0.452,
+   0.274
+  ],
+  "estacionaria_ic95": [
+   [
+    0.181,
+    0.375,
+    0.186
+   ],
+   [
+    0.386,
+    0.532,
+    0.378
+   ]
+  ],
+  "permanencia_estacoes_media": [
+   3.66,
+   2.9,
+   3.03
+  ],
+  "permanencia_estacoes_ic95": [
+   [
+    2.63,
+    2.34,
+    2.27
+   ],
+   [
+    5.1,
+    3.65,
+    4.18
+   ]
+  ],
+  "comparacao": [
+   {
+    "modelo": "Ordem 0 (independente)",
+    "log_evidencia": -329.62,
+    "n_parametros": 2,
+    "log_BF_vs_melhor": -93.47
+   },
+   {
+    "modelo": "Ordem 1 homogênea",
+    "log_evidencia": -242.29,
+    "n_parametros": 6,
+    "log_BF_vs_melhor": -6.14
+   },
+   {
+    "modelo": "Ordem 1 periódica (por estação)",
+    "log_evidencia": -236.15,
+    "n_parametros": 24,
+    "log_BF_vs_melhor": 0.0
+   },
+   {
+    "modelo": "Ordem 2 homogênea",
+    "log_evidencia": -244.12,
+    "n_parametros": 18,
+    "log_BF_vs_melhor": -7.97
+   }
+  ],
+  "validacao": [
+   {
+    "h": 1,
+    "rps_per": 0.235,
+    "rps_hom": 0.26,
+    "rps_clim": 0.385,
+    "ls_per": 0.734,
+    "ls_hom": 0.791,
+    "ls_clim": 1.038,
+    "RPSS_per": 0.389,
+    "RPSS_hom": 0.326,
+    "n": 186,
+    "RPSS_per_ic2.5": 0.299,
+    "RPSS_per_ic97.5": 0.468
+   },
+   {
+    "h": 2,
+    "rps_per": 0.32,
+    "rps_hom": 0.353,
+    "rps_clim": 0.387,
+    "ls_per": 0.91,
+    "ls_hom": 0.995,
+    "ls_clim": 1.041,
+    "RPSS_per": 0.173,
+    "RPSS_hom": 0.088,
+    "n": 185,
+    "RPSS_per_ic2.5": 0.108,
+    "RPSS_per_ic97.5": 0.231
+   },
+   {
+    "h": 3,
+    "rps_per": 0.365,
+    "rps_hom": 0.386,
+    "rps_clim": 0.388,
+    "ls_per": 0.998,
+    "ls_hom": 1.062,
+    "ls_clim": 1.042,
+    "RPSS_per": 0.059,
+    "RPSS_hom": 0.005,
+    "n": 184,
+    "RPSS_per_ic2.5": 0.017,
+    "RPSS_per_ic97.5": 0.1
+   },
+   {
+    "h": 4,
+    "rps_per": 0.383,
+    "rps_hom": 0.4,
+    "rps_clim": 0.389,
+    "ls_per": 1.034,
+    "ls_hom": 1.088,
+    "ls_clim": 1.042,
+    "RPSS_per": 0.013,
+    "RPSS_hom": -0.029,
+    "n": 183,
+    "RPSS_per_ic2.5": -0.014,
+    "RPSS_per_ic97.5": 0.041
+   }
+  ],
+  "apos_el_nino_forte": [
+   {
+    "DJF": 1958,
+    "indice_DJF": 1.7,
+    "MAM+": "El Niño",
+    "JJA+": "Neutro",
+    "SON+": "Neutro",
+    "DJF+": "El Niño"
+   },
+   {
+    "DJF": 1973,
+    "indice_DJF": 1.6,
+    "MAM+": "Neutro",
+    "JJA+": "La Niña",
+    "SON+": "La Niña",
+    "DJF+": "La Niña"
+   },
+   {
+    "DJF": 1983,
+    "indice_DJF": 2.1,
+    "MAM+": "El Niño",
+    "JJA+": "Neutro",
+    "SON+": "La Niña",
+    "DJF+": "La Niña"
+   },
+   {
+    "DJF": 1992,
+    "indice_DJF": 1.5,
+    "MAM+": "El Niño",
+    "JJA+": "Neutro",
+    "SON+": "Neutro",
+    "DJF+": "Neutro"
+   },
+   {
+    "DJF": 1998,
+    "indice_DJF": 2.2,
+    "MAM+": "El Niño",
+    "JJA+": "La Niña",
+    "SON+": "La Niña",
+    "DJF+": "La Niña"
+   },
+   {
+    "DJF": 2010,
+    "indice_DJF": 1.5,
+    "MAM+": "Neutro",
+    "JJA+": "La Niña",
+    "SON+": "La Niña",
+    "DJF+": "La Niña"
+   },
+   {
+    "DJF": 2016,
+    "indice_DJF": 2.5,
+    "MAM+": "El Niño",
+    "JJA+": "Neutro",
+    "SON+": "La Niña",
+    "DJF+": "Neutro"
+   },
+   {
+    "DJF": 2024,
+    "indice_DJF": 1.8,
+    "MAM+": "El Niño",
+    "JJA+": "Neutro",
+    "SON+": "Neutro",
+    "DJF+": "La Niña"
+   }
+  ],
+  "estado_inicial": "JJA 2026 = El Niño (+1.8)",
+  "previsao": [
+   {
+    "estacao": "SON 2026",
+    "fase": "La Niña",
+    "prob_media": 0.058,
+    "ic2.5": 0.002,
+    "ic97.5": 0.198
+   },
+   {
+    "estacao": "SON 2026",
+    "fase": "Neutro",
+    "prob_media": 0.058,
+    "ic2.5": 0.001,
+    "ic97.5": 0.205
+   },
+   {
+    "estacao": "SON 2026",
+    "fase": "El Niño",
+    "prob_media": 0.884,
+    "ic2.5": 0.702,
+    "ic97.5": 0.985
+   },
+   {
+    "estacao": "DJF 2026/27",
+    "fase": "La Niña",
+    "prob_media": 0.094,
+    "ic2.5": 0.018,
+    "ic97.5": 0.223
+   },
+   {
+    "estacao": "DJF 2026/27",
+    "fase": "Neutro",
+    "prob_media": 0.107,
+    "ic2.5": 0.029,
+    "ic97.5": 0.228
+   },
+   {
+    "estacao": "DJF 2026/27",
+    "fase": "El Niño",
+    "prob_media": 0.799,
+    "ic2.5": 0.623,
+    "ic97.5": 0.928
+   },
+   {
+    "estacao": "MAM 2027",
+    "fase": "La Niña",
+    "prob_media": 0.082,
+    "ic2.5": 0.023,
+    "ic97.5": 0.174
+   },
+   {
+    "estacao": "MAM 2027",
+    "fase": "Neutro",
+    "prob_media": 0.591,
+    "ic2.5": 0.439,
+    "ic97.5": 0.733
+   },
+   {
+    "estacao": "MAM 2027",
+    "fase": "El Niño",
+    "prob_media": 0.327,
+    "ic2.5": 0.191,
+    "ic97.5": 0.484
+   },
+   {
+    "estacao": "JJA 2027",
+    "fase": "La Niña",
+    "prob_media": 0.176,
+    "ic2.5": 0.1,
+    "ic97.5": 0.272
+   },
+   {
+    "estacao": "JJA 2027",
+    "fase": "Neutro",
+    "prob_media": 0.573,
+    "ic2.5": 0.461,
+    "ic97.5": 0.687
+   },
+   {
+    "estacao": "JJA 2027",
+    "fase": "El Niño",
+    "prob_media": 0.251,
+    "ic2.5": 0.156,
+    "ic97.5": 0.366
+   },
+   {
+    "estacao": "SON 2027",
+    "fase": "La Niña",
+    "prob_media": 0.271,
+    "ic2.5": 0.177,
+    "ic97.5": 0.376
+   },
+   {
+    "estacao": "SON 2027",
+    "fase": "Neutro",
+    "prob_media": 0.342,
+    "ic2.5": 0.241,
+    "ic97.5": 0.451
+   },
+   {
+    "estacao": "SON 2027",
+    "fase": "El Niño",
+    "prob_media": 0.387,
+    "ic2.5": 0.279,
+    "ic97.5": 0.503
+   },
+   {
+    "estacao": "DJF 2027/28",
+    "fase": "La Niña",
+    "prob_media": 0.327,
+    "ic2.5": 0.226,
+    "ic97.5": 0.434
+   },
+   {
+    "estacao": "DJF 2027/28",
+    "fase": "Neutro",
+    "prob_media": 0.293,
+    "ic2.5": 0.199,
+    "ic97.5": 0.395
+   },
+   {
+    "estacao": "DJF 2027/28",
+    "fase": "El Niño",
+    "prob_media": 0.381,
+    "ic2.5": 0.272,
+    "ic97.5": 0.497
+   }
+  ]
+ },
+ "RONI": {
+  "n_estacoes": 306,
+  "n_transicoes": 305,
+  "periodo": "DJF 1950 a MAM 2026",
+  "freq_fases": {
+   "La Niña": 0.278,
+   "Neutro": 0.425,
+   "El Niño": 0.297
+  },
+  "matriz_media": [
+   [
+    0.681,
+    0.296,
+    0.023
+   ],
+   [
+    0.174,
+    0.628,
+    0.198
+   ],
+   [
+    0.042,
+    0.255,
+    0.703
+   ]
+  ],
+  "contagens": [
+   [
+    59,
+    25,
+    1
+   ],
+   [
+    22,
+    82,
+    25
+   ],
+   [
+    3,
+    23,
+    65
+   ]
+  ],
+  "estacionaria_media": [
+   0.273,
+   0.422,
+   0.305
+  ],
+  "estacionaria_ic95": [
+   [
+    0.183,
+    0.345,
+    0.21
+   ],
+   [
+    0.376,
+    0.506,
+    0.414
+   ]
+  ],
+  "permanencia_estacoes_media": [
+   3.21,
+   2.72,
+   3.45
+  ],
+  "permanencia_estacoes_ic95": [
+   [
+    2.37,
+    2.2,
+    2.57
+   ],
+   [
+    4.47,
+    3.45,
+    4.77
+   ]
+  ],
+  "comparacao": [
+   {
+    "modelo": "Ordem 0 (independente)",
+    "log_evidencia": -332.82,
+    "n_parametros": 2,
+    "log_BF_vs_melhor": -85.08
+   },
+   {
+    "modelo": "Ordem 1 homogênea",
+    "log_evidencia": -250.72,
+    "n_parametros": 6,
+    "log_BF_vs_melhor": -2.98
+   },
+   {
+    "modelo": "Ordem 1 periódica (por estação)",
+    "log_evidencia": -247.74,
+    "n_parametros": 24,
+    "log_BF_vs_melhor": 0.0
+   },
+   {
+    "modelo": "Ordem 2 homogênea",
+    "log_evidencia": -255.77,
+    "n_parametros": 18,
+    "log_BF_vs_melhor": -8.04
+   }
+  ],
+  "validacao": [
+   {
+    "h": 1,
+    "rps_per": 0.252,
+    "rps_hom": 0.269,
+    "rps_clim": 0.436,
+    "ls_per": 0.758,
+    "ls_hom": 0.803,
+    "ls_clim": 1.104,
+    "RPSS_per": 0.422,
+    "RPSS_hom": 0.383,
+    "n": 185,
+    "RPSS_per_ic2.5": 0.353,
+    "RPSS_per_ic97.5": 0.486
+   },
+   {
+    "h": 2,
+    "rps_per": 0.356,
+    "rps_hom": 0.378,
+    "rps_clim": 0.438,
+    "ls_per": 0.96,
+    "ls_hom": 1.022,
+    "ls_clim": 1.108,
+    "RPSS_per": 0.186,
+    "RPSS_hom": 0.136,
+    "n": 184,
+    "RPSS_per_ic2.5": 0.132,
+    "RPSS_per_ic97.5": 0.235
+   },
+   {
+    "h": 3,
+    "rps_per": 0.419,
+    "rps_hom": 0.43,
+    "rps_clim": 0.44,
+    "ls_per": 1.07,
+    "ls_hom": 1.115,
+    "ls_clim": 1.11,
+    "RPSS_per": 0.048,
+    "RPSS_hom": 0.022,
+    "n": 183,
+    "RPSS_per_ic2.5": 0.01,
+    "RPSS_per_ic97.5": 0.08
+   },
+   {
+    "h": 4,
+    "rps_per": 0.437,
+    "rps_hom": 0.445,
+    "rps_clim": 0.441,
+    "ls_per": 1.105,
+    "ls_hom": 1.14,
+    "ls_clim": 1.111,
+    "RPSS_per": 0.008,
+    "RPSS_hom": -0.009,
+    "n": 182,
+    "RPSS_per_ic2.5": -0.009,
+    "RPSS_per_ic97.5": 0.025
+   }
+  ],
+  "apos_el_nino_forte": [
+   {
+    "DJF": 1958,
+    "indice_DJF": 2.0,
+    "MAM+": "El Niño",
+    "JJA+": "El Niño",
+    "SON+": "Neutro",
+    "DJF+": "El Niño"
+   },
+   {
+    "DJF": 1966,
+    "indice_DJF": 1.7,
+    "MAM+": "El Niño",
+    "JJA+": "Neutro",
+    "SON+": "Neutro",
+    "DJF+": "Neutro"
+   },
+   {
+    "DJF": 1973,
+    "indice_DJF": 2.0,
+    "MAM+": "Neutro",
+    "JJA+": "La Niña",
+    "SON+": "La Niña",
+    "DJF+": "La Niña"
+   },
+   {
+    "DJF": 1983,
+    "indice_DJF": 2.5,
+    "MAM+": "El Niño",
+    "JJA+": "Neutro",
+    "SON+": "La Niña",
+    "DJF+": "La Niña"
+   },
+   {
+    "DJF": 1987,
+    "indice_DJF": 1.6,
+    "MAM+": "El Niño",
+    "JJA+": "El Niño",
+    "SON+": "El Niño",
+    "DJF+": "El Niño"
+   },
+   {
+    "DJF": 1992,
+    "indice_DJF": 2.3,
+    "MAM+": "El Niño",
+    "JJA+": "El Niño",
+    "SON+": "Neutro",
+    "DJF+": "El Niño"
+   },
+   {
+    "DJF": 1998,
+    "indice_DJF": 2.2,
+    "MAM+": "El Niño",
+    "JJA+": "La Niña",
+    "SON+": "La Niña",
+    "DJF+": "La Niña"
+   },
+   {
+    "DJF": 2010,
+    "indice_DJF": 1.5,
+    "MAM+": "Neutro",
+    "JJA+": "La Niña",
+    "SON+": "La Niña",
+    "DJF+": "La Niña"
+   },
+   {
+    "DJF": 2016,
+    "indice_DJF": 2.2,
+    "MAM+": "El Niño",
+    "JJA+": "La Niña",
+    "SON+": "La Niña",
+    "DJF+": "La Niña"
+   }
+  ],
+  "estado_inicial": "MAM 2026 = Neutro (+0.0)",
+  "previsao": [
+   {
+    "estacao": "JJA 2026",
+    "fase": "La Niña",
+    "prob_media": 0.211,
+    "ic2.5": 0.104,
+    "ic97.5": 0.346
+   },
+   {
+    "estacao": "JJA 2026",
+    "fase": "Neutro",
+    "prob_media": 0.58,
+    "ic2.5": 0.431,
+    "ic97.5": 0.724
+   },
+   {
+    "estacao": "JJA 2026",
+    "fase": "El Niño",
+    "prob_media": 0.209,
+    "ic2.5": 0.105,
+    "ic97.5": 0.338
+   },
+   {
+    "estacao": "SON 2026",
+    "fase": "La Niña",
+    "prob_media": 0.32,
+    "ic2.5": 0.207,
+    "ic97.5": 0.443
+   },
+   {
+    "estacao": "SON 2026",
+    "fase": "Neutro",
+    "prob_media": 0.398,
+    "ic2.5": 0.284,
+    "ic97.5": 0.52
+   },
+   {
+    "estacao": "SON 2026",
+    "fase": "El Niño",
+    "prob_media": 0.282,
+    "ic2.5": 0.178,
+    "ic97.5": 0.397
+   },
+   {
+    "estacao": "DJF 2026/27",
+    "fase": "La Niña",
+    "prob_media": 0.348,
+    "ic2.5": 0.24,
+    "ic97.5": 0.461
+   },
+   {
+    "estacao": "DJF 2026/27",
+    "fase": "Neutro",
+    "prob_media": 0.302,
+    "ic2.5": 0.205,
+    "ic97.5": 0.41
+   },
+   {
+    "estacao": "DJF 2026/27",
+    "fase": "El Niño",
+    "prob_media": 0.35,
+    "ic2.5": 0.245,
+    "ic97.5": 0.463
+   },
+   {
+    "estacao": "MAM 2027",
+    "fase": "La Niña",
+    "prob_media": 0.244,
+    "ic2.5": 0.157,
+    "ic97.5": 0.346
+   },
+   {
+    "estacao": "MAM 2027",
+    "fase": "Neutro",
+    "prob_media": 0.516,
+    "ic2.5": 0.411,
+    "ic97.5": 0.621
+   },
+   {
+    "estacao": "MAM 2027",
+    "fase": "El Niño",
+    "prob_media": 0.24,
+    "ic2.5": 0.155,
+    "ic97.5": 0.335
+   },
+   {
+    "estacao": "JJA 2027",
+    "fase": "La Niña",
+    "prob_media": 0.224,
+    "ic2.5": 0.135,
+    "ic97.5": 0.323
+   },
+   {
+    "estacao": "JJA 2027",
+    "fase": "Neutro",
+    "prob_media": 0.508,
+    "ic2.5": 0.401,
+    "ic97.5": 0.614
+   },
+   {
+    "estacao": "JJA 2027",
+    "fase": "El Niño",
+    "prob_media": 0.268,
+    "ic2.5": 0.175,
+    "ic97.5": 0.377
+   },
+   {
+    "estacao": "SON 2027",
+    "fase": "La Niña",
+    "prob_media": 0.319,
+    "ic2.5": 0.22,
+    "ic97.5": 0.425
+   },
+   {
+    "estacao": "SON 2027",
+    "fase": "Neutro",
+    "prob_media": 0.366,
+    "ic2.5": 0.267,
+    "ic97.5": 0.47
+   },
+   {
+    "estacao": "SON 2027",
+    "fase": "El Niño",
+    "prob_media": 0.316,
+    "ic2.5": 0.215,
+    "ic97.5": 0.426
+   }
+  ]
+ }
+}

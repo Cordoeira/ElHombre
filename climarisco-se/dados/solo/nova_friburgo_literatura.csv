@@ -1,0 +1,24 @@
+grandeza,unidade,minimo,maximo,material_ou_contexto,fonte,arquivo,observacao
+coesao,kPa,3,5,solos rasos da bacia do Córrego Dantas,"Avelar, Vinagre e Lacerda (resumo)",avelar_nova_friburgo.pdf,faixa do resumo
+angulo_de_atrito,graus,32,40,solos rasos da bacia do Córrego Dantas,"Avelar, Vinagre e Lacerda (resumo)",avelar_nova_friburgo.pdf,faixa do resumo
+angulo_de_atrito,graus,36.7,36.7,saprolito cinza (69% areia),"Avelar, Vinagre e Lacerda (seção 5)",avelar_nova_friburgo.pdf,cisalhamento direto; coesão de 25 kPa no texto
+angulo_de_atrito,graus,38.6,38.6,saprolito rosa (46% areia; 16% argila),"Avelar, Vinagre e Lacerda (seção 5)",avelar_nova_friburgo.pdf,o texto repete 25 kPa de coesão para este solo apesar de dizer que ela se reduz: conferir na figura 9
+angulo_de_atrito,graus,38.3,38.3,colúvio de encosta (25% areia; 58% silte),"Avelar, Vinagre e Lacerda (seção 5)",avelar_nova_friburgo.pdf,coesão nula
+coesao,kPa,0,0,colúvio de encosta,"Avelar, Vinagre e Lacerda (seção 5)",avelar_nova_friburgo.pdf,
+angulo_de_atrito,graus,42.0,42.0,colúvio de fundo de vale (52% areia; 27% argila),"Avelar, Vinagre e Lacerda (seção 5)",avelar_nova_friburgo.pdf,
+coesao,kPa,6,6,colúvio de fundo de vale,"Avelar, Vinagre e Lacerda (seção 5)",avelar_nova_friburgo.pdf,
+indice_de_vazios,-,0.77,1.03,saprolitos,"Avelar, Vinagre e Lacerda (quadro 1)",avelar_nova_friburgo.pdf,
+indice_de_vazios,-,0.97,1.61,colúvios,"Avelar, Vinagre e Lacerda (quadro 1)",avelar_nova_friburgo.pdf,
+chuva_do_evento,mm em 8 h,200,240,bacia do Córrego Dantas em 11-12/01/2011,"Avelar, Vinagre e Lacerda (resumo)",avelar_nova_friburgo.pdf,
+condutividade_saturada,cm/s,1e-4,1e-4,camada laterítica (in situ),"Marques et al., EGU 2017-17776",egu2017_17776.pdf,ordem de grandeza informada no resumo
+condutividade_saturada,cm/s,1e-5,1e-5,camada saprolítica (in situ),"Marques et al., EGU 2017-17776",egu2017_17776.pdf,ordem de grandeza informada no resumo
+profundidade_de_ruptura,m,0.5,2.0,deslizamentos translacionais rasos,"Marques et al., EGU 2017-17776",egu2017_17776.pdf,
+cicatrizes_mapeadas,contagem,3622,3622,421 km2 do município,"Marques et al., EGU 2017-17776",egu2017_17776.pdf,64% em floresta
+cicatrizes_mapeadas,contagem,2272,2272,município (imagem GeoEye-1 de 2011),"Cardozo, Lopes e Monteiro, Geociências 38(2), 2019",unesp_382_cicatrizes.pdf,declividades de 15 a 72 graus
+angulo_de_atrito,graus,30,45,município inteiro (valores de literatura),"Cardozo, Lopes e Monteiro, Geociências 38(2), 2019",unesp_382_cicatrizes.pdf,não medido pelos autores
+angulo_de_atrito,graus,32,42.5,três regiões litológicas (valores de literatura),"Cardozo, Lopes e Monteiro, Geociências 38(2), 2019",unesp_382_cicatrizes.pdf,não medido pelos autores
+transmissividade,m2/h,0.027,0.439,três regiões litológicas,"Cardozo, Lopes e Monteiro, Geociências 38(2), 2019",unesp_382_cicatrizes.pdf,calculada de condutividades de campo de Fraga et al. (2014) e Souza (2014); com 1.25 m de solo dá Ks de 0.5 a 8.4 m/dia
+espessura_do_solo,m,1.25,1.25,município (valor médio adotado),"Cardozo, Lopes e Monteiro, Geociências 38(2), 2019",unesp_382_cicatrizes.pdf,segundo Marques et al. (2017)
+densidade_umida,kg/m3,2000,2000,município (valor adotado),"Cardozo, Lopes e Monteiro, Geociências 38(2), 2019",unesp_382_cicatrizes.pdf,
+coesao_de_raizes,kPa,3,3,município (valor adotado),"Cardozo, Lopes e Monteiro, Geociências 38(2), 2019",unesp_382_cicatrizes.pdf,de Wolle e Pedrosa (1981)
+cicatrizes_mapeadas,contagem,382,382,bacia do Córrego D'Antas (53 km2),"Soils and Rocks, doi 10.28927/SR.2023.005623",dantas_soilsrocks_2022.html,73% das cicatrizes entre 30 e 45 graus; 21% entre 20 e 30

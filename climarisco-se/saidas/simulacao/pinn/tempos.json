@@ -1,0 +1,11 @@
+{
+ "verificacao": 2.6,
+ "referencia": 0.4,
+ "direto_treino": 55.7,
+ "direto_avaliacao": 0.1,
+ "inverso_dados": 0.0,
+ "inverso_treino": 143.8,
+ "inverso_sem_ruido": 125.3,
+ "figuras": 9.7,
+ "resumo": 0.0
+}

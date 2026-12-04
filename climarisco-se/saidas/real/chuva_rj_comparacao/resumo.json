@@ -1,0 +1,414 @@
+{
+ "aviso": "DADOS REAIS de fonte oficial (CHIRPS v3) comparados entre si e com pluviômetros do CEMADEN (derivado de terceiro, jan-ago 2026). Os dois produtos diários têm o mesmo total por pêntada por construção.",
+ "tabela_resolucao": {
+  "fontes": [
+   {
+    "fonte": "CHIRPS v3, pêntada",
+    "resolucao_espacial": "0,05° (~5,3 km)",
+    "origem_da_informacao": "satélite infravermelho + estações",
+    "resolucao_temporal": "5 dias",
+    "periodo": "1981 em diante",
+    "observacao": "é o dado: os dois produtos diários somam este total"
+   },
+   {
+    "fonte": "CHIRPS v3 diário rnl",
+    "resolucao_espacial": "0,05° nominal",
+    "origem_da_informacao": "dia e célula repartidos pelo ERA5, de 0,25° (~27 km)",
+    "resolucao_temporal": "1 dia (UTC)",
+    "periodo": "1981-01-01 a 2026-10-31",
+    "observacao": "série longa e homogênea"
+   },
+   {
+    "fonte": "CHIRPS v3 diário sat",
+    "resolucao_espacial": "0,05° nominal",
+    "origem_da_informacao": "dia e célula repartidos pelo IMERG, de 0,1° (~11 km)",
+    "resolucao_temporal": "1 dia (UTC)",
+    "periodo": "1998-01-01 a 2026-10-31",
+    "observacao": "mais detalhe na repartição; começa em 1998"
+   },
+   {
+    "fonte": "Pluviômetros do CEMADEN",
+    "resolucao_espacial": "ponto",
+    "origem_da_informacao": "193 postos em 62 municípios",
+    "resolucao_temporal": "acumulado de 24 h",
+    "periodo": "2026-01-01 a 2026-08-31",
+    "observacao": "medida direta; um único ano (derivado de terceiro)"
+   },
+   {
+    "fonte": "Agregação municipal",
+    "resolucao_espacial": "1 a 141 células por município (mediana 13)",
+    "origem_da_informacao": "média e máximo das células com centro no município",
+    "resolucao_temporal": "1 dia",
+    "periodo": "igual ao produto",
+    "observacao": "entrada dos modelos de perdas"
+   },
+   {
+    "fonte": "Série da RMSP (scripts 12 e 14)",
+    "resolucao_espacial": "uma série regional",
+    "origem_da_informacao": "CHIRPS v2 agregado em 39 municípios (derivado de terceiro)",
+    "resolucao_temporal": "1 dia",
+    "periodo": "1991 a 2025",
+    "observacao": "o v2 sai de operação em dez/2026"
+   }
+  ],
+  "contra_postos": {
+   "rnl": {
+    "diario": {
+     "pares": 13608,
+     "correlacao": 0.581395957750186,
+     "spearman": 0.6221572105929359,
+     "media_posto_mm": 3.521935503625318,
+     "media_chirps_mm": 4.212116402116402,
+     "erro_abs_medio_mm": 3.587009724671762
+    },
+    "pentada": {
+     "pares": 2632,
+     "correlacao": 0.7486079554236169,
+     "spearman": 0.719466481271275,
+     "media_posto_mm": 17.047049772036473,
+     "media_chirps_mm": 19.969532674772037,
+     "erro_abs_medio_mm": 10.994925278622087
+    },
+    "mensal": {
+     "pares": 448,
+     "correlacao": 0.7987755967958508,
+     "spearman": 0.7083684109689933,
+     "media_posto_mm": 106.97879092261905,
+     "media_chirps_mm": 127.94303571428573,
+     "erro_abs_medio_mm": 46.52633556547619
+    },
+    "dias_mais_chuvosos_do_posto_1pct": {
+     "pares": 137,
+     "media_posto_mm": 67.21282238442822,
+     "media_chirps_mm": 29.422408759124085,
+     "razao": 0.4377499369218667
+    }
+   },
+   "sat": {
+    "diario": {
+     "pares": 13608,
+     "correlacao": 0.6254148996145561,
+     "spearman": 0.5971137431173421,
+     "media_posto_mm": 3.521935503625318,
+     "media_chirps_mm": 4.236568195179307,
+     "erro_abs_medio_mm": 3.4066044483637077
+    },
+    "pentada": {
+     "pares": 2632,
+     "correlacao": 0.7526923878466335,
+     "spearman": 0.7218489809751748,
+     "media_posto_mm": 17.047049772036473,
+     "media_chirps_mm": 20.095949848024315,
+     "erro_abs_medio_mm": 10.88480496453901
+    },
+    "mensal": {
+     "pares": 448,
+     "correlacao": 0.8014471405693667,
+     "spearman": 0.7188997754064096,
+     "media_posto_mm": 106.97879092261905,
+     "media_chirps_mm": 128.68575892857143,
+     "erro_abs_medio_mm": 45.935241815476196
+    },
+    "dias_mais_chuvosos_do_posto_1pct": {
+     "pares": 137,
+     "media_posto_mm": 67.21282238442822,
+     "media_chirps_mm": 34.083065693430655,
+     "razao": 0.5070917197687412
+    }
+   }
+  }
+ },
+ "municipios": {
+  "periodo_comum": [
+   "1998-01-01",
+   "2026-10-31"
+  ],
+  "dias": 10531,
+  "corr_diaria": {
+   "mediana": 0.7605751299642964,
+   "p10": 0.7367165693126346,
+   "p90": 0.7939671367551517
+  },
+  "corr_pentada": {
+   "mediana": 0.9999759609487535,
+   "p10": 0.9999175766300772,
+   "p90": 0.9999967878083981
+  },
+  "razao_do_total_sat_rnl": {
+   "mediana": 1.0001357960429402,
+   "p10": 0.9999704757852251,
+   "p90": 1.000249761464258
+  },
+  "dif_rx1_pct": {
+   "mediana": 13.958310087911174,
+   "p10": 4.605701151063035,
+   "p90": 26.585004332763884
+  },
+  "dif_rx5_pct": {
+   "mediana": 4.2110104021023,
+   "p10": 0.23599445675375627,
+   "p90": 9.511213032971629
+  },
+  "dias_chuvosos_rnl": {
+   "mediana": 0.447061057829266,
+   "p10": 0.3852625581616181,
+   "p90": 0.5517899534707057
+  },
+  "dias_chuvosos_sat": {
+   "mediana": 0.3596524546576773,
+   "p10": 0.31586743898964964,
+   "p90": 0.44668122685405
+  },
+  "dias_50mm_por_ano_rnl": {
+   "mediana": 1.0751827936568228,
+   "p10": 0.6277680182318868,
+   "p90": 2.181580571645618
+  },
+  "dias_50mm_por_ano_sat": {
+   "mediana": 1.7515074541828886,
+   "p10": 1.0439678093248503,
+   "p90": 3.842911404425031
+  },
+  "mesmo_dia_do_maximo_pct": {
+   "mediana": 33.33333333333333,
+   "p10": 23.333333333333332,
+   "p90": 43.333333333333336
+  }
+ },
+ "resolucao_efetiva": {
+  "faixas_km": [
+   [
+    0,
+    10
+   ],
+   [
+    10,
+    20
+   ],
+   [
+    20,
+    30
+   ],
+   [
+    30,
+    40
+   ],
+   [
+    40,
+    50
+   ],
+   [
+    50,
+    60
+   ],
+   [
+    60,
+    70
+   ],
+   [
+    70,
+    80
+   ],
+   [
+    80,
+    90
+   ],
+   [
+    90,
+    100
+   ],
+   [
+    100,
+    110
+   ],
+   [
+    110,
+    120
+   ]
+  ],
+  "postos": {
+   "correlacao": [
+    0.6709604762518464,
+    0.5700662032601632,
+    0.47929943734022273,
+    0.43270485829946614,
+    0.40768031609115574,
+    0.3860989819684466,
+    0.3677333722732767,
+    0.3667178715547544,
+    0.3829990310273483,
+    0.35388584778151105,
+    0.3423000566411485,
+    0.33001529938297514
+   ],
+   "pares": [
+    235,
+    368,
+    415,
+    545,
+    623,
+    643,
+    592,
+    599,
+    569,
+    566,
+    534,
+    459
+   ],
+   "pontos": 142
+  },
+  "rnl": {
+   "correlacao": [
+    0.9880995073404114,
+    0.9664675014325586,
+    0.9361744282520779,
+    0.9048755735356004,
+    0.8722744616402708,
+    0.843126816232667,
+    0.8145649333671829,
+    0.7914104702425186,
+    0.7716121403070714,
+    0.7514763184357958,
+    0.7340829802260989,
+    0.721035014560302
+   ],
+   "pares": [
+    490,
+    2141,
+    2931,
+    4380,
+    5172,
+    5904,
+    7171,
+    7490,
+    7983,
+    8450,
+    8785,
+    9663
+   ],
+   "pontos": 700,
+   "dias": 243
+  },
+  "sat": {
+   "correlacao": [
+    0.9810474050317975,
+    0.9426575387569279,
+    0.8932929204888552,
+    0.8483295160692301,
+    0.8090477738520051,
+    0.7721879458849971,
+    0.7407107508853721,
+    0.7124902094732987,
+    0.6885252353736708,
+    0.6681560660210399,
+    0.6468378842374483,
+    0.6289680480391673
+   ],
+   "pares": [
+    492,
+    2084,
+    3001,
+    4391,
+    5373,
+    6040,
+    7374,
+    7830,
+    8282,
+    8858,
+    9211,
+    9873
+   ],
+   "pontos": 700,
+   "dias": 243
+  }
+ },
+ "nova_friburgo": {
+  "cod_ibge": 3303401,
+  "corr_diaria": 0.7660817417537163,
+  "rx1day_mediana_mm": {
+   "rnl": 65.32,
+   "sat": 77.53999999999999
+  },
+  "rx1day_maximo_mm": {
+   "rnl": 104.01,
+   "sat": 109.92
+  },
+  "rx5day_mediana_mm": {
+   "rnl": 143.80999999999997,
+   "sat": 166.33499999999998
+  },
+  "corr_do_rx1day_anual": 0.4341352418818258,
+  "janeiro_2011": {
+   "por_dia": [
+    {
+     "data": "2011-01-09",
+     "media_rnl": 1.0,
+     "media_sat": 0.0,
+     "max_celula_rnl": 2.1,
+     "max_celula_sat": 0.1
+    },
+    {
+     "data": "2011-01-10",
+     "media_rnl": 1.8,
+     "media_sat": 4.9,
+     "max_celula_rnl": 2.6,
+     "max_celula_sat": 6.9
+    },
+    {
+     "data": "2011-01-11",
+     "media_rnl": 34.7,
+     "media_sat": 73.3,
+     "max_celula_rnl": 45.0,
+     "max_celula_sat": 103.3
+    },
+    {
+     "data": "2011-01-12",
+     "media_rnl": 23.4,
+     "media_sat": 92.8,
+     "max_celula_rnl": 35.6,
+     "max_celula_sat": 117.7
+    },
+    {
+     "data": "2011-01-13",
+     "media_rnl": 16.9,
+     "media_sat": 8.6,
+     "max_celula_rnl": 19.1,
+     "max_celula_sat": 13.2
+    },
+    {
+     "data": "2011-01-14",
+     "media_rnl": 70.8,
+     "media_sat": 27.6,
+     "max_celula_rnl": 82.6,
+     "max_celula_sat": 41.6
+    },
+    {
+     "data": "2011-01-15",
+     "media_rnl": 86.2,
+     "media_sat": 29.6,
+     "max_celula_rnl": 103.5,
+     "max_celula_sat": 41.3
+    },
+    {
+     "data": "2011-01-16",
+     "media_rnl": 17.4,
+     "media_sat": 20.6,
+     "max_celula_rnl": 23.9,
+     "max_celula_sat": 27.8
+    }
+   ],
+   "total_de_11_a_15_mm": {
+    "rnl": 231.9,
+    "sat": 232.0
+   },
+   "maior_dia_mm": {
+    "rnl": 86.2,
+    "sat": 92.8
+   },
+   "maior_dia_na_celula_mm": {
+    "rnl": 103.5,
+    "sat": 117.7
+   }
+  }
+ }
+}

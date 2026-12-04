@@ -1,0 +1,569 @@
+{
+ "aviso": "DADOS REAIS (pluviômetro do BR-DWGD e Atlas de Desastres). Resistência, espessura e prioris de valores publicados para Nova Friburgo; curva de retenção e declividade hipotéticas; calibra-se uma encosta representativa contra o registro de desastres do município.",
+ "fixos": {
+  "H_m": 1.25,
+  "beta_graus": 38.0,
+  "phi_graus": 37.0,
+  "gama_kN_m3": 19.6,
+  "solo": "franco (van Genuchten: theta_r 0,08; theta_s 0,43; alpha 2; n 1,6)"
+ },
+ "dados": {
+  "municipio": "Nova Friburgo",
+  "periodo": [
+   "1991-01-01",
+   "2025-12-31"
+  ],
+  "pluviometro": {
+   "distancia_km": 2.7,
+   "dias_com_medida": 0.9856852315394243,
+   "preenchimento": "grade BR-DWGD na célula do centro do município"
+  },
+  "eventos": 60,
+  "janela_dias": 10,
+  "chuva_3_dias_mm": {
+   "min": 103.0810546875,
+   "max": 395.875
+  },
+  "eventos_com_desastre": 6,
+  "registros_no_atlas": 19,
+  "datas_distintas_no_atlas": 18,
+  "registros_fora_dos_eventos": [
+   "2004-11-27",
+   "2012-11-13",
+   "2018-03-12",
+   "2019-12-22",
+   "2020-11-24",
+   "2021-03-23",
+   "2021-03-23",
+   "2022-02-27",
+   "2022-03-21",
+   "2022-12-31",
+   "2023-02-07",
+   "2023-02-18",
+   "2024-03-22"
+  ],
+  "maiores_eventos": [
+   {
+    "pico": "2007-01-05",
+    "chuva_3_dias_mm": 396.0,
+    "desastre": 1
+   },
+   {
+    "pico": "2009-01-23",
+    "chuva_3_dias_mm": 238.0,
+    "desastre": 0
+   },
+   {
+    "pico": "1991-01-18",
+    "chuva_3_dias_mm": 230.0,
+    "desastre": 0
+   },
+   {
+    "pico": "2005-02-05",
+    "chuva_3_dias_mm": 220.0,
+    "desastre": 1
+   },
+   {
+    "pico": "2011-01-13",
+    "chuva_3_dias_mm": 209.0,
+    "desastre": 1
+   },
+   {
+    "pico": "2000-01-03",
+    "chuva_3_dias_mm": 206.0,
+    "desastre": 0
+   },
+   {
+    "pico": "2016-11-15",
+    "chuva_3_dias_mm": 193.0,
+    "desastre": 0
+   },
+   {
+    "pico": "2002-12-17",
+    "chuva_3_dias_mm": 184.0,
+    "desastre": 0
+   }
+  ]
+ },
+ "projeto": {
+  "pontos": 200,
+  "solucoes_da_equacao": 12000,
+  "tempo_s": 513.4,
+  "S_kPa": {
+   "min": -10.50753757973385,
+   "max": -0.010705894422546953
+  }
+ },
+ "rede": {
+  "treino": 160,
+  "teste": 40,
+  "erro_S_kPa": {
+   "rmse": 0.12555962967699044,
+   "max": 1.5416408842430354
+  },
+  "erro_FS": {
+   "rmse": 0.007960204541329664
+  },
+  "tempo_treino_s": 2.7,
+  "tempo_nuts_s": 3.1,
+  "diagnostico": {
+   "cadeias": 4,
+   "divergencias": 0,
+   "ess_min": 1634.0,
+   "rhat_max": 1.0041
+  },
+  "posteriori": {
+   "Ks": {
+    "media": 0.7458196878433228,
+    "dp": 1.0116392374038696,
+    "ic90": [
+     0.14629081413149836,
+     2.405222284793853
+    ]
+   },
+   "psi0": {
+    "media": -0.7883027791976929,
+    "dp": 0.4199400842189789,
+    "ic90": [
+     -1.6334196984767912,
+     -0.3135012492537499
+    ]
+   },
+   "c": {
+    "media": 1.090521216392517,
+    "dp": 1.9052757024765015,
+    "ic90": [
+     -1.478422766923904,
+     4.717349195480345
+    ]
+   },
+   "s": {
+    "media": 0.16373126208782196,
+    "dp": 0.11414678394794464,
+    "ic90": [
+     0.038221350871026516,
+     0.38515683263540257
+    ]
+   },
+   "F0": {
+    "media": 1.0562525987625122,
+    "dp": 0.16029413044452667,
+    "ic90": [
+     0.8401229351758958,
+     1.3613839268684387
+    ]
+   },
+   "junto_as_bordas": {
+    "Ks_inferior": 0.0,
+    "Ks_superior": 0.000125,
+    "psi0_seco": 0.00075,
+    "psi0_umido": 0.004125,
+    "coesao_equivalente_negativa": 0.299125
+   }
+  }
+ },
+ "pinn": {
+  "eventos_no_subconjunto": 12,
+  "com_desastre": 6,
+  "picos": [
+   "1991-01-18",
+   "1998-02-17",
+   "2000-01-03",
+   "2002-12-17",
+   "2005-01-19",
+   "2005-02-05",
+   "2007-01-05",
+   "2009-01-23",
+   "2011-01-13",
+   "2016-11-15",
+   "2020-12-09",
+   "2022-02-13"
+  ],
+  "pinn": {
+   "passos_por_rede": 6000,
+   "tempo_treino_s": 524.2,
+   "perda_final_mediana": 0.033718984574079514,
+   "erro_S_kPa": {
+    "rmse": 0.6679937400247224,
+    "max": 5.394434446925953,
+    "rmse_por_evento": [
+     0.442,
+     0.319,
+     0.446,
+     0.575,
+     0.366,
+     0.688,
+     0.837,
+     0.63,
+     0.965,
+     0.72,
+     0.659,
+     0.969
+    ]
+   },
+   "erro_FS": {
+    "rmse": 0.04234933486665915
+   },
+   "tempo_nuts_s": 114.8,
+   "diagnostico": {
+    "cadeias": 4,
+    "divergencias": 0,
+    "ess_min": 1710.0,
+    "rhat_max": 1.002
+   },
+   "solucoes_da_equacao": 0,
+   "posteriori": {
+    "Ks": {
+     "media": 0.8937879800796509,
+     "dp": 1.7458009719848633,
+     "ic90": [
+      0.05541773047298193,
+      3.2069780826568577
+     ]
+    },
+    "psi0": {
+     "media": -0.6815506219863892,
+     "dp": 0.3822309672832489,
+     "ic90": [
+      -1.4218502759933471,
+      -0.2492687083780766
+     ]
+    },
+    "c": {
+     "media": -0.25397083163261414,
+     "dp": 1.4146981239318848,
+     "ic90": [
+      -2.4363152027130126,
+      2.217365932464597
+     ]
+    },
+    "s": {
+     "media": 0.2838791608810425,
+     "dp": 0.13138620555400848,
+     "ic90": [
+      0.09641123786568642,
+      0.5200815767049789
+     ]
+    },
+    "F0": {
+     "media": 0.9431381821632385,
+     "dp": 0.11902099847793579,
+     "ic90": [
+      0.7595337897539138,
+      1.151056009531021
+     ]
+    },
+    "junto_as_bordas": {
+     "Ks_inferior": 0.003875,
+     "Ks_superior": 0.005875,
+     "psi0_seco": 0.0005,
+     "psi0_umido": 0.01575,
+     "coesao_equivalente_negativa": 0.5965
+    }
+   }
+  },
+  "rede": {
+   "tempo_nuts_s": 2.5,
+   "diagnostico": {
+    "cadeias": 4,
+    "divergencias": 0,
+    "ess_min": 2100.0,
+    "rhat_max": 1.003
+   },
+   "posteriori": {
+    "Ks": {
+     "media": 0.8381561040878296,
+     "dp": 1.5853166580200195,
+     "ic90": [
+      0.03770655114203693,
+      3.2088737249374373
+     ]
+    },
+    "psi0": {
+     "media": -0.6561396718025208,
+     "dp": 0.3761582374572754,
+     "ic90": [
+      -1.3627564251422881,
+      -0.24594826474785805
+     ]
+    },
+    "c": {
+     "media": -0.19495482742786407,
+     "dp": 1.4661668539047241,
+     "ic90": [
+      -2.4640981554985046,
+      2.2757161974906905
+     ]
+    },
+    "s": {
+     "media": 0.28271564841270447,
+     "dp": 0.13201014697551727,
+     "ic90": [
+      0.09393764734268188,
+      0.5251240760087966
+     ]
+    },
+    "F0": {
+     "media": 0.9481032490730286,
+     "dp": 0.12335114926099777,
+     "ic90": [
+      0.7571963608264923,
+      1.1559651196002958
+     ]
+    },
+    "junto_as_bordas": {
+     "Ks_inferior": 0.0025,
+     "Ks_superior": 0.002625,
+     "psi0_seco": 0.000625,
+     "psi0_umido": 0.017375,
+     "coesao_equivalente_negativa": 0.568
+    }
+   }
+  }
+ },
+ "puro": {
+  "cadeias": 2,
+  "passos": 3000,
+  "aquecimento": 500,
+  "tempo_s": 18186.9,
+  "solucoes_da_equacao": 346440,
+  "aceitacao_ks_psi0": [
+   0.26,
+   0.34
+  ],
+  "rhat": {
+   "Ks": 1.0006000823379229,
+   "psi0": 1.000332703392925,
+   "c": 1.001382038659439,
+   "s": 1.0028243617785064
+  },
+  "ess": {
+   "Ks": 122.0,
+   "psi0": 125.0,
+   "c": 242.0,
+   "s": 359.0
+  },
+  "posteriori": {
+   "Ks": {
+    "media": 0.8088931473692279,
+    "dp": 1.1293540915338216,
+    "ic90": [
+     0.13013821042433654,
+     2.9740175758216094
+    ]
+   },
+   "psi0": {
+    "media": -0.8101466608449579,
+    "dp": 0.42250920396696473,
+    "ic90": [
+     -1.6203526152737158,
+     -0.31905208570008353
+    ]
+   },
+   "c": {
+    "media": 1.0944861500141643,
+    "dp": 1.8952537008858452,
+    "ic90": [
+     -1.5395242628490586,
+     4.742470335815781
+    ]
+   },
+   "s": {
+    "media": 0.16430843191620556,
+    "dp": 0.11326247024530459,
+    "ic90": [
+     0.037591530394740405,
+     0.3908740430328708
+    ]
+   },
+   "F0": {
+    "media": 1.0565862084538098,
+    "dp": 0.15945096287418672,
+    "ic90": [
+     0.834982369160227,
+     1.3634974102121804
+    ]
+   },
+   "junto_as_bordas": {
+    "Ks_inferior": 0.0008,
+    "Ks_superior": 0.0,
+    "psi0_seco": 0.0008,
+    "psi0_umido": 0.004,
+    "coesao_equivalente_negativa": 0.2864
+   }
+  },
+  "tempo_de_relogio_s": 23504.9,
+  "tempo_suspenso_s": 5318.0,
+  "nota_do_tempo": "O computador foi suspenso duas vezes durante a cadeia 1 (12:35:40 a 12:55:12 e 13:24:32 a 14:33:57 de 03/12/2026, pelo diário do sistema). O tempo suspenso (CLOCK_BOOTTIME menos CLOCK_MONOTONIC, 5318 s) foi descontado de tempo_s; o valor do relógio de parede está em tempo_de_relogio_s."
+ },
+ "puro_sub": {
+  "cadeias": 2,
+  "passos": 3000,
+  "aquecimento": 500,
+  "tempo_s": 3339.3,
+  "solucoes_da_equacao": 56172,
+  "aceitacao_ks_psi0": [
+   0.27,
+   0.32
+  ],
+  "rhat": {
+   "Ks": 1.0010008369253796,
+   "psi0": 1.000199416418117,
+   "c": 1.000366957920329,
+   "s": 0.9998126933457642
+  },
+  "ess": {
+   "Ks": 506.0,
+   "psi0": 455.0,
+   "c": 862.0,
+   "s": 1706.0
+  },
+  "posteriori": {
+   "Ks": {
+    "media": 0.7824202436904703,
+    "dp": 1.4452202793057713,
+    "ic90": [
+     0.038701609532809725,
+     3.309378499877393
+    ]
+   },
+   "psi0": {
+    "media": -0.6444985915019413,
+    "dp": 0.3770880936299273,
+    "ic90": [
+     -1.3374041793136051,
+     -0.2517427400401359
+    ]
+   },
+   "c": {
+    "media": -0.11912223081067755,
+    "dp": 1.448480608381994,
+    "ic90": [
+     -2.3386440945946103,
+     2.4124504713052937
+    ]
+   },
+   "s": {
+    "media": 0.28498866149744373,
+    "dp": 0.1334016664999742,
+    "ic90": [
+     0.09235641767559549,
+     0.5281745590090968
+    ]
+   },
+   "F0": {
+    "media": 0.9544832420888022,
+    "dp": 0.1218631719875523,
+    "ic90": [
+     0.7677510393577156,
+     1.1674688200880567
+    ]
+   },
+   "junto_as_bordas": {
+    "Ks_inferior": 0.0022,
+    "Ks_superior": 0.0018,
+    "psi0_seco": 0.0012,
+    "psi0_umido": 0.0158,
+    "coesao_equivalente_negativa": 0.5518
+   }
+  }
+ },
+ "comparacao": {
+  "conjunto_completo": {
+   "eventos": 60,
+   "rede_contra_puro": {
+    "Ks": {
+     "dif_media_em_dp": -0.013978260370635516,
+     "razao_dp": 0.9430129821481
+    },
+    "psi0": {
+     "dif_media_em_dp": 0.051700368754506384,
+     "razao_dp": 0.9939193756636205
+    },
+    "c": {
+     "dif_media_em_dp": -0.0020920331772965087,
+     "razao_dp": 1.0052879472473644
+    },
+    "s": {
+     "dif_media_em_dp": -0.005095861207455233,
+     "razao_dp": 1.0078076497954247
+    }
+   },
+   "tempo_s": {
+    "puro": 18186.9,
+    "rede_total": 519.2,
+    "rede_projeto": 513.4,
+    "rede_treino": 2.7,
+    "rede_nuts": 3.1
+   },
+   "solucoes_da_equacao": {
+    "puro": 346440,
+    "rede": 12000
+   },
+   "aceleracao_da_rede": 35.0
+  },
+  "subconjunto": {
+   "eventos": 12,
+   "rede_contra_puro": {
+    "Ks": {
+     "dif_media_em_dp": 0.05162219690335383,
+     "razao_dp": 1.0060001019544924
+    },
+    "psi0": {
+     "dif_media_em_dp": -0.030870983457790976,
+     "razao_dp": 0.9975341142073701
+    },
+    "c": {
+     "dif_media_em_dp": -0.052353201125622466,
+     "razao_dp": 1.012210205245679
+    },
+    "s": {
+     "dif_media_em_dp": -0.017038865738155537,
+     "razao_dp": 0.9895689494669304
+    }
+   },
+   "pinn_contra_puro": {
+    "Ks": {
+     "dif_media_em_dp": 0.1593825888646848,
+     "razao_dp": 0.94294668481825
+    },
+    "psi0": {
+     "dif_media_em_dp": -0.09825828794480725,
+     "razao_dp": 1.0136383877937254
+    },
+    "c": {
+     "dif_media_em_dp": -0.0930965868936053,
+     "razao_dp": 0.9766772960199684
+    },
+    "s": {
+     "dif_media_em_dp": -0.00831699217491757,
+     "razao_dp": 0.9848917858461228
+    }
+   },
+   "tempo_s": {
+    "puro": 3339.3,
+    "pinn_total": 639.0,
+    "pinn_treino": 524.2,
+    "pinn_nuts": 114.8,
+    "rede_nuts": 2.5
+   },
+   "aceleracao_da_pinn": 5.23
+  },
+  "modelo_calibrado": {
+   "prob_media_nos_eventos_com_desastre": 0.18409542234175372,
+   "prob_media_nos_eventos_sem_desastre": 0.08712947805646427,
+   "auc_na_amostra": 0.845679012345679,
+   "brier": 0.07600589679067322,
+   "brier_da_frequencia_base": 0.09000000000000001,
+   "evento_de_janeiro_de_2011": {
+    "prob_de_desastre": 0.2969102281926237,
+    "fs_medio": 1.148083209991455,
+    "fs_ic90": [
+     0.9740385711193085,
+     1.462604838609695
+    ]
+   },
+   "nota": "Avaliação na própria amostra de calibração: mede ajuste, não previsão."
+  }
+ }
+}

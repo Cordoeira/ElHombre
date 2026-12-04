@@ -1,0 +1,12 @@
+{
+ "chuva": 0.2,
+ "referencia": 0.9,
+ "sensores": 0.0,
+ "treino_nn": 115.1,
+ "treino_pinn": 86.3,
+ "treino_hibrida": 40.1,
+ "avaliacao": 0.3,
+ "figuras": 4.9,
+ "animacao": 53.9,
+ "resumo": 0.0
+}

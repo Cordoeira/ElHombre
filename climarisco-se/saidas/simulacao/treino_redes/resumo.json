@@ -1,0 +1,164 @@
+{
+ "aviso": "EXPERIMENTO NUMERICO: a chuva e real (Nova Friburgo, janeiro de 2011, CHIRPS v3), o solo e hipotetico e as leituras de tensiometro sao sinteticas. Nao e medida de encosta.",
+ "solo": {
+  "theta_r": 0.08,
+  "theta_s": 0.43,
+  "alpha": 2.0,
+  "n": 1.6,
+  "Ks": 0.5
+ },
+ "cenario": {
+  "L": 1.5,
+  "T": 8.0,
+  "psi0": -1.0,
+  "Rp": 0.3,
+  "t1": 0.1,
+  "t2": 0.9,
+  "rampa": 0.03,
+  "chuva_t": [
+   0.0,
+   1.0,
+   2.0,
+   3.0,
+   4.0,
+   5.0,
+   6.0,
+   7.0,
+   8.0
+  ],
+  "chuva_r": [
+   0.0010399999618530273,
+   0.0017899999618530274,
+   0.03465999984741211,
+   0.023389999389648437,
+   0.016870000839233398,
+   0.07083999633789062,
+   0.08619000244140625,
+   0.017420000076293945
+  ]
+ },
+ "chuva_total_mm": 252.0,
+ "chuva": {
+  "municipio": "Nova Friburgo",
+  "fonte": "CHIRPS v3 diário rnl (UCSB/CHC), média de 31 células",
+  "datas": [
+   "2011-01-09",
+   "2011-01-10",
+   "2011-01-11",
+   "2011-01-12",
+   "2011-01-13",
+   "2011-01-14",
+   "2011-01-15",
+   "2011-01-16"
+  ],
+  "mm_por_dia": [
+   1.0399999618530273,
+   1.7899999618530273,
+   34.65999984741211,
+   23.389999389648438,
+   16.8700008392334,
+   70.83999633789062,
+   86.19000244140625,
+   17.420000076293945
+  ],
+  "mm_na_celula_mais_chuvosa": [
+   2.069999933242798,
+   2.630000114440918,
+   45.0,
+   35.619998931884766,
+   19.049999237060547,
+   82.61000061035156,
+   103.52999877929688,
+   23.90999984741211
+  ]
+ },
+ "referencia": {
+  "tempo_s": 0.87,
+  "celulas": 200,
+  "instantes": 385,
+  "psi_min_m": -1.0000000000000002,
+  "psi_max_m": -0.23383469817740332,
+  "fs_inicial": 1.2310003457799368,
+  "fs_minimo": 1.054536860738024,
+  "dia_do_fs_minimo": 7.166666666666666
+ },
+ "sensores": {
+  "profundidades_m": [
+   0.3,
+   0.75,
+   1.2
+  ],
+  "leituras": 96,
+  "ruido_m": 0.02,
+  "intervalo_dias": 0.25
+ },
+ "treino_nn": {
+  "rede": "Rede neural (só dados)",
+  "passos_adam": 8000,
+  "passos_lbfgs": 2000,
+  "tempo_s": 115.1,
+  "registros": 40,
+  "rmse_inicial_m": 0.06418177772232635,
+  "rmse_final_m": 0.1440155347498218,
+  "menor_rmse_m": 0.02521703130531848
+ },
+ "treino_pinn": {
+  "rede": "PINN (só física)",
+  "passos_adam": 8000,
+  "passos_lbfgs": 2000,
+  "tempo_s": 86.2,
+  "registros": 40,
+  "rmse_inicial_m": 0.1677257591549446,
+  "rmse_final_m": 0.0018571392695695473,
+  "menor_rmse_m": 0.0013372014225099674
+ },
+ "treino_hibrida": {
+  "rede": "PINN com dados",
+  "passos_adam": 8000,
+  "passos_lbfgs": 2000,
+  "tempo_s": 40.1,
+  "registros": 40,
+  "rmse_inicial_m": 0.05487629236937597,
+  "rmse_final_m": 0.00838700987456109,
+  "menor_rmse_m": 0.008304913207858772
+ },
+ "avaliacao": {
+  "nn": {
+   "rede": "Rede neural (só dados)",
+   "rmse_m": 0.14108293559428334,
+   "erro_max_m": 0.7918173887635122,
+   "rmse_longe_dos_sensores_m": 0.1913919332803055,
+   "erro_rel_L2": 0.32989432424985077,
+   "fs_minimo": 0.726347399004166,
+   "erro_no_fs_minimo": -0.3281894617338581,
+   "rmse_fs": 0.11640061159227595,
+   "tempo_de_treino_s": 115.1
+  },
+  "pinn": {
+   "rede": "PINN (só física)",
+   "rmse_m": 0.0018465578281619411,
+   "erro_max_m": 0.011501360708499497,
+   "rmse_longe_dos_sensores_m": 0.0020788276467045195,
+   "erro_rel_L2": 0.0043178074254250146,
+   "fs_minimo": 1.0544691585052008,
+   "erro_no_fs_minimo": -6.770223282326349e-05,
+   "rmse_fs": 0.0005757548340500377,
+   "tempo_de_treino_s": 86.2
+  },
+  "hibrida": {
+   "rede": "PINN com dados",
+   "rmse_m": 0.008375332174754476,
+   "erro_max_m": 0.03047539783088754,
+   "rmse_longe_dos_sensores_m": 0.008414237656518686,
+   "erro_rel_L2": 0.019584044920246305,
+   "fs_minimo": 1.0543545918709112,
+   "erro_no_fs_minimo": -0.00018226886711292245,
+   "rmse_fs": 0.002654696562613879,
+   "tempo_de_treino_s": 40.1
+  },
+  "referencia": {
+   "fs_minimo": 1.054536860738024,
+   "tempo_s": 0.87
+  }
+ }
+}

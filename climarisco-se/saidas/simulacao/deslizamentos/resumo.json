@@ -1,0 +1,148 @@
+{
+ "aviso": "SIMULACAO: dados sinteticos; nao sao resultados empiricos",
+ "n_linhas": 576000,
+ "n_celulas": 3600,
+ "n_eventos": 160,
+ "prevalencia": 0.01749826388888889,
+ "n_jobs": 12,
+ "metricas": {
+  "Aleatória | Físico regional (FS)": {
+   "auc": 0.894,
+   "ap": 0.142,
+   "bss": NaN
+  },
+  "Aleatória | Gradient boosting": {
+   "auc": 0.992,
+   "ap": 0.75,
+   "bss": 0.533
+  },
+  "Aleatória | Híbrido (GBM + físico)": {
+   "auc": 0.991,
+   "ap": 0.746,
+   "bss": 0.529
+  },
+  "Aleatória | Limiar I-D": {
+   "auc": 0.722,
+   "ap": 0.049,
+   "bss": NaN
+  },
+  "Aleatória | Regressão logística": {
+   "auc": 0.947,
+   "ap": 0.26,
+   "bss": 0.145
+  },
+  "Blocos espaciais | Físico regional (FS)": {
+   "auc": 0.892,
+   "ap": 0.146,
+   "bss": NaN
+  },
+  "Blocos espaciais | Gradient boosting": {
+   "auc": 0.957,
+   "ap": 0.36,
+   "bss": 0.192
+  },
+  "Blocos espaciais | Híbrido (GBM + físico)": {
+   "auc": 0.958,
+   "ap": 0.339,
+   "bss": 0.176
+  },
+  "Blocos espaciais | Limiar I-D": {
+   "auc": 0.751,
+   "ap": 0.056,
+   "bss": NaN
+  },
+  "Blocos espaciais | Regressão logística": {
+   "auc": 0.944,
+   "ap": 0.267,
+   "bss": -0.348
+  },
+  "Corte temporal | Físico regional (FS)": {
+   "auc": 0.89,
+   "ap": 0.147,
+   "bss": NaN
+  },
+  "Corte temporal | Gradient boosting": {
+   "auc": 0.991,
+   "ap": 0.762,
+   "bss": 0.542
+  },
+  "Corte temporal | Híbrido (GBM + físico)": {
+   "auc": 0.991,
+   "ap": 0.758,
+   "bss": 0.539
+  },
+  "Corte temporal | Limiar I-D": {
+   "auc": 0.713,
+   "ap": 0.064,
+   "bss": NaN
+  },
+  "Corte temporal | Regressão logística": {
+   "auc": 0.945,
+   "ap": 0.276,
+   "bss": 0.155
+  },
+  "Dados escassos (8 eventos) | Físico regional (FS)": {
+   "auc": 0.89,
+   "ap": 0.147,
+   "bss": NaN
+  },
+  "Dados escassos (8 eventos) | Gradient boosting": {
+   "auc": 0.975,
+   "ap": 0.555,
+   "bss": 0.35
+  },
+  "Dados escassos (8 eventos) | Híbrido (GBM + físico)": {
+   "auc": 0.977,
+   "ap": 0.547,
+   "bss": 0.349
+  },
+  "Dados escassos (8 eventos) | Limiar I-D": {
+   "auc": 0.688,
+   "ap": 0.052,
+   "bss": NaN
+  },
+  "Dados escassos (8 eventos) | Regressão logística": {
+   "auc": 0.912,
+   "ap": 0.197,
+   "bss": -0.765
+  },
+  "Extrapolação (eventos fortes) | Físico regional (FS)": {
+   "auc": 0.888,
+   "ap": 0.238,
+   "bss": NaN
+  },
+  "Extrapolação (eventos fortes) | Gradient boosting": {
+   "auc": 0.968,
+   "ap": 0.691,
+   "bss": 0.426
+  },
+  "Extrapolação (eventos fortes) | Híbrido (GBM + físico)": {
+   "auc": 0.976,
+   "ap": 0.712,
+   "bss": 0.471
+  },
+  "Extrapolação (eventos fortes) | Limiar I-D": {
+   "auc": 0.667,
+   "ap": 0.07,
+   "bss": NaN
+  },
+  "Extrapolação (eventos fortes) | Regressão logística": {
+   "auc": 0.91,
+   "ap": 0.217,
+   "bss": -0.255
+  }
+ },
+ "shap": {
+  "declividade": 1.5092,
+  "fs_fisico": 1.1305,
+  "urbano": 0.5781,
+  "litologia": 0.5222,
+  "curvatura": 0.5046,
+  "m_sat_fisico": 0.3164,
+  "total": 0.2309,
+  "intensidade": 0.1806,
+  "espessura_obs": 0.1506,
+  "antecedente": 0.1307,
+  "duracao": 0.0469
+ }
+}
